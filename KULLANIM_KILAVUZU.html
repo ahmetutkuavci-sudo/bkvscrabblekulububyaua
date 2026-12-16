@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BKV Scrabble Kulübü - Kullanım Kılavuzu & Sistem Rehberi</title>
+<link rel="icon" type="image/jpeg" href="Logo.jpg">
+<style>
+:root{--primary:#b91c1c;--primary-dark:#7f1d1d;--primary-light:#fee2e2;--secondary:#0284c7;--secondary-dark:#0369a1;--secondary-light:#e0f2fe;--text-main:#1e293b;--text-muted:#64748b;--bg-page:#f8fafc;--bg-card:#fff;--border:#e2e8f0;--radius:12px;--shadow:0 4px 6px -1px rgba(0,0,0,.07),0 2px 4px -2px rgba(0,0,0,.05)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg-page);color:var(--text-main);line-height:1.65;font-size:15px}
+.top-navbar{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:12px 24px;display:flex;align-items:center;justify-content:space-between;z-index:100}
+.brand-container{display:flex;align-items:center;gap:12px}
+.brand-logo{width:38px;height:38px;border-radius:8px;object-fit:cover;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+.brand-title{font-size:16px;font-weight:800;color:var(--primary-dark);letter-spacing:-.3px}
+.nav-actions{display:flex;gap:10px;flex-wrap:nowrap;align-items:center}
+.btn-action{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;border:none;transition:all .2s;white-space:nowrap}
+.btn-print{background:var(--primary);color:#fff}.btn-print:hover{background:var(--primary-dark);transform:translateY(-1px)}
+.btn-back{background:#fff;color:var(--primary-dark);border:1px solid var(--primary-dark)}
+@media(max-width:700px){.top-navbar{flex-wrap:wrap;row-gap:8px;padding:10px 14px}.brand-container{flex:1 1 100%}.nav-actions{flex:1 1 100%;gap:8px}.nav-actions .btn-action{padding:8px 12px;font-size:12.5px}}
+.layout-container{max-width:1240px;margin:0 auto;padding:30px 20px;display:grid;grid-template-columns:290px 1fr;gap:30px;align-items:start}
+.sidebar-toc{position:sticky;top:80px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);max-height:calc(100vh - 100px);overflow-y:auto}
+.toc-title{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--text-muted);margin-bottom:12px;padding-bottom:6px;border-bottom:2px solid var(--primary-light)}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:3px}
+.toc-link{display:block;padding:6px 10px;color:var(--text-main);text-decoration:none;font-size:13px;font-weight:600;border-radius:6px;transition:all .15s}
+.toc-link:hover{background:var(--primary-light);color:var(--primary-dark);padding-left:13px}
+.content-area{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:40px;box-shadow:var(--shadow);min-width:0}
+.doc-header{text-align:center;padding-bottom:30px;border-bottom:2px solid var(--border);margin-bottom:40px}
+.doc-header img{width:80px;height:80px;border-radius:16px;margin-bottom:15px;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.doc-title{font-size:27px;font-weight:900;color:var(--primary-dark);line-height:1.25;margin-bottom:8px}
+.doc-subtitle{font-size:15px;color:var(--text-muted);font-weight:500;margin-bottom:15px}
+.doc-meta-pills{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.meta-pill{background:var(--primary-light);color:var(--primary-dark);padding:4px 12px;border-radius:20px;font-size:12px;font-weight:700;border:1px solid rgba(185,28,28,.2)}
+.meta-pill-blue{background:var(--secondary-light);color:var(--secondary-dark);border-color:rgba(2,132,199,.25)}
+section{margin-bottom:48px;scroll-margin-top:90px}
+h2{font-size:20px;font-weight:850;color:var(--primary-dark);margin-bottom:16px;display:flex;align-items:center;gap:10px;padding-bottom:8px;border-bottom:1.5px solid var(--border)}
+h3{font-size:16px;font-weight:750;color:#1e293b;margin:22px 0 10px;display:flex;align-items:center;gap:6px}
+p{margin-bottom:14px;color:#334155}
+ul,ol{margin:0 0 16px 22px;color:#334155}li{margin-bottom:6px}
+.callout{border-radius:10px;padding:14px 18px;margin:18px 0;font-size:14px;border-left:4px solid;background:#f8fafc;line-height:1.6}
+.callout-info{background:#f0f9ff;border-color:#0284c7;color:#0369a1}
+.callout-success{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.callout-warn{background:#fffbeb;border-color:#d97706;color:#b45309}
+.callout-danger{background:#fef2f2;border-color:#ef4444;color:#b91c1c}
+.callout strong{display:block;margin-bottom:4px;font-size:14.5px}
+.table-responsive{overflow-x:auto;margin:18px 0;border-radius:10px;border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;text-align:left}
+th{background:#f1f5f9;color:#1e293b;font-weight:750;padding:10px 14px;border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:10px 14px;border-bottom:1px solid var(--border);color:#334155;vertical-align:top}
+tr:last-child td{border-bottom:none}tr:nth-child(even){background:#fafafa}
+.badge{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:800;text-transform:uppercase}
+.badge-admin{background:#fee2e2;color:#b91c1c}.badge-all{background:#dcfce7;color:#15803d}.badge-warn{background:#fef3c7;color:#d97706}.badge-purple{background:#f3e8ff;color:#7e22ce}
+.step-container{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+.step-item{display:flex;gap:14px;background:#f8fafc;padding:12px 16px;border-radius:8px;border:1px solid var(--border);align-items:flex-start}
+.step-num{background:var(--primary);color:#fff;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;flex-shrink:0;margin-top:2px}
+.step-content strong{color:#1e293b;display:block;margin-bottom:2px}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0}
+.feature-card{background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.feature-card h4{margin:0;color:var(--primary-dark);font-size:14.5px;font-weight:800;display:flex;align-items:center;gap:6px}
+.feature-card p{margin:0;font-size:13px;color:#475569}
+.callout-admin{background:#fdf2f8;border-color:#db2777;color:#9d174d}
+h4{font-size:14.5px;font-weight:700;color:#334155;margin:14px 0 6px}
+.badge-user{background:#e0f2fe;color:#0369a1}
+code{background:#f1f5f9;color:#0f172a;padding:2px 6px;border-radius:5px;font-family:Consolas,monospace;font-size:12.5px}
+@media print{body{background:#fff;font-size:11pt}.top-navbar,.sidebar-toc,.btn-action{display:none!important}.layout-container{display:block;padding:0;max-width:100%}.content-area{border:none;box-shadow:none;padding:0}section{page-break-inside:avoid;margin-bottom:28px}h2{border-bottom:2px solid #7f1d1d}}
+@media(max-width:900px){.layout-container{grid-template-columns:1fr}.sidebar-toc{display:none}.content-area{padding:24px 18px}.doc-title{font-size:22px}}
+</style>
+</head>
+<body>
+
+<header class="top-navbar">
+  <div class="brand-container">
+    <img src="Logo.jpg" alt="Kulüp Logosu" class="brand-logo" onerror="this.style.display='none'">
+    <div class="brand-title">BKV Scrabble Kulübü</div>
+  </div>
+  <div class="nav-actions">
+    <button class="btn-action btn-back" onclick="guideBack()"><span>←</span> Uygulamaya Dön</button>
+    <button class="btn-action btn-print" onclick="window.print()"><span>📄</span> PDF Olarak Kaydet / Yazdır</button>
+  </div>
+</header>
+
+<div class="layout-container">
+<aside class="sidebar-toc">
+  <div class="toc-title">Rehber İçindekiler</div>
+  <ul class="toc-list">
+    <li><a href="#sec-giris" class="toc-link">1. Giriş ve İlk Kurulum</a></li>
+    <li><a href="#sec-yetkiler" class="toc-link">2. Roller ve Yetkiler</a></li>
+    <li><a href="#sec-dashboard" class="toc-link">3. Anasayfa, Görevler, Notlar</a></li>
+    <li><a href="#sec-portal" class="toc-link">4. Yönetim &amp; Öğrenci İşlemleri</a></li>
+    <li><a href="#sec-oyun" class="toc-link">5. Oyunlar</a></li>
+    <li><a href="#sec-lig" class="toc-link">6. Sıralama &amp; Lig</a></li>
+    <li><a href="#sec-turnuva" class="toc-link">7. Turnuvalar &amp; Ödüller</a></li>
+    <li><a href="#sec-kelime" class="toc-link">8. Kelime Bankası</a></li>
+    <li><a href="#sec-etkinlik" class="toc-link">9. Etkinlikler</a></li>
+    <li><a href="#sec-analitik" class="toc-link">10. Tablo &amp; Grafikler, Özet &amp; Rapor</a></li>
+    <li><a href="#sec-yerel" class="toc-link">11. Veriler Nerede Saklanır?</a></li>
+    <li><a href="#sec-ai" class="toc-link">🦅 12. Eagle Ai</a></li>
+  </ul>
+</aside>
+
+<main class="content-area">
+<div class="doc-header">
+  <img src="Logo.jpg" alt="Logo" onerror="this.style.display='none'">
+  <h1 class="doc-title">BİLGİ VE YÖNETİM SİSTEMİ</h1>
+  <div class="doc-subtitle">BKV Scrabble Kulübü — Resmi Kullanım Kılavuzu ve Sistem Rehberi</div>
+  <div class="doc-meta-pills">
+    <span class="meta-pill">🔤 Scrabble Kulübü</span>
+    <span class="meta-pill meta-pill-blue">☁️ Firebase Bulut</span>
+    <span class="meta-pill">📱 PWA Destekli</span>
+    <span class="meta-pill meta-pill-blue">🥇 Sıralama &amp; Lig</span>
+    <span class="meta-pill">📑 Sene Sonu Raporu</span>
+    <span class="meta-pill meta-pill-blue">🦅 Eagle Ai Asistanı</span>
+  </div>
+</div>
+
+<section id="sec-giris">
+  <h2><span>🚀</span> 1. Giriş ve İlk Kurulum</h2>
+  <p>BKV Scrabble Kulübü Bilgi ve Yönetim Sistemi; oyunları, skorları, sıralamayı, turnuvaları, kelime çalışmalarını, etkinlik satışını, yoklamayı, görevleri ve mesajlaşmayı tek yerden yönetir.</p>
+  <div class="callout callout-info"><strong>İlk yönetici:</strong> İlk kayıt olan hesap Misafir açılır; Firebase Console'da <code>scrabble_users</code> koleksiyonunda o e-postanın <code>role</code> alanını <code>admin</code> yapmanız gerekir. Sonraki üyelerin yetkisini yönetici Ayarlar &gt; Kayıtlı Üyeler'den verir.</div>
+  <div class="step-item"><div class="step-num">1</div><div class="step-content"><strong>Kayıt Ol:</strong> Ad Soyad, Sınıf/Şube (öğretmense "Öğretmen"), e-posta ve şifre yaz.</div></div>
+  <div class="step-item"><div class="step-num">2</div><div class="step-content"><strong>Giriş Yap:</strong> e-posta ve şifreyle giriş yap; aynı cihazda tekrar sorulmasın istersen "Beni Hatırla"yı işaretle.</div></div>
+  <p>Menü sekmeleri: Anasayfa • Yönetim/Öğrenci İşlemleri • Oyunlar • Sıralama &amp; Lig • Turnuvalar • Kelime Bankası • Etkinlikler • Belgeler • Tablo &amp; Grafikler • Ayarlar (yalnızca yönetici).</p>
+</section>
+
+<section id="sec-yetkiler">
+  <h2><span>🔐</span> 2. Roller ve Yetkiler</h2>
+  <div class="table-responsive"><table>
+    <tr><th>İşlem</th><th>Normal Üye</th><th>Yönetici</th></tr>
+    <tr><td>Görev tamamlama, not/alınacak ekleme, mesaj, talep formu</td><td>✅</td><td>✅</td></tr>
+    <tr><td>Oyun, maç skoru, kelime ve turnuva kaydı ekleme</td><td>✅</td><td>✅</td></tr>
+    <tr><td>Maç silme, sezon sıfırlama, grafik sıfırlama</td><td>—</td><td>✅</td></tr>
+    <tr><td>Görev atama, yoklama, kazanım defteri, talep onayı</td><td>—</td><td>✅</td></tr>
+    <tr><td>📑 Özet &amp; Rapor, Ayarlar, üye yönetimi</td><td>—</td><td>✅</td></tr>
+  </table></div>
+</section>
+
+<section id="sec-dashboard">
+  <h2><span>📋</span> 3. Anasayfa, Görevler, Notlar ve Alınacaklar</h2>
+  <p>Anasayfada canlı kartlar (aktif görevler, toplam oyuncu, yaklaşan turnuva, mesajlar), <strong>Günlük Görev Tablosu</strong>, <strong>Ortak Not Defteri</strong> ve <strong>Alınacaklar Listesi</strong> bulunur.</p>
+  <ul>
+    <li><strong>Görevler</strong> her gün için ayrı kaydedilir; atanan öğrenci kutucuğu işaretleyerek tamamlar. Ekleme, düzenleme ve silme yöneticidedir.</li>
+    <li><strong>Notlar:</strong> yazarın adı ve zamanıyla kaydedilir; "Dışa Aktar (Word)" ile indirilir.</li>
+    <li><strong>Alınacaklar:</strong> tahta, taş seti, süre saati, skor kâğıdı gibi malzemeler; miktar × fiyat toplamı otomatik hesaplanır, Excel'e aktarılır.</li>
+  </ul>
+</section>
+
+<section id="sec-portal">
+  <h2><span>👑</span> 4. Yönetim ve Öğrenci İşlemleri</h2>
+  <ul>
+    <li><strong>Mesajlar:</strong> bireysel, sınıf/şube veya genel duyuru (yalnızca yönetici).</li>
+    <li><strong>Talep formları:</strong> kulüpten ayrılma, mazeret/izin ve proje/etkinlik önerisi; yönetici onaylar veya reddeder ve açıklama yazar.</li>
+    <li><strong>Yoklama:</strong> Geldi / Gelmedi / İzinli / Raporlu / Faaliyet; Excel'e aktarılır.</li>
+    <li><strong>Kazanım Defteri:</strong> etkinlik tarihi, konu ve kazanım açıklaması kaydedilir.</li>
+  </ul>
+</section>
+
+<section id="sec-oyun">
+  <h2><span>🎲</span> 5. Oyunlar</h2>
+  <p>Planlanan ve oynanan Scrabble oyunlarını takip eder. Sekmeler: 📋 Oyunlar, ➕ Yeni Oyun, 📊 Özet, 🧰 Araçlar &amp; Kurallar.</p>
+  <div class="step-item"><div class="step-num">1</div><div class="step-content"><strong>Oyun adı ve türü:</strong> Klasik Scrabble, Blitz, Takım Maçı, Turnuva Turu, Antrenman Oyunu veya Kelime Bulmaca.</div></div>
+  <div class="step-item"><div class="step-num">2</div><div class="step-content"><strong>Oyuncu sayısı, başlangıç tarihi ve oyun gününe kadar süre</strong> (14-60 gün) ve hakem/sorumlu ekip.</div></div>
+  <div class="step-item"><div class="step-num">3</div><div class="step-content"><strong>"Oyunu Başlat":</strong> kart ilerleme çubuğu oyun gününe kalan süreyi gösterir. Liste Tümü / Hazırlıkta / Hazır olanlar diye süzülür.</div></div>
+  <h3>⏱️ Tur Süresi Hesaplayıcı</h3>
+  <p>Araçlar sekmesinde oyuncu sayısı ve hamle süresi (30/60/90/120/180 sn) seçilince bir turun toplam süresi dakika olarak görünür.</p>
+  <h3>📖 Altın Kurallar ve Oyun Dili Rehberi</h3>
+  <p>Sıraya ve süreye uyma, sözlükten itiraz, saygılı üslup ve düzenli kelime çalışması; açılır listede kullanılacak/kaçınılacak ifadeler yer alır.</p>
+</section>
+
+<section id="sec-lig">
+  <h2><span>🥇</span> 6. Sıralama &amp; Lig</h2>
+  <p>Maç skorlarını kaydeder ve puan tablosunu otomatik hesaplar.</p>
+  <div class="step-item"><div class="step-num">1</div><div class="step-content"><strong>➕ Maç Ekle:</strong> tarih, (isteğe bağlı) maç adı, iki oyuncunun adı ve skorları. Oyuncu adı yazarken kayıtlı öğrenciler önerilir; farklı bir ad da yazılabilir.</div></div>
+  <div class="step-item"><div class="step-num">2</div><div class="step-content"><strong>🥇 Puan Tablosu:</strong> galibiyet 2, beraberlik 1, mağlubiyet 0 puan. Sıralama: puan → ortalama skor farkı → en yüksek skor. O/G/B/M, ortalama skor, en yüksek skor ve seri görünür.</div></div>
+  <div class="step-item"><div class="step-num">3</div><div class="step-content"><strong>📜 Maçlar:</strong> geçmiş maçları arar; yönetici maçı silebilir, "↺ Sezonu Sıfırla" ile tüm maçları siler (önce ⬇️ Excel ile yedek alın).</div></div>
+</section>
+
+<section id="sec-turnuva">
+  <h2><span>🏆</span> 7. Turnuvalar ve Ödüller</h2>
+  <p>Önce turnuvayı seçin (veya adını yazın, örn. <em>BKV Scrabble Kupası 2026</em>), sonra sezonu seçin ya da ➕ Yeni Sezon ile oluşturun. Alt sekmeler:</p>
+  <ul>
+    <li><strong>📊 Genel Bakış:</strong> toplam maliyet, ödül/burs geliri, net sonuç ve hedef ilerlemesi.</li>
+    <li><strong>💰 Bütçe:</strong> kayıt ücreti, ulaşım, konaklama, yemek, kıyafet/rozet gibi giderler ve kimin karşıladığı.</li>
+    <li><strong>📝 Hazırlık:</strong> kelime çalışması, antrenman oyunu, anagram/bingo, blitz pratiği; süre, katılanlar, oynanan oyun, bingo sayısı, en yüksek skor.</li>
+    <li><strong>🏆 Ödüller &amp; Sonuçlar:</strong> şampiyonluk, derece, en yüksek skor, en iyi takım, katılım belgesi.</li>
+    <li><strong>🗂️ Tüm Turnuvalar:</strong> karşılaştırma; ⬇️ CSV ve 🖨️ Rapor düğmeleri.</li>
+  </ul>
+</section>
+
+<section id="sec-kelime">
+  <h2><span>🔤</span> 8. Kelime Bankası</h2>
+  <p>Çalışılan kelimeleri saklar: kelime, anlam/not, tür (Kısa Kelime, Yüksek Puanlı, Bingo), kategori (2 harfli, 3 harfli, yüksek puanlı harfler, bingo 7-8 harf, ek &amp; çekim, sözlük kuralları), kaynak ve öğrenme seviyesi (%). Üstte özet kartlar, arama ve filtreler vardır; ⬇️ CSV ile liste indirilir. Geçerlilik kontrolünde kulüpçe kararlaştırılan sözlük (örn. TDK) esas alınmalıdır.</p>
+</section>
+
+<section id="sec-etkinlik">
+  <h2><span>🎟️</span> 9. Etkinlikler</h2>
+  <p>Barkod oluşturma/yazdırma, barkodlu ürün ve bilet tanımlama (yönetici), kasa ekranında satış (stok otomatik düşer), satış geçmişi ve etkinlik katılımcılarının ödeme takibi (dekont yükleme) bu sekmededir.</p>
+</section>
+
+<section id="sec-analitik">
+  <h2><span>📊</span> 10. Tablo &amp; Grafikler ve Özet &amp; Rapor</h2>
+  <p>Üstteki düğmelerle üç görünüm seçilir: <strong>📈 Grafikler</strong> (aylık oyun sayısı, satış cirosu, yoklama oranı), <strong>📋 Tablo</strong> (Excel dosyası görüntüleme/düzenleme) ve yöneticilere özel <strong>📑 Özet &amp; Rapor</strong>.</p>
+  <h3>📑 Özet &amp; Rapor (Yönetici)</h3>
+  <ul>
+    <li>Dönem seçilir: bu yıl, eğitim yılı, son 90/30 gün, tüm zamanlar.</li>
+    <li>Görevler: yapılan/yapılamayan, en çok / en az / hiç yapanlar, en çok aksayan görevler.</li>
+    <li>Talepler: karşılanan (onaylı), karşılanmayan (reddedilen), bekleyen; yoklama; kazanım defteri; turnuva, oyun ve satış özeti; 🥇 lig özeti (oynanan maç, ortalama/en yüksek skor, ilk 5).</li>
+    <li><strong>🦅 Eagle Ai ile yorumla</strong> rapora yapay zekâ değerlendirmesi ekler (internet gerekir); <strong>🖨️ Yazdır / PDF</strong> ve <strong>⬇️ Excel</strong> ile dışa aktarılır.</li>
+    <li>Eagle Ai'a <em>"sene sonu raporu hazırla"</em> demek de raporu açıp hazırlatır.</li>
+  </ul>
+  <div class="callout callout-info">Görevler her gün sıfırlandığı için sayılar "gün" bazındadır; bir görev yapıldığında tüm sorumlularına yazılır.</div>
+</section>
+
+<section id="sec-yerel">
+  <h2><span>☁️</span> 11. Veriler Nerede Saklanır?</h2>
+  <div class="callout callout-info"><strong>Bulut (Firebase):</strong> Veriler Google Firebase üzerinde saklanır ve cihazlar arasında canlı eşitlenir. Giriş e-posta ve şifreyle (Firebase Authentication) yapılır.</div>
+  <ul>
+    <li><strong>İlk yönetici:</strong> Sisteme ilk kayıt olan hesap "Misafir" açılır. Firebase Console &gt; Firestore &gt; <code>scrabble_users</code> içinde bu e-postanın belgesinde <code>role</code> alanını <code>admin</code> yapın; sonra yönetici diğer üyelere Ayarlar'dan yetki verir.</li>
+    <li>Önemli kayıtları (sezon sonu, lig) düzenli olarak Excel/CSV olarak indirin.</li>
+    <li>Uygulama PWA olarak telefona veya bilgisayara kurulabilir.</li>
+  </ul>
+</section>
+
+<section id="sec-ai">
+  <h2><span>🦅</span> 12. Eagle Ai Asistanı</h2>
+  <p>Eagle Ai, panele entegre yapay zekâ asistanıdır: Scrabble kuralları ve strateji, kelime çalışması, panelin kullanımı ve (yöneticiler için) görev, yoklama, not ve rapor işlemleri. Üst arama çubuğundan, Anasayfa kartından veya telefondaki yüzen 🦅 balonundan ulaşılır. Yapay zekâ yanılabilir; kural, puan ve kelime geçerliliğini sözlükten/kural kitapçığından doğrulayın. Eagle Ai internet bağlantısı ve yönetici tarafından tanımlı bir API anahtarı gerektirir.</p>
+</section>
+
+<div style="text-align:center;margin-top:50px;padding-top:20px;border-top:1px solid var(--border);color:var(--text-muted);font-size:13px">
+  © BJK-Kabataş Vakfı Özel Okulları • Scrabble Kulübü Bilgi ve Yönetim Sistemi • Tüm Hakları Saklıdır.<br>Kılavuz son güncelleme: 16 Aralık 2026 — Kılavuz, yazılımın güncel sürümüne göre (Eagle Ai adı, barkod/satış kasası, Sertifika Düzenleyici, oyun paneli, renk temaları) Scrabble Kulübü için uyarlandı.
+</div>
+</main>
+</div>
+
+<script>
+// Panel içinde (iframe) açıldıysa katmanı kapat; doğrudan açıldıysa geri git / sekmeyi kapat.
+function guideBack(){
+  if(window.parent&&window.parent!==window){window.parent.postMessage('bkv-guide-close','*');return;}
+  if(history.length>1){history.back();}else{window.close();}
+}
+</script>
+<style>@media print{.btn-back{display:none!important}}</style>
+</body>
+</html>

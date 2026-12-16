@@ -1,0 +1,24 @@
+{
+  "name": "BKV Scrabble Kulübü",
+  "short_name": "BKV Scrabble",
+  "description": "Scrabble Kulübü Bilgi ve Yönetim Paneli",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8ff",
+  "theme_color": "#1b4e99",
+  "orientation": "any",
+  "lang": "tr",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "Logo.jpg",
+      "sizes": "1005x1005",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+// Firebase Console → Firestore Database → Rules sekmesine yapıştırıp "Publish" deyin.
+// Proje: bkvscrabblekulububyaua  ·  index.html tüm koleksiyonları "scrabble_" önekiyle kullanır (FS_PREFIX).
+// UYARI: Bunu yalnızca BKV_USE_AUTH = true olan index.html yayında ve ilk yönetici hesabı Console'dan 'admin' yapıldıktan sonra yayınlayın.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.token.email.lower(); }
+    function isAdmin() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/scrabble_users/$(me()))
+        && get(/databases/$(database)/documents/scrabble_users/$(me())).data.role == 'admin';
+    }
+
+    // Üyeler (scrabble_users, belge kimliği = küçük harfli e-posta): giriş yapan herkes listeyi okuyabilir (şifre alanı yok).
+    // Kendi kaydını yalnızca 'guest' olarak oluşturabilir (Google / kayıt ekranı); rol, üye türü ve e-posta değişikliği yalnızca yönetici.
+    match /scrabble_users/{id} {
+      allow read: if signedIn();
+      allow create: if isAdmin() || (signedIn() && id == me() && request.resource.data.role == 'guest');
+      allow update: if isAdmin() || (signedIn() && id == me()
+                        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role', 'userType', 'email']));
+      allow delete: if isAdmin();
+    }
+
+    // Eagle Ai sohbet anahtarı (scrabble_user_secrets/{e-posta}): yalnızca sahibi okuyup yazabilir
+    match /scrabble_user_secrets/{id} {
+      allow read, write: if signedIn() && id == me();
+    }
+
+    // Arka plan bildirim (FCM) kayıtları (scrabble_push_tokens/{token}): kullanıcı yalnızca kendi e-postasıyla kayıt yazabilir/silebilir.
+    // (Bildirimi gönderen sunucu tarafı Admin SDK kullanıyorsa kurallardan etkilenmez.)
+    match /scrabble_push_tokens/{token} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.email == me();
+      allow update: if signedIn() && request.resource.data.email == me() && resource.data.email == me();
+      allow delete: if signedIn() && (resource.data.email == me() || isAdmin());
+    }
+
+    // Diğer tüm koleksiyonlar (scrabble_tasks, scrabble_messages, scrabble_events, scrabble_club_calendar …): giriş yapmış kullanıcılar
+    // (ilk aşama; sonra koleksiyon koleksiyon sıkılaştırılabilir)
+    match /{col}/{docId} {
+      allow read, write: if signedIn() && !(col in ['scrabble_users', 'scrabble_user_secrets', 'scrabble_push_tokens']);
+    }
+    match /{col}/{docId}/{sub=**} {
+      allow read, write: if signedIn() && !(col in ['scrabble_users', 'scrabble_user_secrets', 'scrabble_push_tokens']);
+    }
+  }
+}
