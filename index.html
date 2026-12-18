@@ -65,7 +65,7 @@
     <!-- 📱 PWA (Progressive Web App) Desteği -->
     <link rel="manifest" href="manifest.json">
     
-    <meta name="theme-color" content="#1b4e99">
+    <meta name="theme-color" content="#385d49">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -572,12 +572,12 @@
         }
         body.theme-orange #login-screen { --lg-d:#7c1219; --lg-m:#ea0c19; --lg-l:#fd747b; --lg-bg:#fff8f1; --lg-ink:#3b0a0d; --lg-mute:#8a585b; --lg-line:#f3cbcd; }
         body.theme-green  #login-screen { --lg-d:#4e0a06; --lg-m:#960e05; --lg-l:#e7756e; --lg-bg:#fbf2f2; --lg-ink:#2e0d0b; --lg-mute:#7f5c5a; --lg-line:#e9d0cf; }
-        body.theme-red    #login-screen { --lg-d:#7f1d24; --lg-m:#c62834; --lg-l:#fca5ac; --lg-bg:#fff5f5; --lg-ink:#3b0d10; --lg-mute:#8a5f62; --lg-line:#f3d0d3; }
-body.theme-ocean    #login-screen { --lg-d:#1d457f; --lg-m:#2869c6; --lg-l:#a5c9fc; --lg-bg:#f5f8ff; --lg-ink:#0d1f3b; --lg-mute:#5f708a; --lg-line:#d0dff3; }
-body.theme-forest    #login-screen { --lg-d:#1d7f3f; --lg-m:#28c65e; --lg-l:#a5fcc2; --lg-bg:#f5fff9; --lg-ink:#0d3b1d; --lg-mute:#5f8a6e; --lg-line:#d0f3dc; }
-body.theme-violet    #login-screen { --lg-d:#4c1d7f; --lg-m:#7328c6; --lg-l:#cea5fc; --lg-bg:#fbf5ff; --lg-ink:#230d3b; --lg-mute:#745f8a; --lg-line:#e0d0f3; }
-body.theme-amber    #login-screen { --lg-d:#7f5c1d; --lg-m:#c68d28; --lg-l:#fcdca5; --lg-bg:#fffcf5; --lg-ink:#3b2b0d; --lg-mute:#8a7b5f; --lg-line:#f3e6d0; }
-body.theme-teal    #login-screen { --lg-d:#1d7f7b; --lg-m:#28c6bf; --lg-l:#a5fcf8; --lg-bg:#f5ffff; --lg-ink:#0d3b3a; --lg-mute:#5f8a88; --lg-line:#d0f3f1; }
+        body.theme-red    #login-screen { --lg-d:#603136; --lg-m:#984a52; --lg-l:#e5b4ba; --lg-bg:#fcf7f7; --lg-ink:#2c1618; --lg-mute:#796466; --lg-line:#e9d5d7; }
+body.theme-ocean    #login-screen { --lg-d:#32445d; --lg-m:#4c6993; --lg-l:#b5c8e3; --lg-bg:#f7f8fc; --lg-ink:#161e2a; --lg-mute:#636b77; --lg-line:#d5dde8; }
+body.theme-forest    #login-screen { --lg-d:#385d49; --lg-m:#549171; --lg-l:#bbe0cd; --lg-bg:#f8fcfa; --lg-ink:#192a22; --lg-mute:#687870; --lg-line:#d8e7df; }
+body.theme-violet    #login-screen { --lg-d:#46395a; --lg-m:#6b578d; --lg-l:#c9bdde; --lg-bg:#faf8fc; --lg-ink:#201a29; --lg-mute:#6e6877; --lg-line:#ddd9e6; }
+body.theme-amber    #login-screen { --lg-d:#5e4934; --lg-m:#93714e; --lg-l:#e2cdb7; --lg-bg:#fcfaf7; --lg-ink:#2b2117; --lg-mute:#786f65; --lg-line:#e8dfd6; }
+body.theme-teal    #login-screen { --lg-d:#365d58; --lg-m:#529289; --lg-l:#bae1db; --lg-bg:#f7fcfb; --lg-ink:#192b28; --lg-mute:#677876; --lg-line:#d8e7e5; }
         body.theme-pink   #login-screen { --lg-d:#831822; --lg-m:#db2738; --lg-l:#f9b8a8; --lg-bg:#fff5f9; --lg-ink:#3d0f14; --lg-mute:#8a5f63; --lg-line:#f3d3d6; }
         body.theme-orange #login-screen, body.theme-green #login-screen, body.theme-red #login-screen, body.theme-pink #login-screen { --lg-g: linear-gradient(155deg, var(--lg-d) 0%, color-mix(in srgb, var(--lg-d) 55%, var(--lg-m)) 55%, var(--lg-m) 100%); }
         body.theme-ocean #login-screen, body.theme-forest #login-screen, body.theme-violet #login-screen, body.theme-amber #login-screen, body.theme-teal #login-screen { --lg-g: linear-gradient(155deg, var(--lg-d) 0%, color-mix(in srgb, var(--lg-d) 55%, var(--lg-m)) 55%, var(--lg-m) 100%); }
@@ -753,6 +753,8 @@ body.theme-teal    #login-screen { --lg-d:#1d7f7b; --lg-m:#28c6bf; --lg-l:#a5fcf
         .lg-cloud.c1 { animation-delay: -12s; }
         @keyframes lgDrift { from { transform: translateX(-140px); } to { transform: translateX(700px); } }
         .lg-glow { animation: lgPulse 3.6s ease-in-out infinite; }
+        .lg-bob { animation: lgBob 3.4s ease-in-out infinite; animation-delay: var(--b, 0s); }
+        @keyframes lgBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
         @keyframes lgPulse { 0%,100% { opacity: .18; } 50% { opacity: .55; } }
         .lg-sera { animation: lgFade 1.2s ease both .3s; }
         .lg-plac { transform-box: fill-box; transform-origin: 50% 100%; transform: scale(0); animation: lgPop .7s cubic-bezier(.3,1.6,.4,1) forwards; animation-delay: var(--d); }
@@ -864,12 +866,12 @@ body.theme-teal    #login-screen { --lg-d:#1d7f7b; --lg-m:#28c6bf; --lg-l:#a5fcf
         }
         body.theme-orange.lg-classic-only #login-screen { background: radial-gradient(circle at top left, rgba(255, 250, 240, 0.9) 0%, rgba(255, 213, 215, 0.92) 40%, rgba(251, 60, 70, 0.95) 100%) !important; }
         body.theme-green.lg-classic-only  #login-screen { background: radial-gradient(circle at top left, rgba(253, 237, 236, 0.9) 0%, rgba(243, 171, 167, 0.92) 40%, rgba(211, 61, 52, 0.95) 100%) !important; }
-        body.theme-red.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(255, 241, 242, 0.9) 0%, rgba(254, 205, 209, 0.92) 40%, rgba(244, 63, 78, 0.95) 100%) !important; }
-body.theme-ocean.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(241, 247, 255, 0.9) 0%, rgba(205, 225, 254, 0.92) 40%, rgba(63, 138, 244, 0.95) 100%) !important; }
-body.theme-forest.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(241, 255, 246, 0.9) 0%, rgba(205, 254, 221, 0.92) 40%, rgba(63, 244, 123, 0.95) 100%) !important; }
-body.theme-violet.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(248, 241, 255, 0.9) 0%, rgba(228, 205, 254, 0.92) 40%, rgba(148, 63, 244, 0.95) 100%) !important; }
-body.theme-amber.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(255, 250, 241, 0.9) 0%, rgba(254, 236, 205, 0.92) 40%, rgba(244, 178, 63, 0.95) 100%) !important; }
-body.theme-teal.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(241, 255, 254, 0.9) 0%, rgba(205, 254, 252, 0.92) 40%, rgba(63, 244, 235, 0.95) 100%) !important; }
+        body.theme-red.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(251, 243, 244, 0.9) 0%, rgba(241, 213, 217, 0.92) 40%, rgba(197, 97, 109, 0.95) 100%) !important; }
+body.theme-ocean.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(243, 247, 251, 0.9) 0%, rgba(214, 224, 240, 0.92) 40%, rgba(100, 138, 193, 0.95) 100%) !important; }
+body.theme-forest.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(245, 251, 247, 0.9) 0%, rgba(217, 238, 227, 0.92) 40%, rgba(111, 187, 147, 0.95) 100%) !important; }
+body.theme-violet.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(247, 245, 250, 0.9) 0%, rgba(225, 218, 237, 0.92) 40%, rgba(140, 114, 183, 0.95) 100%) !important; }
+body.theme-amber.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(251, 247, 244, 0.9) 0%, rgba(239, 227, 215, 0.92) 40%, rgba(192, 148, 103, 0.95) 100%) !important; }
+body.theme-teal.lg-classic-only    #login-screen { background: radial-gradient(circle at top left, rgba(244, 251, 250, 0.9) 0%, rgba(217, 239, 236, 0.92) 40%, rgba(109, 188, 177, 0.95) 100%) !important; }
         body.theme-pink.lg-classic-only   #login-screen { background: radial-gradient(circle at top left, rgba(255, 241, 245, 0.9) 0%, rgba(252, 231, 233, 0.92) 40%, rgba(241, 156, 164, 0.95) 100%) !important; }
         .login-box { width: 400px; max-width: 100%; margin: auto; padding: 40px; text-align: center; border-radius: 25px; box-shadow: 0 15px 35px rgba(0,0,0,0.2); }
         /* Masaüstünde eski ekran: yükseklik aynı, kutu biraz daha geniş */
@@ -976,227 +978,227 @@ body.theme-teal.lg-classic-only    #login-screen { background: radial-gradient(c
 
         /* 🍷 3. KRALİYET YAKUTU & BORDEAUX TEMASI (Royal Ruby Velvet) */
         body.theme-red { 
-            background: radial-gradient(circle at top left, #fef2f2 0%, #fee2e4 35%, #fecace 65%, #ef4451 90%, #991b24 100%) !important; 
-            color: #4c050b !important; 
+            background: radial-gradient(circle at top left, #fbf4f4 0%, #f7e7e8 35%, #f0d3d6 65%, #c3646f 90%, #73363c 100%) !important; 
+            color: #361418 !important; 
         }
 body.theme-ocean { 
-            background: radial-gradient(circle at top left, #f2f6fe 0%, #e2edfe 35%, #cadffe 65%, #448aef 90%, #1b4e99 100%) !important; 
-            color: #05234c !important; 
+            background: radial-gradient(circle at top left, #f4f6fa 0%, #e7edf6 35%, #d3deef 65%, #668abe 90%, #374e6f 100%) !important; 
+            color: #152234 !important; 
         }
 body.theme-forest { 
-            background: radial-gradient(circle at top left, #f2fef7 0%, #e2feec 35%, #cafedc 65%, #44ef7e 90%, #1b9946 100%) !important; 
-            color: #054c1d !important; 
+            background: radial-gradient(circle at top left, #f5faf8 0%, #e9f5ef 35%, #d7ede2 65%, #72b993 90%, #3e6e55 100%) !important; 
+            color: #193325 !important; 
         }
 body.theme-violet { 
-            background: radial-gradient(circle at top left, #f9f2fe 0%, #efe2fe 35%, #e3cafe 65%, #9544ef 90%, #571b99 100%) !important; 
-            color: #26054c !important; 
+            background: radial-gradient(circle at top left, #f7f5fa 0%, #ede9f4 35%, #e0d8ec 65%, #8c74b5 90%, #50406b 100%) !important; 
+            color: #231a32 !important; 
         }
 body.theme-amber { 
-            background: radial-gradient(circle at top left, #fefbf2 0%, #fef4e2 35%, #feebca 65%, #efb244 90%, #996c1b 100%) !important; 
-            color: #4c3205 !important; 
+            background: radial-gradient(circle at top left, #faf8f4 0%, #f6efe8 35%, #efe2d5 65%, #bd946a 90%, #6f5539 100%) !important; 
+            color: #342516 !important; 
         }
 body.theme-teal { 
-            background: radial-gradient(circle at top left, #f2fefe 0%, #e2fefd 35%, #cafefc 65%, #44efe8 90%, #1b9994 100%) !important; 
-            color: #054c48 !important; 
+            background: radial-gradient(circle at top left, #f5fafa 0%, #e9f5f3 35%, #d6eeeb 65%, #6fbab0 90%, #3c6e67 100%) !important; 
+            color: #18342f !important; 
         }
-        body.theme-red h1, body.theme-red h2, body.theme-red h3, body.theme-red .modern-header-title { color: #991b24 !important; }
-body.theme-ocean h1, body.theme-ocean h2, body.theme-ocean h3, body.theme-ocean .modern-header-title { color: #1b4e99 !important; }
-body.theme-forest h1, body.theme-forest h2, body.theme-forest h3, body.theme-forest .modern-header-title { color: #1b9946 !important; }
-body.theme-violet h1, body.theme-violet h2, body.theme-violet h3, body.theme-violet .modern-header-title { color: #571b99 !important; }
-body.theme-amber h1, body.theme-amber h2, body.theme-amber h3, body.theme-amber .modern-header-title { color: #996c1b !important; }
-body.theme-teal h1, body.theme-teal h2, body.theme-teal h3, body.theme-teal .modern-header-title { color: #1b9994 !important; }
-        body.theme-red .tab-btn { color: #991b24 !important; }
-body.theme-ocean .tab-btn { color: #1b4e99 !important; }
-body.theme-forest .tab-btn { color: #1b9946 !important; }
-body.theme-violet .tab-btn { color: #571b99 !important; }
-body.theme-amber .tab-btn { color: #996c1b !important; }
-body.theme-teal .tab-btn { color: #1b9994 !important; }
+        body.theme-red h1, body.theme-red h2, body.theme-red h3, body.theme-red .modern-header-title { color: #73363c !important; }
+body.theme-ocean h1, body.theme-ocean h2, body.theme-ocean h3, body.theme-ocean .modern-header-title { color: #374e6f !important; }
+body.theme-forest h1, body.theme-forest h2, body.theme-forest h3, body.theme-forest .modern-header-title { color: #3e6e55 !important; }
+body.theme-violet h1, body.theme-violet h2, body.theme-violet h3, body.theme-violet .modern-header-title { color: #50406b !important; }
+body.theme-amber h1, body.theme-amber h2, body.theme-amber h3, body.theme-amber .modern-header-title { color: #6f5539 !important; }
+body.theme-teal h1, body.theme-teal h2, body.theme-teal h3, body.theme-teal .modern-header-title { color: #3c6e67 !important; }
+        body.theme-red .tab-btn { color: #73363c !important; }
+body.theme-ocean .tab-btn { color: #374e6f !important; }
+body.theme-forest .tab-btn { color: #3e6e55 !important; }
+body.theme-violet .tab-btn { color: #50406b !important; }
+body.theme-amber .tab-btn { color: #6f5539 !important; }
+body.theme-teal .tab-btn { color: #3c6e67 !important; }
         body.theme-red .tab-btn.active {
             background: #ffffff !important;
-            color: #c62834 !important;
-            box-shadow: 0 3px 10px rgba(190, 18, 33, 0.16) !important;
+            color: #984a52 !important;
+            box-shadow: 0 3px 10px rgba(140, 56, 66, 0.16) !important;
             border: 1px solid rgba(255, 255, 255, 0.95) !important;
         }
 body.theme-ocean .tab-btn.active {
             background: #ffffff !important;
-            color: #2869c6 !important;
-            box-shadow: 0 3px 10px rgba(18, 90, 190, 0.16) !important;
+            color: #4c6993 !important;
+            box-shadow: 0 3px 10px rgba(58, 90, 135, 0.16) !important;
             border: 1px solid rgba(255, 255, 255, 0.95) !important;
         }
 body.theme-forest .tab-btn.active {
             background: #ffffff !important;
-            color: #28c65e !important;
-            box-shadow: 0 3px 10px rgba(18, 190, 75, 0.16) !important;
+            color: #549171 !important;
+            box-shadow: 0 3px 10px rgba(67, 133, 97, 0.16) !important;
             border: 1px solid rgba(255, 255, 255, 0.95) !important;
         }
 body.theme-violet .tab-btn.active {
             background: #ffffff !important;
-            color: #7328c6 !important;
-            box-shadow: 0 3px 10px rgba(98, 18, 190, 0.16) !important;
+            color: #6b578d !important;
+            box-shadow: 0 3px 10px rgba(91, 70, 129, 0.16) !important;
             border: 1px solid rgba(255, 255, 255, 0.95) !important;
         }
 body.theme-amber .tab-btn.active {
             background: #ffffff !important;
-            color: #c68d28 !important;
-            box-shadow: 0 3px 10px rgba(190, 126, 18, 0.16) !important;
+            color: #93714e !important;
+            box-shadow: 0 3px 10px rgba(135, 97, 61, 0.16) !important;
             border: 1px solid rgba(255, 255, 255, 0.95) !important;
         }
 body.theme-teal .tab-btn.active {
             background: #ffffff !important;
-            color: #28c6bf !important;
-            box-shadow: 0 3px 10px rgba(18, 190, 181, 0.16) !important;
+            color: #529289 !important;
+            box-shadow: 0 3px 10px rgba(65, 133, 123, 0.16) !important;
             border: 1px solid rgba(255, 255, 255, 0.95) !important;
         }
         body.theme-red .aero-btn { 
-            background: linear-gradient(to bottom, #ffffff 0%, #fef2f2 45%, #fee2e4 50%, #fecace 100%); 
-            border-color: #c62834; 
-            color: #7f1d24; 
+            background: linear-gradient(to bottom, #ffffff 0%, #fbf4f4 45%, #f7e7e8 50%, #f0d3d6 100%); 
+            border-color: #984a52; 
+            color: #603136; 
         }
 body.theme-ocean .aero-btn { 
-            background: linear-gradient(to bottom, #ffffff 0%, #f2f6fe 45%, #e2edfe 50%, #cadffe 100%); 
-            border-color: #2869c6; 
-            color: #1d457f; 
+            background: linear-gradient(to bottom, #ffffff 0%, #f4f6fa 45%, #e7edf6 50%, #d3deef 100%); 
+            border-color: #4c6993; 
+            color: #32445d; 
         }
 body.theme-forest .aero-btn { 
-            background: linear-gradient(to bottom, #ffffff 0%, #f2fef7 45%, #e2feec 50%, #cafedc 100%); 
-            border-color: #28c65e; 
-            color: #1d7f3f; 
+            background: linear-gradient(to bottom, #ffffff 0%, #f5faf8 45%, #e9f5ef 50%, #d7ede2 100%); 
+            border-color: #549171; 
+            color: #385d49; 
         }
 body.theme-violet .aero-btn { 
-            background: linear-gradient(to bottom, #ffffff 0%, #f9f2fe 45%, #efe2fe 50%, #e3cafe 100%); 
-            border-color: #7328c6; 
-            color: #4c1d7f; 
+            background: linear-gradient(to bottom, #ffffff 0%, #f7f5fa 45%, #ede9f4 50%, #e0d8ec 100%); 
+            border-color: #6b578d; 
+            color: #46395a; 
         }
 body.theme-amber .aero-btn { 
-            background: linear-gradient(to bottom, #ffffff 0%, #fefbf2 45%, #fef4e2 50%, #feebca 100%); 
-            border-color: #c68d28; 
-            color: #7f5c1d; 
+            background: linear-gradient(to bottom, #ffffff 0%, #faf8f4 45%, #f6efe8 50%, #efe2d5 100%); 
+            border-color: #93714e; 
+            color: #5e4934; 
         }
 body.theme-teal .aero-btn { 
-            background: linear-gradient(to bottom, #ffffff 0%, #f2fefe 45%, #e2fefd 50%, #cafefc 100%); 
-            border-color: #28c6bf; 
-            color: #1d7f7b; 
+            background: linear-gradient(to bottom, #ffffff 0%, #f5fafa 45%, #e9f5f3 50%, #d6eeeb 100%); 
+            border-color: #529289; 
+            color: #365d58; 
         }
         body.theme-red .aero-btn:hover { 
-            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #fef2f2 50%, #fca5ac 100%); 
+            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #fbf4f4 50%, #e5b4ba 100%); 
         }
 body.theme-ocean .aero-btn:hover { 
-            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f2f6fe 50%, #a5c9fc 100%); 
+            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f4f6fa 50%, #b5c8e3 100%); 
         }
 body.theme-forest .aero-btn:hover { 
-            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f2fef7 50%, #a5fcc2 100%); 
+            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f5faf8 50%, #bbe0cd 100%); 
         }
 body.theme-violet .aero-btn:hover { 
-            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f9f2fe 50%, #cea5fc 100%); 
+            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f7f5fa 50%, #c9bdde 100%); 
         }
 body.theme-amber .aero-btn:hover { 
-            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #fefbf2 50%, #fcdca5 100%); 
+            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #faf8f4 50%, #e2cdb7 100%); 
         }
 body.theme-teal .aero-btn:hover { 
-            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f2fefe 50%, #a5fcf8 100%); 
+            background: linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, #f5fafa 50%, #bae1db 100%); 
         }
         body.theme-red .aero-input { 
-            border-color: #fca5ac; 
-            color: #7f1d24; 
+            border-color: #e5b4ba; 
+            color: #603136; 
         }
 body.theme-ocean .aero-input { 
-            border-color: #a5c9fc; 
-            color: #1d457f; 
+            border-color: #b5c8e3; 
+            color: #32445d; 
         }
 body.theme-forest .aero-input { 
-            border-color: #a5fcc2; 
-            color: #1d7f3f; 
+            border-color: #bbe0cd; 
+            color: #385d49; 
         }
 body.theme-violet .aero-input { 
-            border-color: #cea5fc; 
-            color: #4c1d7f; 
+            border-color: #c9bdde; 
+            color: #46395a; 
         }
 body.theme-amber .aero-input { 
-            border-color: #fcdca5; 
-            color: #7f5c1d; 
+            border-color: #e2cdb7; 
+            color: #5e4934; 
         }
 body.theme-teal .aero-input { 
-            border-color: #a5fcf8; 
-            color: #1d7f7b; 
+            border-color: #bae1db; 
+            color: #365d58; 
         }
         body.theme-red .aero-input:focus { 
-            border-color: #c62834; 
-            box-shadow: 0 0 10px rgba(190, 18, 33, 0.35); 
+            border-color: #984a52; 
+            box-shadow: 0 0 10px rgba(140, 56, 66, 0.35); 
         }
 body.theme-ocean .aero-input:focus { 
-            border-color: #2869c6; 
-            box-shadow: 0 0 10px rgba(18, 90, 190, 0.35); 
+            border-color: #4c6993; 
+            box-shadow: 0 0 10px rgba(58, 90, 135, 0.35); 
         }
 body.theme-forest .aero-input:focus { 
-            border-color: #28c65e; 
-            box-shadow: 0 0 10px rgba(18, 190, 75, 0.35); 
+            border-color: #549171; 
+            box-shadow: 0 0 10px rgba(67, 133, 97, 0.35); 
         }
 body.theme-violet .aero-input:focus { 
-            border-color: #7328c6; 
-            box-shadow: 0 0 10px rgba(98, 18, 190, 0.35); 
+            border-color: #6b578d; 
+            box-shadow: 0 0 10px rgba(91, 70, 129, 0.35); 
         }
 body.theme-amber .aero-input:focus { 
-            border-color: #c68d28; 
-            box-shadow: 0 0 10px rgba(190, 126, 18, 0.35); 
+            border-color: #93714e; 
+            box-shadow: 0 0 10px rgba(135, 97, 61, 0.35); 
         }
 body.theme-teal .aero-input:focus { 
-            border-color: #28c6bf; 
-            box-shadow: 0 0 10px rgba(18, 190, 181, 0.35); 
+            border-color: #529289; 
+            box-shadow: 0 0 10px rgba(65, 133, 123, 0.35); 
         }
         body.theme-red th { 
-            background: linear-gradient(to bottom, #f8717b, #c62834) !important; 
+            background: linear-gradient(to bottom, #d58a92, #984a52) !important; 
             color: white !important; 
         }
 body.theme-ocean th { 
-            background: linear-gradient(to bottom, #71a8f8, #2869c6) !important; 
+            background: linear-gradient(to bottom, #8ba8d1, #4c6993) !important; 
             color: white !important; 
         }
 body.theme-forest th { 
-            background: linear-gradient(to bottom, #71f89f, #28c65e) !important; 
+            background: linear-gradient(to bottom, #94cdaf, #549171) !important; 
             color: white !important; 
         }
 body.theme-violet th { 
-            background: linear-gradient(to bottom, #b171f8, #7328c6) !important; 
+            background: linear-gradient(to bottom, #aa97ca, #6b578d) !important; 
             color: white !important; 
         }
 body.theme-amber th { 
-            background: linear-gradient(to bottom, #f8c871, #c68d28) !important; 
+            background: linear-gradient(to bottom, #d0b08e, #93714e) !important; 
             color: white !important; 
         }
 body.theme-teal th { 
-            background: linear-gradient(to bottom, #71f8f2, #28c6bf) !important; 
+            background: linear-gradient(to bottom, #92cec6, #529289) !important; 
             color: white !important; 
         }
         body.theme-red .bottom-bar { 
-            background: linear-gradient(to right, #4c050b, #c62834, #4c050b) !important; 
+            background: linear-gradient(to right, #361418, #984a52, #361418) !important; 
         }
 body.theme-ocean .bottom-bar { 
-            background: linear-gradient(to right, #05234c, #2869c6, #05234c) !important; 
+            background: linear-gradient(to right, #152234, #4c6993, #152234) !important; 
         }
 body.theme-forest .bottom-bar { 
-            background: linear-gradient(to right, #054c1d, #28c65e, #054c1d) !important; 
+            background: linear-gradient(to right, #193325, #549171, #193325) !important; 
         }
 body.theme-violet .bottom-bar { 
-            background: linear-gradient(to right, #26054c, #7328c6, #26054c) !important; 
+            background: linear-gradient(to right, #231a32, #6b578d, #231a32) !important; 
         }
 body.theme-amber .bottom-bar { 
-            background: linear-gradient(to right, #4c3205, #c68d28, #4c3205) !important; 
+            background: linear-gradient(to right, #342516, #93714e, #342516) !important; 
         }
 body.theme-teal .bottom-bar { 
-            background: linear-gradient(to right, #054c48, #28c6bf, #054c48) !important; 
+            background: linear-gradient(to right, #18342f, #529289, #18342f) !important; 
         }
-        body.theme-red .task-checkbox { accent-color: #c62834; }
-body.theme-ocean .task-checkbox { accent-color: #2869c6; }
-body.theme-forest .task-checkbox { accent-color: #28c65e; }
-body.theme-violet .task-checkbox { accent-color: #7328c6; }
-body.theme-amber .task-checkbox { accent-color: #c68d28; }
-body.theme-teal .task-checkbox { accent-color: #28c6bf; }
-        body.theme-red .task-assignee { color: #991b24; }
-body.theme-ocean .task-assignee { color: #1b4e99; }
-body.theme-forest .task-assignee { color: #1b9946; }
-body.theme-violet .task-assignee { color: #571b99; }
-body.theme-amber .task-assignee { color: #996c1b; }
-body.theme-teal .task-assignee { color: #1b9994; }
+        body.theme-red .task-checkbox { accent-color: #984a52; }
+body.theme-ocean .task-checkbox { accent-color: #4c6993; }
+body.theme-forest .task-checkbox { accent-color: #549171; }
+body.theme-violet .task-checkbox { accent-color: #6b578d; }
+body.theme-amber .task-checkbox { accent-color: #93714e; }
+body.theme-teal .task-checkbox { accent-color: #529289; }
+        body.theme-red .task-assignee { color: #73363c; }
+body.theme-ocean .task-assignee { color: #374e6f; }
+body.theme-forest .task-assignee { color: #3e6e55; }
+body.theme-violet .task-assignee { color: #50406b; }
+body.theme-amber .task-assignee { color: #6f5539; }
+body.theme-teal .task-assignee { color: #3c6e67; }
 
         /* 🌸 4. ZARİF ROSE GOLD & PASTEL PUDRA PEMBE (Aesthetic Blush Aero) */
         body.theme-pink { 
@@ -1392,12 +1394,12 @@ body.theme-teal .task-assignee { color: #1b9994; }
         body.theme-pink ::-webkit-scrollbar-thumb { background: rgba(233, 30, 49, 0.5); }
         body.theme-orange ::-webkit-scrollbar-thumb { background: rgba(239, 0, 13, 0.5); }
         body.theme-green ::-webkit-scrollbar-thumb { background: rgba(125, 48, 46, 0.5); }
-        body.theme-red ::-webkit-scrollbar-thumb { background: rgba(198, 40, 52, 0.5); }
-body.theme-ocean ::-webkit-scrollbar-thumb { background: rgba(40, 105, 198, 0.5); }
-body.theme-forest ::-webkit-scrollbar-thumb { background: rgba(40, 198, 94, 0.5); }
-body.theme-violet ::-webkit-scrollbar-thumb { background: rgba(115, 40, 198, 0.5); }
-body.theme-amber ::-webkit-scrollbar-thumb { background: rgba(198, 141, 40, 0.5); }
-body.theme-teal ::-webkit-scrollbar-thumb { background: rgba(40, 198, 191, 0.5); }
+        body.theme-red ::-webkit-scrollbar-thumb { background: rgba(152, 74, 82, 0.5); }
+body.theme-ocean ::-webkit-scrollbar-thumb { background: rgba(76, 105, 147, 0.5); }
+body.theme-forest ::-webkit-scrollbar-thumb { background: rgba(84, 145, 113, 0.5); }
+body.theme-violet ::-webkit-scrollbar-thumb { background: rgba(107, 87, 141, 0.5); }
+body.theme-amber ::-webkit-scrollbar-thumb { background: rgba(147, 113, 78, 0.5); }
+body.theme-teal ::-webkit-scrollbar-thumb { background: rgba(82, 146, 137, 0.5); }
 
         .main-wrapper {
             flex: 1;
@@ -2434,12 +2436,12 @@ body.theme-teal ::-webkit-scrollbar-thumb { background: rgba(40, 198, 191, 0.5);
         }
         body.theme-orange .settings-section-title h3 { color: #e6000d; }
         body.theme-green .settings-section-title h3 { color: #5e1d1b; }
-        body.theme-red .settings-section-title h3 { color: #b71c28; }
-body.theme-ocean .settings-section-title h3 { color: #1c5cb7; }
-body.theme-forest .settings-section-title h3 { color: #1cb751; }
-body.theme-violet .settings-section-title h3 { color: #651cb7; }
-body.theme-amber .settings-section-title h3 { color: #b77f1c; }
-body.theme-teal .settings-section-title h3 { color: #1cb7b0; }
+        body.theme-red .settings-section-title h3 { color: #893d46; }
+body.theme-ocean .settings-section-title h3 { color: #3f5c85; }
+body.theme-forest .settings-section-title h3 { color: #478364; }
+body.theme-violet .settings-section-title h3 { color: #5e4a7f; }
+body.theme-amber .settings-section-title h3 { color: #856442; }
+body.theme-teal .settings-section-title h3 { color: #46847b; }
         body.theme-pink .settings-section-title h3 { color: #88260e; }
 
         /* Modern Aero Toggle Switch (Kutucuk Düzenleme) */
@@ -2830,40 +2832,40 @@ body.theme-teal .settings-section-title h3 { color: #1cb7b0; }
         }
 
         body.theme-red {
-            --bg-gradient: radial-gradient(circle at 15% 15%, #fef2f2 0%, #fee2e4 35%, #fecace 65%, #ef4451 85%, #991b24 100%);
-            --glass-shadow: 0 16px 40px 0 rgba(220, 38, 52, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
-            --text-main: #7f1d24;
-            --accent-glow: rgba(248, 113, 123, 0.4);
+            --bg-gradient: radial-gradient(circle at 15% 15%, #fbf4f4 0%, #f7e7e8 35%, #f0d3d6 65%, #c3646f 85%, #73363c 100%);
+            --glass-shadow: 0 16px 40px 0 rgba(169, 77, 87, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
+            --text-main: #603136;
+            --accent-glow: rgba(213, 138, 146, 0.4);
         }
 body.theme-ocean {
-            --bg-gradient: radial-gradient(circle at 15% 15%, #f2f6fe 0%, #e2edfe 35%, #cadffe 65%, #448aef 85%, #1b4e99 100%);
-            --glass-shadow: 0 16px 40px 0 rgba(38, 113, 220, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
-            --text-main: #1d457f;
-            --accent-glow: rgba(113, 168, 248, 0.4);
+            --bg-gradient: radial-gradient(circle at 15% 15%, #f4f6fa 0%, #e7edf6 35%, #d3deef 65%, #668abe 85%, #374e6f 100%);
+            --glass-shadow: 0 16px 40px 0 rgba(79, 114, 163, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
+            --text-main: #32445d;
+            --accent-glow: rgba(139, 168, 209, 0.4);
         }
 body.theme-forest {
-            --bg-gradient: radial-gradient(circle at 15% 15%, #f2fef7 0%, #e2feec 35%, #cafedc 65%, #44ef7e 85%, #1b9946 100%);
-            --glass-shadow: 0 16px 40px 0 rgba(38, 220, 100, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
-            --text-main: #1d7f3f;
-            --accent-glow: rgba(113, 248, 159, 0.4);
+            --bg-gradient: radial-gradient(circle at 15% 15%, #f5faf8 0%, #e9f5ef 35%, #d7ede2 65%, #72b993 85%, #3e6e55 100%);
+            --glass-shadow: 0 16px 40px 0 rgba(89, 161, 123, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
+            --text-main: #385d49;
+            --accent-glow: rgba(148, 205, 175, 0.4);
         }
 body.theme-violet {
-            --bg-gradient: radial-gradient(circle at 15% 15%, #f9f2fe 0%, #efe2fe 35%, #e3cafe 65%, #9544ef 85%, #571b99 100%);
-            --glass-shadow: 0 16px 40px 0 rgba(124, 38, 220, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
-            --text-main: #4c1d7f;
-            --accent-glow: rgba(177, 113, 248, 0.4);
+            --bg-gradient: radial-gradient(circle at 15% 15%, #f7f5fa 0%, #ede9f4 35%, #e0d8ec 65%, #8c74b5 85%, #50406b 100%);
+            --glass-shadow: 0 16px 40px 0 rgba(116, 92, 156, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
+            --text-main: #46395a;
+            --accent-glow: rgba(170, 151, 202, 0.4);
         }
 body.theme-amber {
-            --bg-gradient: radial-gradient(circle at 15% 15%, #fefbf2 0%, #fef4e2 35%, #feebca 65%, #efb244 85%, #996c1b 100%);
-            --glass-shadow: 0 16px 40px 0 rgba(220, 154, 38, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
-            --text-main: #7f5c1d;
-            --accent-glow: rgba(248, 200, 113, 0.4);
+            --bg-gradient: radial-gradient(circle at 15% 15%, #faf8f4 0%, #f6efe8 35%, #efe2d5 65%, #bd946a 85%, #6f5539 100%);
+            --glass-shadow: 0 16px 40px 0 rgba(163, 123, 82, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
+            --text-main: #5e4934;
+            --accent-glow: rgba(208, 176, 142, 0.4);
         }
 body.theme-teal {
-            --bg-gradient: radial-gradient(circle at 15% 15%, #f2fefe 0%, #e2fefd 35%, #cafefc 65%, #44efe8 85%, #1b9994 100%);
-            --glass-shadow: 0 16px 40px 0 rgba(38, 220, 212, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
-            --text-main: #1d7f7b;
-            --accent-glow: rgba(113, 248, 242, 0.4);
+            --bg-gradient: radial-gradient(circle at 15% 15%, #f5fafa 0%, #e9f5f3 35%, #d6eeeb 65%, #6fbab0 85%, #3c6e67 100%);
+            --glass-shadow: 0 16px 40px 0 rgba(86, 161, 151, 0.18), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9);
+            --text-main: #365d58;
+            --accent-glow: rgba(146, 206, 198, 0.4);
         }
 
         body.theme-pink {
@@ -3096,28 +3098,28 @@ body.theme-teal {
             box-shadow: 0 6px 16px rgba(245, 11, 21, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
         }
         body.theme-red.ui-modern .nav-link.active {
-            color: #dc2634 !important;
-            box-shadow: 0 6px 16px rgba(220, 38, 52, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+            color: #a94d57 !important;
+            box-shadow: 0 6px 16px rgba(169, 77, 87, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
         }
 body.theme-ocean.ui-modern .nav-link.active {
-            color: #2671dc !important;
-            box-shadow: 0 6px 16px rgba(38, 113, 220, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+            color: #4f72a3 !important;
+            box-shadow: 0 6px 16px rgba(79, 114, 163, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
         }
 body.theme-forest.ui-modern .nav-link.active {
-            color: #26dc64 !important;
-            box-shadow: 0 6px 16px rgba(38, 220, 100, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+            color: #59a17b !important;
+            box-shadow: 0 6px 16px rgba(89, 161, 123, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
         }
 body.theme-violet.ui-modern .nav-link.active {
-            color: #7c26dc !important;
-            box-shadow: 0 6px 16px rgba(124, 38, 220, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+            color: #745c9c !important;
+            box-shadow: 0 6px 16px rgba(116, 92, 156, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
         }
 body.theme-amber.ui-modern .nav-link.active {
-            color: #dc9a26 !important;
-            box-shadow: 0 6px 16px rgba(220, 154, 38, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+            color: #a37b52 !important;
+            box-shadow: 0 6px 16px rgba(163, 123, 82, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
         }
 body.theme-teal.ui-modern .nav-link.active {
-            color: #26dcd4 !important;
-            box-shadow: 0 6px 16px rgba(38, 220, 212, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+            color: #56a197 !important;
+            box-shadow: 0 6px 16px rgba(86, 161, 151, 0.18), inset 0 1px 0 rgba(255, 255, 255, 1) !important;
         }
         body.theme-pink.ui-modern .nav-link.active {
             color: #db2738 !important;
@@ -3794,12 +3796,12 @@ body.theme-teal.ui-modern .nav-link.active {
         }
         body.theme-orange.ui-fresh { --fr-d:#7c1219; --fr-m:#ea0c19; --fr-l:#fd747b; --fr-bg:#fff8f1; --fr-ink:#3b0a0d; --fr-mute:#8a585b; --fr-line:#f3cbcd; }
         body.theme-green.ui-fresh  { --fr-d:#4e0a06; --fr-m:#960e05; --fr-l:#e7756e; --fr-bg:#fbf2f2; --fr-ink:#2e0d0b; --fr-mute:#7f5c5a; --fr-line:#e9d0cf; }
-        body.theme-red.ui-fresh    { --fr-d:#7f1d24; --fr-m:#c62834; --fr-l:#fca5ac; --fr-bg:#fff5f5; --fr-ink:#3b0d10; --fr-mute:#8a5f62; --fr-line:#f3d0d3; }
-body.theme-ocean.ui-fresh    { --fr-d:#1d457f; --fr-m:#2869c6; --fr-l:#a5c9fc; --fr-bg:#f5f8ff; --fr-ink:#0d1f3b; --fr-mute:#5f708a; --fr-line:#d0dff3; }
-body.theme-forest.ui-fresh    { --fr-d:#1d7f3f; --fr-m:#28c65e; --fr-l:#a5fcc2; --fr-bg:#f5fff9; --fr-ink:#0d3b1d; --fr-mute:#5f8a6e; --fr-line:#d0f3dc; }
-body.theme-violet.ui-fresh    { --fr-d:#4c1d7f; --fr-m:#7328c6; --fr-l:#cea5fc; --fr-bg:#fbf5ff; --fr-ink:#230d3b; --fr-mute:#745f8a; --fr-line:#e0d0f3; }
-body.theme-amber.ui-fresh    { --fr-d:#7f5c1d; --fr-m:#c68d28; --fr-l:#fcdca5; --fr-bg:#fffcf5; --fr-ink:#3b2b0d; --fr-mute:#8a7b5f; --fr-line:#f3e6d0; }
-body.theme-teal.ui-fresh    { --fr-d:#1d7f7b; --fr-m:#28c6bf; --fr-l:#a5fcf8; --fr-bg:#f5ffff; --fr-ink:#0d3b3a; --fr-mute:#5f8a88; --fr-line:#d0f3f1; }
+        body.theme-red.ui-fresh    { --fr-d:#603136; --fr-m:#984a52; --fr-l:#e5b4ba; --fr-bg:#fcf7f7; --fr-ink:#2c1618; --fr-mute:#796466; --fr-line:#e9d5d7; }
+body.theme-ocean.ui-fresh    { --fr-d:#32445d; --fr-m:#4c6993; --fr-l:#b5c8e3; --fr-bg:#f7f8fc; --fr-ink:#161e2a; --fr-mute:#636b77; --fr-line:#d5dde8; }
+body.theme-forest.ui-fresh    { --fr-d:#385d49; --fr-m:#549171; --fr-l:#bbe0cd; --fr-bg:#f8fcfa; --fr-ink:#192a22; --fr-mute:#687870; --fr-line:#d8e7df; }
+body.theme-violet.ui-fresh    { --fr-d:#46395a; --fr-m:#6b578d; --fr-l:#c9bdde; --fr-bg:#faf8fc; --fr-ink:#201a29; --fr-mute:#6e6877; --fr-line:#ddd9e6; }
+body.theme-amber.ui-fresh    { --fr-d:#5e4934; --fr-m:#93714e; --fr-l:#e2cdb7; --fr-bg:#fcfaf7; --fr-ink:#2b2117; --fr-mute:#786f65; --fr-line:#e8dfd6; }
+body.theme-teal.ui-fresh    { --fr-d:#365d58; --fr-m:#529289; --fr-l:#bae1db; --fr-bg:#f7fcfb; --fr-ink:#192b28; --fr-mute:#677876; --fr-line:#d8e7e5; }
         body.theme-pink.ui-fresh   { --fr-d:#831822; --fr-m:#db2738; --fr-l:#f9b8a8; --fr-bg:#fff5f9; --fr-ink:#3d0f14; --fr-mute:#8a5f63; --fr-line:#f3d3d6; }
 
         body.ui-modern.ui-fresh { background: var(--fr-bg) !important; color: var(--fr-ink) !important; }
@@ -3918,7 +3920,7 @@ body.ui-modern.ui-fresh #main-sidebar {
 .lg-brand::before { display: none !important; }
 </style>
 </head>
-<body class="theme-ocean">
+<body class="theme-forest">
 
     <!-- ========================================================
          🌐 BAĞIMSIZ GERÇEK ZAMANLI AĞ & BULUT İZLEME MOTORU
@@ -4152,7 +4154,7 @@ body.ui-modern.ui-fresh #main-sidebar {
     </script>
 
 
-    <script>try{var _t=localStorage.getItem('bkvTheme');if(['red','forest','violet','amber','teal'].indexOf(_t)>-1){document.body.classList.remove('theme-ocean');document.body.classList.add('theme-'+_t);}}catch(e){}</script>
+    <script>try{var _t=localStorage.getItem('bkvTheme');if(['red','ocean','violet','amber','teal'].indexOf(_t)>-1 && (_t!=='ocean'||localStorage.getItem('bkvThemeMig2'))){document.body.classList.remove('theme-forest');document.body.classList.add('theme-'+_t);}}catch(e){}</script>
     <script>try{var _v=localStorage.getItem('bkvUIVersion');if(_v==='modern'||_v==='classic'){document.body.classList.add('ui-modern');}else if(_v==='fresh'){document.body.classList.add('ui-modern','ui-fresh');}}catch(e){}</script>
 
     <!-- Uygulama İçi Bildirim Toast Alanı -->
@@ -4233,9 +4235,9 @@ body.ui-modern.ui-fresh #main-sidebar {
 
             <!-- 🎨 Renk teması seçici -->
             <div style="background: rgba(255,255,255,0.72); border: 1px solid rgba(255,255,255,0.95); border-radius: 14px; padding: 14px 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-                <h3 style="margin: 0 0 4px 0; font-size: 14.5px; color: #9b1001;">🎨 Renk Teması</h3>
+                <h3 style="margin: 0 0 4px 0; font-size: 14.5px; color: #385d49;">🎨 Renk Teması</h3>
                 <p style="margin: 0 0 10px 0; font-size: 12px; opacity: 0.8;">Panelin ana rengini seçin; tercihiniz hesabınıza kaydedilir.</p>
-                <div id="bkv-theme-picker" style="display:flex; gap:8px; flex-wrap:wrap;"><button type="button" class="bkv-theme-btn" data-theme="red" onclick="changeTheme('red')" title="Kırmızı (varsayılan)"><i style="background:#c62834"></i><span>Kırmızı</span></button><button type="button" class="bkv-theme-btn" data-theme="ocean" onclick="changeTheme('ocean')" title="Okyanus Mavisi"><i style="background:#2869c6"></i><span>Okyanus Mavisi</span></button><button type="button" class="bkv-theme-btn" data-theme="forest" onclick="changeTheme('forest')" title="Orman Yeşili"><i style="background:#28c65e"></i><span>Orman Yeşili</span></button><button type="button" class="bkv-theme-btn" data-theme="violet" onclick="changeTheme('violet')" title="Mor Lavanta"><i style="background:#7328c6"></i><span>Mor Lavanta</span></button><button type="button" class="bkv-theme-btn" data-theme="amber" onclick="changeTheme('amber')" title="Altın Sarısı"><i style="background:#c68d28"></i><span>Altın Sarısı</span></button><button type="button" class="bkv-theme-btn" data-theme="teal" onclick="changeTheme('teal')" title="Turkuaz"><i style="background:#28c6bf"></i><span>Turkuaz</span></button></div>
+                <div id="bkv-theme-picker" style="display:flex; gap:8px; flex-wrap:wrap;"><button type="button" class="bkv-theme-btn" data-theme="forest" onclick="changeTheme('forest')" title="Tavla Yeşili (varsayılan)"><i style="background:#549171"></i><span>Tavla Yeşili</span></button><button type="button" class="bkv-theme-btn" data-theme="teal" onclick="changeTheme('teal')" title="Petrol Yeşili"><i style="background:#529289"></i><span>Petrol Yeşili</span></button><button type="button" class="bkv-theme-btn" data-theme="ocean" onclick="changeTheme('ocean')" title="Gece Mavisi"><i style="background:#4c6993"></i><span>Gece Mavisi</span></button><button type="button" class="bkv-theme-btn" data-theme="red" onclick="changeTheme('red')" title="Bordo"><i style="background:#984a52"></i><span>Bordo</span></button><button type="button" class="bkv-theme-btn" data-theme="amber" onclick="changeTheme('amber')" title="Ahşap Kahvesi"><i style="background:#93714e"></i><span>Ahşap Kahvesi</span></button><button type="button" class="bkv-theme-btn" data-theme="violet" onclick="changeTheme('violet')" title="Mürdüm"><i style="background:#6b578d"></i><span>Mürdüm</span></button></div>
             </div>
             <style>
             .bkv-theme-btn{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 8px;border-radius:999px;border:2px solid rgba(0,0,0,.12);background:#fff;cursor:pointer;font-size:12.5px;font-weight:700;color:#333;transition:transform .15s, box-shadow .15s, border-color .15s;}
@@ -4342,65 +4344,39 @@ body.ui-modern.ui-fresh #main-sidebar {
                 <div class="lg-particles" aria-hidden="true"></div>
                 <div class="lg-hero">
                     <div class="lg-kicker"><i class="lg-live"></i>BKV Scrabble Kulübü</div>
-                    <div class="lg-headline" role="heading" aria-level="2">Oyunun, etkinliğin ve emeğin <em>tek panelde.</em></div>
-                    <div class="lg-type-row"><span>Şimdi takip et:</span><b class="lg-type">Oyun Takibi</b></div>
-                    <p class="lg-lead">Oyun, skor, sıralama ve turnuvalarını birlikte kaydet, takip et, paylaş.</p>
+                    <div class="lg-headline" role="heading" aria-level="2">Taşları diz, kelimeni kur, <em>puanı topla.</em></div>
+                    <div class="lg-type-row"><span>Şimdi keşfet:</span><b class="lg-type">Kelimelik</b></div>
+                    <p class="lg-lead">Kelimelik'te arkadaşlarınla yarış, antrenmanla hızlan; oyun, skor ve turnuvalarını tek yerde kaydet.</p>
                     <ul class="lg-feats">
                         <li style="--i:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg><span>Oyun Takibi<small>Oturumları planla</small></span></li>
                         <li style="--i:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg><span>Görev Listesi<small>Görevlerini takip et</small></span></li>
-                        <li style="--i:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v14M8 5v14M12 5v14M17 5v14M20 5v14"/></svg><span>Etkinlikler<small>Kulüp gelirini yönet</small></span></li>
-                        <li style="--i:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4Z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8Z"/></svg><span>Eagle Ai<small>Diplomasi asistanın yanında</small></span></li>
+                        <li style="--i:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M3.5 9.2h17M3.5 14.8h17M9.2 3.5v17M14.8 3.5v17"/></svg><span>Kelimelik<small>Oyna, puan topla</small></span></li>
+                        <li style="--i:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4Z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8Z"/></svg><span>Eagle Ai<small>Scrabble asistanın yanında</small></span></li>
                     </ul>
                 </div>
                 <svg class="lg-scape" viewBox="0 0 600 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <defs><radialGradient id="lgSunG"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
     <g class="lg-par pa">
-        <circle class="lg-star" style="--d:0s" cx="40" cy="30" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:0.6s" cx="110" cy="18" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:1.2s" cx="250" cy="40" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:0.3s" cx="330" cy="22" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:1.6s" cx="395" cy="48" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:0.9s" cx="420" cy="16" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:0.2s" cx="575" cy="44" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:1.1s" cx="560" cy="18" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:1.4s" cx="60" cy="64" r="1.8" fill="#fff"/>
-        <!-- Zaman tutucu (konuşma süresi) -->
-        <g fill="none" stroke="#fff" stroke-width="2" opacity=".95">
-            <circle cx="170" cy="66" r="19" fill="rgba(255,255,255,.14)"/>
-            <path d="M164 43H176M170 43V47" stroke-linecap="round"/>
-            <path d="M170 53V56M170 76V79M157 66H160M180 66H183" stroke-width="1.6" stroke-linecap="round"/>
-            <g class="lg-rays" style="animation-duration:8s"><circle cx="170" cy="66" r="12" stroke="none"/><path d="M170 66V56" stroke-width="2.2" stroke-linecap="round"/></g>
-        </g>
-        <!-- Konuşma balonları (forum / münazara) -->
-        <circle class="lg-sunglow" cx="505" cy="76" r="62" fill="url(#lgSunG)"/>
-        <g class="lg-rays" fill="none" stroke="#fff" stroke-width="1.6" opacity=".6"><circle cx="505" cy="76" r="50" stroke-dasharray="3 7"/></g>
-        <g fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity=".95">
-            <rect x="466" y="36" width="70" height="40" rx="14"/><path d="M482 76L476 90L498 76"/>
-        </g>
-        <circle class="lg-star" style="--d:0s" cx="487" cy="56" r="3.4" fill="#fff"/><circle class="lg-star" style="--d:0.4s" cx="501" cy="56" r="3.4" fill="#fff"/><circle class="lg-star" style="--d:0.8s" cx="515" cy="56" r="3.4" fill="#fff"/>
-        <g fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity=".95">
-            <rect x="514" y="68" width="62" height="34" rx="12"/><path d="M560 102L568 114L546 102"/>
-        </g>
-        <path d="M526 80H564M526 90H552" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+        <circle class="lg-star" style="--d:0s" cx="40" cy="30" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:0.6s" cx="110" cy="18" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:1.2s" cx="190" cy="14" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:1.8s" cx="430" cy="14" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:0.9s" cx="575" cy="120" r="1.8" fill="#fff"/><circle class="lg-star" style="--d:1.5s" cx="26" cy="96" r="1.8" fill="#fff"/>
+        <circle class="lg-sunglow" cx="530" cy="48" r="50" fill="url(#lgSunG)"/>
+        <g class="lg-rays" fill="none" stroke="#fff" stroke-width="1.6" opacity=".6"><circle cx="530" cy="48" r="39" stroke-dasharray="3 7"/></g>
+        <path d="M530 31l5 10.4 11.4 1.6-8.3 8 2 11.4L530 57l-10.1 5.4 2-11.4-8.3-8 11.4-1.6Z" fill="#fff" opacity=".95" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
     </g>
     <g class="lg-par pb"><path d="M0 104 C100 92 200 98 300 104 S500 112 600 96 L600 190 L0 190Z" fill="#fff" opacity=".10"/></g>
     <g class="lg-par pc">
         <path d="M0 126 C110 116 210 122 320 126 S520 130 600 120 L600 190 L0 190Z" fill="#fff" opacity=".16"/>
         <g class="lg-sera">
-            <!-- Sol kürsü + mikrofon -->
-            <rect class="lg-glow" x="76" y="112" width="68" height="38" rx="6" fill="#fff"/>
-            <path d="M82 150L90 112H130L138 150Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity=".95"/>
-            <rect x="80" y="105" width="60" height="8" rx="2.5" fill="#fff" opacity=".92"/>
-            <path d="M110 105V86Q110 80 117 80" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".92"/>
-            <ellipse cx="120" cy="79" rx="6" ry="9" transform="rotate(-70 120 79)" fill="#fff" opacity=".95"/>
-            <!-- Sağ kürsü + mikrofon (karşılıklı) -->
-            <path d="M212 150L220 112H260L268 150Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity=".95"/>
-            <rect x="210" y="105" width="60" height="8" rx="2.5" fill="#fff" opacity=".92"/>
-            <path d="M240 105V86Q240 80 233 80" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".92"/>
-            <ellipse cx="230" cy="79" rx="6" ry="9" transform="rotate(70 230 79)" fill="#fff" opacity=".95"/>
-            <path d="M147 96L163 96M147 104L158 104" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
-            <path d="M203 96L187 96M203 104L192 104" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
+            <path d="M146 138H454" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+            <path d="M162 141L155 172M438 141L445 172" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+            <path d="M166 136L434 136L402 98L198 98Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M195.8 136.0L220.7 98.0M169.6 131.8L430.4 131.8M225.6 136.0L243.3 98.0M173.1 127.6L426.9 127.6M255.3 136.0L266.0 98.0M176.7 123.3L423.3 123.3M285.1 136.0L288.7 98.0M180.2 119.1L419.8 119.1M314.9 136.0L311.3 98.0M183.8 114.9L416.2 114.9M344.7 136.0L334.0 98.0M187.3 110.7L412.7 110.7M374.4 136.0L356.7 98.0M190.9 106.4L409.1 106.4M404.2 136.0L379.3 98.0M194.4 102.2L405.6 102.2" stroke="#fff" stroke-width=".7" opacity=".5" fill="none"/><rect x="207.3" y="115.3" width="27.6" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="221.1" y="118.1" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">K</text><rect x="234.0" y="115.3" width="26.8" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="247.4" y="118.1" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">E</text><rect x="260.6" y="115.3" width="26.0" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="273.6" y="118.1" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">L</text><rect x="287.2" y="115.3" width="25.2" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="299.8" y="118.1" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">İ</text><rect x="313.8" y="115.3" width="24.4" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="326.0" y="118.1" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">M</text><rect x="340.4" y="115.3" width="23.6" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="352.2" y="118.1" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">E</text><rect x="286.8" y="119.5" width="26.0" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="299.8" y="122.4" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">A</text><rect x="287.6" y="111.1" width="24.4" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="299.8" y="113.9" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">Z</text><rect x="339.2" y="111.1" width="22.9" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="350.7" y="113.9" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">R</text><rect x="232.0" y="119.5" width="27.6" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="245.8" y="122.4" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">O</text><rect x="235.9" y="111.1" width="26.0" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="248.9" y="113.9" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">Y</text><rect x="367.0" y="115.3" width="22.9" height="3.4" rx="1.6" fill="#fff" opacity=".96"/><text x="378.5" y="118.1" text-anchor="middle" font-size="3.4" font-weight="800" fill="var(--lg-d)">K</text>
+            <rect x="83" y="112" width="34" height="46" rx="16" fill="#fff" opacity="0.92"/><path d="M113 124Q132 114 152 132" stroke="#fff" stroke-width="7.5" stroke-linecap="round" fill="none"/><circle cx="100" cy="96" r="14" fill="#fff"/><path d="M86 95C86 78 114 78 114 95C107 87 93 87 86 95Z" fill="var(--lg-d)" opacity=".92"/><circle cx="83" cy="104" r="5.5" fill="var(--lg-d)" opacity=".92"/><circle cx="95" cy="97.5" r="1.6" fill="var(--lg-d)"/><circle cx="105" cy="97.5" r="1.6" fill="var(--lg-d)"/><path d="M95 102Q100 106.5 104 102" stroke="var(--lg-d)" stroke-width="1.7" stroke-linecap="round" fill="none"/><path d="M91 124H109" stroke="var(--lg-m)" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="483" y="112" width="34" height="46" rx="16" fill="#fff" opacity="0.92"/><path d="M487 124Q467 114 448 132" stroke="#fff" stroke-width="7.5" stroke-linecap="round" fill="none"/><circle cx="500" cy="96" r="14" fill="#fff"/><path d="M487 94C487 77 513 77 513 94Z" fill="var(--lg-d)" opacity=".92"/><path d="M481 94H519" stroke="var(--lg-d)" stroke-width="4" stroke-linecap="round" opacity=".92"/><circle cx="495" cy="97.5" r="1.6" fill="var(--lg-d)"/><circle cx="505" cy="97.5" r="1.6" fill="var(--lg-d)"/><path d="M495 102Q500 106.5 504 102" stroke="var(--lg-d)" stroke-width="1.7" stroke-linecap="round" fill="none"/><path d="M491 124H509" stroke="var(--lg-m)" stroke-width="3" stroke-linecap="round" opacity=".55"/><g opacity=".95"><rect x="120" y="128" width="9" height="9" rx="2" fill="#fff"/><rect x="131" y="128" width="9" height="9" rx="2" fill="#fff"/><rect x="460" y="128" width="9" height="9" rx="2" fill="#fff"/><rect x="471" y="128" width="9" height="9" rx="2" fill="#fff"/></g>
         </g>
     </g>
     <g class="lg-par pd">
         <path d="M0 158 C130 150 240 156 360 158 S530 162 600 152 L600 190 L0 190Z" fill="#fff" opacity=".28"/>
-        <g class="lg-plac" style="--d:0.50s"><g transform="translate(294 140)"><rect width="48" height="26" rx="9" fill="#fff" opacity=".92"/><path d="M10 26L8 34L20 26Z" fill="#fff" opacity=".92"/><path d="M11 10H37M11 17H28" stroke="var(--lg-m)" stroke-width="2.4" stroke-linecap="round" fill="none"/></g></g>
-        <g class="lg-plac" style="--d:0.68s"><g transform="translate(350 146)"><rect width="42" height="22" rx="8" fill="#fff" opacity=".92"/><path d="M30 22L34 30L22 22Z" fill="#fff" opacity=".92"/><circle cx="12" cy="11" r="2.6" fill="var(--lg-m)"/><circle cx="21" cy="11" r="2.6" fill="var(--lg-m)"/><circle cx="30" cy="11" r="2.6" fill="var(--lg-m)"/></g></g>
-        <g class="lg-plac" style="--d:0.86s"><g transform="translate(400 138)"><rect width="52" height="28" rx="10" fill="#fff" opacity=".92"/><path d="M12 28L9 37L24 28Z" fill="#fff" opacity=".92"/><path d="M12 10H40M12 18H32" stroke="var(--lg-m)" stroke-width="2.4" stroke-linecap="round" fill="none"/></g></g>
-        <g class="lg-plac" style="--d:1.04s"><g transform="translate(460 146)"><rect width="38" height="22" rx="8" fill="#fff" opacity=".92"/><path d="M28 22L32 30L20 22Z" fill="#fff" opacity=".92"/><path d="M9 11L15 16L29 6" stroke="var(--lg-m)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></g>
-        <g class="lg-plac" style="--d:1.4s"><rect x="535" y="120" width="22" height="30" rx="11" fill="#fff" opacity=".95"/><path d="M539 131H553M539 137H553" stroke="var(--lg-m)" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M531 138Q531 158 546 158Q561 158 561 138" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".9"/><rect x="544" y="158" width="4" height="10" rx="2" fill="#fff" opacity=".85"/><rect x="528" y="168" width="36" height="7" rx="3" fill="#fff" opacity=".7"/></g>
+        <g class="lg-plac" style="--d:0.5s"><g transform="translate(210 56)"><g class="lg-bob" style="--b:0.5s"><rect width="26" height="26" rx="6.5" fill="#fff" opacity=".96"/><text x="12.5" y="19" text-anchor="middle" font-size="16" font-weight="800" fill="var(--lg-d)">K</text><text x="21" y="23" text-anchor="middle" font-size="6.5" font-weight="700" fill="var(--lg-m)">3</text></g></g></g><g class="lg-plac" style="--d:0.7s"><g transform="translate(246 30)"><g class="lg-bob" style="--b:0.7s"><rect width="26" height="26" rx="6.5" fill="#fff" opacity=".96"/><text x="12.5" y="19" text-anchor="middle" font-size="16" font-weight="800" fill="var(--lg-d)">E</text><text x="21" y="23" text-anchor="middle" font-size="6.5" font-weight="700" fill="var(--lg-m)">1</text></g></g></g><g class="lg-plac" style="--d:0.9s"><g transform="translate(286 46)"><g class="lg-bob" style="--b:0.9s"><rect width="26" height="26" rx="6.5" fill="#fff" opacity=".96"/><text x="12.5" y="19" text-anchor="middle" font-size="16" font-weight="800" fill="var(--lg-d)">L</text><text x="21" y="23" text-anchor="middle" font-size="6.5" font-weight="700" fill="var(--lg-m)">1</text></g></g></g><g class="lg-plac" style="--d:1.1s"><g transform="translate(326 26)"><g class="lg-bob" style="--b:1.1s"><rect width="26" height="26" rx="6.5" fill="#fff" opacity=".96"/><text x="12.5" y="19" text-anchor="middle" font-size="16" font-weight="800" fill="var(--lg-d)">İ</text><text x="21" y="23" text-anchor="middle" font-size="6.5" font-weight="700" fill="var(--lg-m)">1</text></g></g></g><g class="lg-plac" style="--d:1.3s"><g transform="translate(366 50)"><g class="lg-bob" style="--b:1.3s"><rect width="26" height="26" rx="6.5" fill="#fff" opacity=".96"/><text x="12.5" y="19" text-anchor="middle" font-size="16" font-weight="800" fill="var(--lg-d)">M</text><text x="21" y="23" text-anchor="middle" font-size="6.5" font-weight="700" fill="var(--lg-m)">2</text></g></g></g>
+        <g class="lg-plac" style="--d:1.5s"><g transform="translate(34 134)"><rect width="22" height="22" rx="6" fill="#fff" opacity=".9"/><text x="11" y="16" text-anchor="middle" font-size="13" font-weight="800" fill="var(--lg-m)">Z</text></g></g>
+        <g class="lg-plac" style="--d:1.7s"><g transform="translate(546 138)"><rect width="22" height="22" rx="6" fill="#fff" opacity=".9"/><text x="11" y="16" text-anchor="middle" font-size="13" font-weight="800" fill="var(--lg-m)">Ş</text></g></g>
     </g>
 </svg>
             </aside>
@@ -4640,7 +4616,7 @@ body.ui-modern.ui-fresh #main-sidebar {
             }
 
             // Yazan metin
-            var el = ls.querySelector('.lg-type'), words = ['Oyun Takibi', 'Kelime Bankası', 'Turnuva & Ödüller', 'Etkinlikler', 'Eagle Ai Asistanı'];
+            var el = ls.querySelector('.lg-type'), words = ['Kelimelik', 'Kelime Antrenörü', 'Oyun Takibi', 'Turnuva & Sıralama', 'Eagle Ai Asistanı'];
             if (el && reduce) el.textContent = words[0];
             else if (el) {
                 var wi = 0, ci = 0, del = false;
@@ -4803,10 +4779,11 @@ body.ui-modern.ui-fresh #main-sidebar {
             <button class="tab-btn active" id="tab-btn-dashboard" onclick="openTab('tab-dashboard', this)"><span class="tab-icon">📋</span> <span class="tab-text">Anasayfa</span></button>
             <button class="tab-btn" id="tab-btn-student-portal" onclick="openTab('tab-student-portal', this); loadStudentPortalData();"><span class="tab-icon" id="portal-tab-icon">👑</span> <span class="tab-text" id="portal-tab-text">Yönetim İşlemleri</span></button>
             <button class="tab-btn" id="tab-btn-bokashi" onclick="openTab('tab-bokashi', this)"><span class="tab-icon">🎲</span> <span class="tab-text">Oyunlar</span></button>
+            <button class="tab-btn" id="tab-btn-kelimelik" onclick="openTab('tab-kelimelik', this)"><span class="tab-icon">🔤</span> <span class="tab-text">Kelimelik</span></button>
             <button class="tab-btn" id="tab-btn-lig" onclick="openTab('tab-lig', this)"><span class="tab-icon">🥇</span> <span class="tab-text">Sıralama</span></button>
             <button class="tab-btn" id="tab-btn-uretim" onclick="openTab('tab-uretim', this)"><span class="tab-icon">🏆</span> <span class="tab-text">Turnuvalar</span></button>
-            <button class="tab-btn" id="tab-btn-tohum" onclick="openTab('tab-tohum', this)"><span class="tab-icon">📚</span> <span class="tab-text">Kelime Bankası</span></button>
-            <button class="tab-btn" id="tab-btn-barcode" onclick="openTab('tab-barcode', this)"><span class="tab-icon">🎟️</span> <span class="tab-text">Etkinlikler</span></button>
+            <button class="tab-btn" id="tab-btn-antrenman" onclick="openTab('tab-antrenman', this)"><span class="tab-icon">🧠</span> <span class="tab-text">Kelime Antrenörü</span></button>
+            <button class="tab-btn" id="tab-btn-barcode" onclick="openTab('tab-barcode', this)"><span class="tab-icon">📅</span> <span class="tab-text">Takvim</span></button>
             <button class="tab-btn" id="tab-btn-belgeler" onclick="openTab('tab-belgeler', this)"><span class="tab-icon">📁</span> <span class="tab-text">Belgeler</span></button>
             <button class="tab-btn" id="tab-btn-excel" onclick="openTab('tab-excel', this)"><span class="tab-icon">📊</span> <span class="tab-text">Tablo &amp; Grafikler</span></button>
             <button class="tab-btn" id="tab-btn-settings" onclick="openTab('tab-settings', this)"><span class="tab-icon">⚙️</span> <span class="tab-text">Ayarlar</span></button>
@@ -4837,17 +4814,20 @@ body.ui-modern.ui-fresh #main-sidebar {
                     <button onclick="openTab('tab-bokashi', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
                         <span style="font-size: 17px;">🎲</span> <span class="sidebar-hide-on-collapse">Oyunlar</span>
                     </button>
+                    <button onclick="openTab('tab-kelimelik', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
+                        <span style="font-size: 17px;">🔤</span> <span class="sidebar-hide-on-collapse">Kelimelik</span>
+                    </button>
                     <button onclick="openTab('tab-lig', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
                         <span style="font-size: 17px;">🥇</span> <span class="sidebar-hide-on-collapse">Sıralama &amp; Lig</span>
                     </button>
                     <button onclick="openTab('tab-uretim', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
                         <span style="font-size: 17px;">🏆</span> <span class="sidebar-hide-on-collapse">Turnuvalar</span>
                     </button>
-                    <button onclick="openTab('tab-tohum', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
-                        <span style="font-size: 17px;">📚</span> <span class="sidebar-hide-on-collapse">Kelime Bankası</span>
+                    <button onclick="openTab('tab-antrenman', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
+                        <span style="font-size: 17px;">🧠</span> <span class="sidebar-hide-on-collapse">Kelime Antrenörü</span>
                     </button>
                     <button onclick="openTab('tab-barcode', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
-                        <span style="font-size: 17px;">🎟️</span> <span class="sidebar-hide-on-collapse">Etkinlikler</span>
+                        <span style="font-size: 17px;">📅</span> <span class="sidebar-hide-on-collapse">Takvim</span>
                     </button>
                     <button onclick="openTab('tab-belgeler', this)" class="nav-link" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; text-align: left; transition: all 0.2s;">
                         <span style="font-size: 17px;">📁</span> <span class="sidebar-hide-on-collapse">Belgeler</span>
@@ -5205,36 +5185,14 @@ body.ui-modern.ui-fresh #main-sidebar {
             </div>
 
             <!-- TAB: TOHUM BANKASI -->
-            <div id="tab-tohum" class="tab-content">
-                <div class="card glass">
-                    <div class="ur-wrap">
-                        <div class="ur-head">
-                            <div class="pb-top"><div class="pb-text"><h2>📚 Kelime Bankası</h2>
-                            <p>Oyun kelime maddeleri ve kaynakları: türü, eklenme tarihi, hazırlık seviyesi, ilgili turnuva dönemi ve kaynak sayısı.</p></div><img class="pb-badge" src="poweredbyicon.png" alt="Powered by" draggable="false" onerror="this.style.display='none'"></div>
-                        </div>
-                        <div class="ur-panel" id="sd-form" style="display:none;"></div>
-                        <div class="sub-tabs" data-sub-scope="gundem">
-                            <button class="sub-tab on" data-sub="liste">📋 Kelimeler</button>
-                            <button class="sub-tab" data-sub="takvim">🗓️ Takvim &amp; Özet</button>
-                        </div>
-                        <div class="sub-pane" data-scope="gundem" data-pane="liste">
-                        <div class="ur-filter">
-                            <input type="search" id="sd-q" class="aero-input" placeholder="🔍 Kelime, oyun, kaynak ara…">
-                            <select id="sd-f-kind" class="aero-input"><option value="">Tüm türler</option><option>Kısa Kelime</option><option>Yüksek Puanlı</option><option>Bingo</option></select>
-                            <select id="sd-f-cat" class="aero-input"><option value="">Tüm kategoriler</option></select>
-                            <select id="sd-f-durum" class="aero-input"><option value="">Tüm durumlar</option><option value="simdi">🗓️ Bu ay turnuva var</option><option value="dikkat">⚠️ Dikkat gerekenler</option></select>
-                            <button class="aero-btn btn-green sd-tb-btn" data-sact="yeni">➕ Yeni Kelime</button>
-                            <button class="aero-btn sd-tb-btn" data-sact="csv">⬇️ CSV</button>
-                        </div>
-                        <div id="sd-liste" class="ur-list"></div>
-                        </div>
-                        <div class="sub-pane" data-scope="gundem" data-pane="takvim" style="display:none">
-                            <div class="ur-sum" id="sd-ozet"></div>
-                            <div class="ur-panel"><h3>🗓️ Turnuva Takvimi <span style="font-weight:600; color:#9c7b78; font-size:12px;">(her ay ilgili kelime sayısı)</span></h3><div id="sd-takvim"></div></div>
-                        </div>
+            <!-- 🔤 KELİMELİK -->
+            <div id="tab-kelimelik" class="tab-content">
+                <div class="card glass kl-root" id="kl-root"></div>
+            </div>
 
-                    </div>
-                </div>
+            <!-- 🧠 KELİME ANTRENÖRÜ -->
+            <div id="tab-antrenman" class="tab-content">
+                <div class="card glass kl-root" id="an-root"></div>
             </div>
 
 
@@ -5672,7 +5630,7 @@ body.ui-modern.ui-fresh #main-sidebar {
                     </div>
                     <div id="dash-analytics" class="dash-analytics tg-charts">
                         <div class="card glass ch-card"><h3>👥 Aylık Oyuncu Sayısı (Oyun Kayıtları) <button type="button" class="ch-reset admin-only" onclick="resetChart('bokashi')">↺ Sıfırla</button></h3><div id="ch-bokashi"></div></div>
-                        <div class="card glass ch-card"><h3>💰 Satış Cirosu Trendi (₺) <button type="button" class="ch-reset admin-only" onclick="resetChart('sales')">↺ Sıfırla</button></h3><div id="ch-sales"></div></div>
+                        <div style="display:none" aria-hidden="true"><div id="ch-sales"></div></div>
                         <div class="card glass ch-card"><h3>📅 Kulüp Yoklama Oranı
                             <span class="ch-h3-tools"><button type="button" class="ch-reset admin-only" onclick="resetChart('att')">↺ Sıfırla</button>
                             <select id="ch-att-range" class="aero-input" onchange="renderDashCharts()">
@@ -5784,7 +5742,9 @@ body.ui-modern.ui-fresh #main-sidebar {
                     </div>
                 </div>
 
-                <!-- 🎟️ ETKİNLİK BİLETLERİ & ÖDEME TAKİBİ -->
+                <!-- (Bilet / ödeme / mağaza modülü kulüp için kaldırıldı; eski betiklerin hata vermemesi için gizli tutulur) -->
+<div id="legacy-removed" style="display:none !important" aria-hidden="true">
+<!-- 🎟️ ETKİNLİK BİLETLERİ & ÖDEME TAKİBİ -->
                 <div class="card glass" style="border: 1px solid rgba(var(--kr-209-21-2,209,21,2),0.35); margin-bottom: 14px;">
                     <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
                         <div>
@@ -6010,6 +5970,7 @@ body.ui-modern.ui-fresh #main-sidebar {
                     </div>
 
                 </div>
+            </div>
             </div>
             </div>
 
@@ -7195,10 +7156,12 @@ body.ui-modern.ui-fresh #main-sidebar {
         // ========================================================
         // 🎨 TEMA VE ARAYÜZ YÖNETİMİ (PEMBE, YAN MENÜ, VB.)
         // ========================================================
-        const BKV_THEME_LIST = ['red', 'ocean', 'forest', 'violet', 'amber', 'teal'];
-        const BKV_THEME_NAMES = {red: 'Kırmızı', ocean: 'Okyanus Mavisi', forest: 'Orman Yeşili', violet: 'Mor Lavanta', amber: 'Altın Sarısı', teal: 'Turkuaz'};
+        const BKV_THEME_LIST = ['forest', 'teal', 'ocean', 'red', 'amber', 'violet'];
+        const BKV_THEME_NAMES = {forest: 'Tavla Yeşili', teal: 'Petrol Yeşili', ocean: 'Gece Mavisi', red: 'Bordo', amber: 'Ahşap Kahvesi', violet: 'Mürdüm'};
         function changeTheme(themeName, showToast = true) {
-            if (BKV_THEME_LIST.indexOf(themeName) < 0) themeName = 'ocean';   // eski (turuncu/yeşil/pembe) kayıtlar kırmızıya döner
+            if (BKV_THEME_LIST.indexOf(themeName) < 0) themeName = 'forest';
+            // Eski varsayılan (parlak mavi) kayıtları bir kereliğine yeni varsayılan yeşile taşı
+            try { if (!showToast && themeName === 'ocean' && !localStorage.getItem('bkvThemeMig2')) themeName = 'forest'; if (showToast) localStorage.setItem('bkvThemeMig2', '1'); } catch (e) {}   // eski (turuncu/yeşil/pembe) kayıtlar kırmızıya döner
             ['orange', 'green', 'pink'].concat(BKV_THEME_LIST).forEach(t => document.body.classList.remove('theme-' + t));
             document.body.classList.add('theme-' + themeName);
             try { localStorage.setItem('bkvTheme', themeName); } catch (e) {}
@@ -7365,7 +7328,7 @@ body.ui-modern.ui-fresh #main-sidebar {
         }
 
         function loadTheme() { 
-            let t = 'ocean'; try { t = localStorage.getItem('bkvTheme') || 'ocean'; } catch (e) {}
+            let t = 'forest'; try { t = localStorage.getItem('bkvTheme') || 'forest'; } catch (e) {}
             changeTheme(t, false); 
         }
 
@@ -8580,7 +8543,8 @@ body.ui-modern.ui-fresh #main-sidebar {
             }
             if (tabId === 'tab-lig' && typeof window.ligAc === 'function') window.ligAc();
             if (tabId === 'tab-uretim' && typeof window.uretimAc === 'function') window.uretimAc();
-            if (tabId === 'tab-tohum' && typeof window.tohumAc === 'function') window.tohumAc();
+            if (tabId === 'tab-kelimelik' && typeof window.kelimelikAc === 'function') window.kelimelikAc();
+            if (tabId === 'tab-antrenman' && typeof window.antrenmanAc === 'function') window.antrenmanAc();
             if (tabId === 'tab-belgeler' && typeof window.belgelerAc === 'function') window.belgelerAc();
             if (tabId === 'tab-excel' && typeof window.renderDashCharts === 'function') window.renderDashCharts();
             if (targetTab) targetTab.classList.add('active');
@@ -14573,186 +14537,6 @@ body.ui-modern.ui-fresh #main-sidebar {
     })();
     </script>
 
-    <script>
-    // ========================================================
-    // 🌰 TOHUM BANKASI
-    // ========================================================
-    (function() {
-        const KEY = 'bkvSeeds';
-        const AY = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
-        const AYK = ['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
-        const KATEGORI = ['🔤 2 Harfli Kelimeler','🔡 3 Harfli Kelimeler','💎 Yüksek Puanlı Harfler','🎯 Bingo (7-8 Harf)','🧩 Ek & Çekim','📖 Sözlük Kuralları','📦 Diğer'];
-        const FORM = [
-            {k:'name',l:'Kelime',t:'text',ph:'örn. QUIZ, ÇAĞ, ZİYA',req:1}, {k:'variety',l:'Anlam / Not',t:'text',ph:'örn. Sınav, deneme'},
-            {k:'kind',l:'Tür',t:'select',o:['Kısa Kelime','Yüksek Puanlı','Bingo']}, {k:'category',l:'Kategori',t:'select',o:KATEGORI},
-            {k:'source',l:'Ana Kaynak',t:'text',ph:'TDK sözlüğü, kitap, site…'}, {k:'storeDate',l:'Eklenme Tarihi',t:'date'},
-            {k:'location',l:'Dosya / Bağlantı Yeri',t:'text',ph:'Drive klasörü, link…'}, {k:'shelfYears',l:'Güncellik Süresi (yıl)',t:'number',ph:'örn. 2'},
-            {pair:[{k:'quantity',l:'Kaynak Sayısı',t:'number',ph:'0',req:1},{k:'unit',l:'Birim',t:'select',o:['kaynak','sayfa','belge']}]}, {k:'minQty',l:'Asgari Kaynak (uyarı)',t:'number',ph:'isteğe bağlı'},
-            {k:'germRate',l:'Öğrenme Seviyesi (%)',t:'number',ph:'0-100'}, {k:'germDate',l:'Son Hazırlık Kontrolü',t:'date'},
-            {k:'sowFrom',l:'İlgili Turnuva: Başlangıç Ayı',t:'month'}, {k:'sowTo',l:'İlgili Turnuva: Bitiş Ayı',t:'month'},
-            {k:'harvestDays',l:'Tahmini Hazırlık Süresi (gün)',t:'number',ph:'isteğe bağlı'},
-            {k:'note',l:'Not',t:'text',w:1,ph:'Örnek kullanım, ek bilgiler…'}
-        ];
-        let duzenleId = null, formAcik = false;
-        const $ = id => document.getElementById(id);
-        const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-        const oku = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch(e) { return []; } };
-        const yaz = l => { try { localStorage.setItem(KEY, JSON.stringify(l)); } catch(e) {} };
-        const sayi = v => (v === '' || v == null || isNaN(v)) ? null : Number(v);
-        const fmt = n => (Math.round(Number(n) * 100) / 100).toLocaleString('tr-TR');
-        const tarihTR = t => { if (!t) return ''; const p = t.split('-'); return p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : t; };
-        const bugun = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); };
-        const yeniId = () => 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-        const yonetici = () => sessionStorage.getItem('currentRole') === 'admin';
-        const olmaz = () => (typeof checkMemberActionPermission === 'function') && !checkMemberActionPermission();
-
-        function ekimdeMi(s, ay) {
-            const a = sayi(s.sowFrom), b = sayi(s.sowTo); if (!a || !b) return false;
-            return a <= b ? (ay >= a && ay <= b) : (ay >= a || ay <= b);
-        }
-        function durum(s) {
-            const out = { uyari: [], simdi: ekimdeMi(s, new Date().getMonth() + 1) };
-            const raf = sayi(s.shelfYears);
-            if (s.storeDate && raf) {
-                const bit = new Date(s.storeDate); bit.setFullYear(bit.getFullYear() + raf);
-                const gun = Math.round((bit - new Date()) / 86400000); out.gun = gun; out.sonKullanma = bit.toISOString().slice(0, 10);
-                if (gun < 0) out.uyari.push(['bad', '⌛ Güncellik süresi doldu']); else if (gun <= 90) out.uyari.push(['warn', '⌛ ' + gun + ' gün kaldı']);
-            }
-            const g = sayi(s.germRate); if (g != null && g < 70) out.uyari.push(['bad', '📉 Düşük hazırlık']);
-            const q = sayi(s.quantity), m = sayi(s.minQty); if (q != null && m != null && q <= m) out.uyari.push(['warn', '📚 Kaynak az']);
-            return out;
-        }
-
-        function alanHTML(f) {
-            const id = 'sd-f-' + f.k; let el;
-            if (f.t === 'select') el = '<select id="' + id + '" class="aero-input">' + f.o.map(o => '<option>' + esc(o) + '</option>').join('') + '</select>';
-            else if (f.t === 'month') el = '<select id="' + id + '" class="aero-input"><option value="">—</option>' + AY.map((a, i) => '<option value="' + (i + 1) + '">' + a + '</option>').join('') + '</select>';
-            else if (f.t === 'number') el = '<input type="number" step="any" inputmode="decimal" id="' + id + '" class="aero-input" placeholder="' + esc(f.ph || '') + '">';
-            else el = '<input type="' + f.t + '" id="' + id + '" class="aero-input" placeholder="' + esc(f.ph || '') + '">';
-            return '<div' + (f.w ? ' class="wide"' : '') + '><label class="ur-lbl">' + esc(f.l) + (f.req ? ' *' : '') + '</label>' + el + '</div>';
-        }
-        function formAc(id) {
-            const f = $('sd-form'); duzenleId = id || null;
-            const r = id ? oku().find(x => x.id === id) : null;
-            f.innerHTML = '<h3>' + (r ? '✏️ Kelimeyi Düzenle' : '➕ Yeni Kelime') + '</h3><div class="ur-grid">' +
-                FORM.map(x => x.pair ? '<div class="wide pair">' + x.pair.map(alanHTML).join('') + '</div>' : alanHTML(x)).join('') + '</div>' +
-                '<div class="ur-row"><button class="aero-btn btn-green" style="flex:1 1 200px; padding:10px; font-weight:bold;" data-sact="kaydet">💾 Kaydet</button><button class="aero-btn" data-sact="iptal">✖ Vazgeç</button></div>';
-            FORM.forEach(x => (x.pair || [x]).forEach(y => { const el = $('sd-f-' + y.k); if (!el) return; if (r) el.value = r[y.k] == null ? '' : r[y.k]; else if (y.k === 'storeDate') el.value = bugun(); }));
-            f.style.display = ''; f.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
-        function kaydet() {
-            if (olmaz()) return;
-            const rec = {};
-            for (const x of FORM) for (const y of (x.pair || [x])) {
-                const el = $('sd-f-' + y.k); let v = el ? el.value : ''; if (typeof v === 'string' && y.t !== 'number') v = v.trim();
-                if (y.req && (v === '' || (y.t === 'number' && isNaN(v)))) return showNotification('⚠️ "' + y.l + '" alanı zorunludur!', 'warning');
-                rec[y.k] = y.t === 'number' ? (v === '' ? '' : Number(v)) : v;
-            }
-            const g = sayi(rec.germRate); if (g != null && (g < 0 || g > 100)) return showNotification('⚠️ Hazırlık seviyesi 0 ile 100 arasında olmalı!', 'warning');
-            if ((rec.sowFrom && !rec.sowTo) || (!rec.sowFrom && rec.sowTo)) return showNotification('⚠️ İlgili turnuva dönemi için başlangıç ve bitiş ayını birlikte seçin.', 'warning');
-            let l = oku(), son;
-            const eski = duzenleId ? l.find(r => r.id === duzenleId) : null;
-            if (eski) { son = Object.assign({}, eski, rec, { updatedAt: Date.now() }); l = l.map(r => r.id === eski.id ? son : r); }
-            else { son = Object.assign(rec, { id: yeniId(), author: sessionStorage.getItem('currentUser') || 'Kullanıcı', createdAt: Date.now() }); l.push(son); }
-            yaz(l); $('sd-form').style.display = 'none'; duzenleId = null; render();
-            showNotification(eski ? '✅ Kelime kaydı güncellendi.' : '📚 Kelime bankaya eklendi.', 'success');
-            if (typeof window._firebaseTohumKaydet === 'function') window._firebaseTohumKaydet(son);
-        }
-        function guncelle(id, ek) {
-            if (olmaz()) return;
-            const l = oku().map(r => r.id === id ? Object.assign({}, r, ek, { updatedAt: Date.now() }) : r); yaz(l); render();
-            const s = l.find(r => r.id === id); if (s && typeof window._firebaseTohumKaydet === 'function') window._firebaseTohumKaydet(s);
-        }
-        function sil(id) {
-            showCustomConfirm('Kelimeyi Sil', 'Bu kelime kaydını silmek istediğinize emin misiniz?', function() {
-                yaz(oku().filter(r => r.id !== id)); render();
-                if (typeof window._firebaseTohumSil === 'function') window._firebaseTohumSil(id);
-            });
-        }
-        function kullan(id) {
-            const s = oku().find(r => r.id === id); if (!s) return;
-            const v = prompt('Eklenen kaynak miktarı (' + (s.unit || '') + '):', '');
-            if (v == null) return; const n = Number(String(v).replace(',', '.'));
-            if (isNaN(n) || n <= 0) return showNotification('⚠️ Geçerli bir miktar girin.', 'warning');
-            guncelle(id, { quantity: Math.round(((sayi(s.quantity) || 0) + n) * 100) / 100 });
-            showNotification('📚 ' + fmt(n) + ' ' + (s.unit || '') + ' kaynak eklendi.', 'info');
-        }
-        function test(id) {
-            const v = prompt('Yeni hazırlık seviyesi (% olarak 0-100):', '');
-            if (v == null) return; const n = Number(String(v).replace(',', '.'));
-            if (isNaN(n) || n < 0 || n > 100) return showNotification('⚠️ 0 ile 100 arasında bir değer girin.', 'warning');
-            guncelle(id, { germRate: n, germDate: bugun() });
-        }
-
-        function render() {
-            if (!$('sd-liste')) return;
-            const tum = oku(), ay = new Date().getMonth() + 1;
-            const dur = tum.map(s => ({ s, d: durum(s) }));
-            const kart = (cls, lb, vl, sb) => '<div class="ur-sum-card ' + cls + '"><div class="lb">' + lb + '</div><div class="vl">' + vl + '</div>' + (sb ? '<div class="sb">' + sb + '</div>' : '') + '</div>';
-            const simdi = dur.filter(x => x.d.simdi), dikkat = dur.filter(x => x.d.uyari.length);
-            const germ = tum.map(s => sayi(s.germRate)).filter(v => v != null);
-            $('sd-ozet').innerHTML = kart('', '📚 Toplam Kelime', tum.length, tum.filter(s => s.kind === 'Kısa Kelime').length + ' güncel kelime') +
-                kart('out', '🗓️ Bu Ay Turnuva (' + AY[ay - 1] + ')', simdi.length, simdi.slice(0, 3).map(x => x.s.name).join(', ')) +
-                kart(dikkat.length ? 'neg' : '', '⚠️ Dikkat Gerekenler', dikkat.length, 'Güncellik, hazırlık, kaynak') +
-                kart('', '📈 Ort. Hazırlık', germ.length ? '%' + fmt(germ.reduce((a, b) => a + b, 0) / germ.length) : '—', germ.length + ' kayıttan');
-            // Takvim
-            const say = AYK.map((_, i) => tum.filter(s => ekimdeMi(s, i + 1)).length), mx = Math.max.apply(null, say) || 1;
-            $('sd-takvim').innerHTML = tum.length ? '<div class="sd-months">' + say.map((n, i) => '<div class="sd-mcol' + (i + 1 === ay ? ' now' : '') + '"><div class="sd-mc">' + (n || '') + '</div><div class="sd-mbar" style="height:' + (n ? Math.max(6, n / mx * 80) : 3) + 'px; opacity:' + (n ? 1 : 0.25) + '"></div><div class="sd-mn">' + AYK[i] + '</div></div>').join('') + '</div>' : '<div class="ur-empty">Kelime ekledikçe turnuva takvimi burada oluşur.</div>';
-            // Kategori filtresi
-            const fc = $('sd-f-cat'); if (fc.options.length === 1) KATEGORI.forEach(k => { const o = document.createElement('option'); o.textContent = k; fc.appendChild(o); });
-            // Liste
-            const q = ($('sd-q').value || '').toLocaleLowerCase('tr'), fk = $('sd-f-kind').value, fcat = fc.value, fd = $('sd-f-durum').value;
-            const lst = dur.filter(x => (!fk || x.s.kind === fk) && (!fcat || x.s.category === fcat) && (!fd || (fd === 'simdi' ? x.d.simdi : x.d.uyari.length)) &&
-                (!q || [x.s.name, x.s.variety, x.s.source, x.s.location, x.s.note].join(' ').toLocaleLowerCase('tr').indexOf(q) > -1))
-                .sort((a, b) => String(a.s.name).localeCompare(String(b.s.name), 'tr'));
-            const me = sessionStorage.getItem('currentUser') || '';
-            $('sd-liste').innerHTML = lst.length ? lst.map(x => {
-                const s = x.s, d = x.d, yetki = yonetici() || (s.author && s.author === me), g = sayi(s.germRate);
-                const rozet = [];
-                if (s.kind) rozet.push('<span class="ur-badge ' + (s.kind === 'Kısa Kelime' ? 'brown' : 'plan') + '">' + esc(s.kind) + '</span>');
-                if (d.simdi) rozet.push('<span class="ur-badge ok">🗓️ Bu ay turnuva</span>');
-                d.uyari.forEach(u => rozet.push('<span class="ur-badge ' + u[0] + '">' + u[1] + '</span>'));
-                const ch = [];
-                if (sayi(s.quantity) != null) ch.push('<span class="ur-chip big">📦 ' + fmt(s.quantity) + ' ' + esc(s.unit) + '</span>');
-                if (g != null) ch.push('<span class="ur-chip">📈 Hazırlık %' + fmt(g) + (s.germDate ? ' (' + tarihTR(s.germDate) + ')' : '') + '</span>');
-                if (s.sowFrom && s.sowTo) ch.push('<span class="ur-chip">🗓️ Turnuva: ' + AYK[s.sowFrom - 1] + ' – ' + AYK[s.sowTo - 1] + '</span>');
-                if (sayi(s.harvestDays)) ch.push('<span class="ur-chip">🧺 ~' + fmt(s.harvestDays) + ' günde hazır</span>');
-                if (s.storeDate) ch.push('<span class="ur-chip">📅 Eklendi: ' + tarihTR(s.storeDate) + '</span>');
-                if (d.sonKullanma) ch.push('<span class="ur-chip">⌛ Güncellik sonu: ' + tarihTR(d.sonKullanma) + '</span>');
-                if (s.location) ch.push('<span class="ur-chip">📍 ' + esc(s.location) + '</span>');
-                if (s.source) ch.push('<span class="ur-chip">🤝 ' + esc(s.source) + '</span>');
-                return '<div class="ur-item sd-item"><div class="ur-item-main"><div class="ur-item-title">' + esc(s.category ? s.category.split(' ')[0] + ' ' : '') + esc(s.name) + (s.variety ? ' — ' + esc(s.variety) : '') + '</div>' +
-                    '<div class="ur-chips">' + rozet.join('') + '</div><div class="ur-chips">' + ch.join('') + '</div>' + (s.note ? '<div class="ur-item-note">' + esc(s.note) + '</div>' : '') +
-                    '<div class="ur-row" style="margin-top:8px;"><button class="aero-btn" data-sact="kullan" data-id="' + esc(s.id) + '">➕ Kaynak Ekle</button><button class="aero-btn" data-sact="test" data-id="' + esc(s.id) + '">📈 Hazırlığı Güncelle</button></div></div>' +
-                    (yetki ? '<div class="ur-acts"><button class="ur-ibtn" title="Düzenle" data-sact="duzenle" data-id="' + esc(s.id) + '">✏️</button><button class="ur-ibtn del" title="Sil" data-sact="sil" data-id="' + esc(s.id) + '">🗑️</button></div>' : '') + '</div>';
-            }).join('') : '<div class="ur-empty">' + (tum.length ? 'Filtreye uyan kelime yok.' : '📚 Henüz kelime kaydı yok. “Yeni Kelime Ekle” ile başlayın.') + '</div>';
-        }
-        function csv() {
-            const l = oku(); if (!l.length) return showNotification('İndirilecek kayıt yok.', 'warning');
-            const cols = ['Kelime','Oyun / Alt Başlık','Tür','Kategori','Kaynak','Eklenme Tarihi','Dosya Yeri','Güncellik (yıl)','Kaynak Sayısı','Birim','Asgari Kaynak','Hazırlık %','Kontrol Tarihi','Turnuva Başlangıç','Turnuva Bitiş','Hazırlık (gün)','Not'];
-            const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
-            const satir = l.map(s => [s.name, s.variety, s.kind, s.category, s.source, s.storeDate, s.location, s.shelfYears, s.quantity, s.unit, s.minQty, s.germRate, s.germDate, AY[s.sowFrom - 1] || '', AY[s.sowTo - 1] || '', s.harvestDays, s.note].map(q).join(';'));
-            const b = new Blob(['﻿' + cols.map(q).join(';') + '\n' + satir.join('\n')], { type: 'text/csv;charset=utf-8' });
-            const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'gundem_bankasi_' + bugun() + '.csv'; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
-        }
-        let kuruldu = false;
-        window.tohumAc = function() {
-            if (!kuruldu) {
-                kuruldu = true;
-                $('tab-tohum').addEventListener('click', function(e) {
-                    const t = e.target.closest('[data-sact]'); if (!t) return; const a = t.getAttribute('data-sact'), id = t.getAttribute('data-id');
-                    if (a === 'yeni') formAc(null); else if (a === 'duzenle') formAc(id); else if (a === 'kaydet') kaydet();
-                    else if (a === 'iptal') { $('sd-form').style.display = 'none'; duzenleId = null; }
-                    else if (a === 'sil') sil(id); else if (a === 'kullan') kullan(id); else if (a === 'test') test(id); else if (a === 'csv') csv();
-                });
-                ['sd-q', 'sd-f-kind', 'sd-f-cat', 'sd-f-durum'].forEach(i => { $(i).addEventListener('input', render); $(i).addEventListener('change', render); });
-            }
-            render();
-        };
-        window.renderTohum = function() { if (kuruldu) render(); };
-        window.addEventListener('storage', function(e) { if (e.key === KEY) window.renderTohum(); });
-    })();
-    </script>
 
     <!-- Auto Weather Fetch for Aero 2.0 KPI -->
     <script>
@@ -17369,12 +17153,12 @@ try{
 body{--eco-1:var(--kc-e9220e,#e9220e);--eco-2:var(--kc-f84938,#f84938);--eco-3:var(--kc-f88f81,#f88f81);--eco-d:var(--kc-851307,#851307);--eco-glow:rgba(var(--kr-248-73-56,248,73,56),.45);--eco-tint:rgba(var(--kr-233-34-14,233,34,14),.12);--eco-ink:var(--text-main,var(--kc-6e150c,#6e150c))}
 body.theme-green{--eco-1:#b91a10;--eco-2:#de504a;--eco-3:#d4382d;--eco-d:#5f0b06;--eco-glow:rgba(211, 61, 52, .45);--eco-tint:rgba(185, 26, 16, .12)}
 body.theme-orange{--eco-1:#f91622;--eco-2:#fb242c;--eco-3:#f8717b;--eco-d:#9a121a;--eco-glow:rgba(251, 60, 70, .45);--eco-tint:rgba(249, 22, 34, .12)}
-body.theme-red{--eco-1:#dc2634;--eco-2:#f8717b;--eco-3:#f91622;--eco-d:#991b24;--eco-glow:rgba(251, 113, 124, .45);--eco-tint:rgba(225, 29, 46, .10)}
-body.theme-ocean{--eco-1:#2671dc;--eco-2:#71a8f8;--eco-3:#166ef9;--eco-d:#1b4e99;--eco-glow:rgba(113, 170, 251, .45);--eco-tint:rgba(29, 111, 225, .10)}
-body.theme-forest{--eco-1:#26dc64;--eco-2:#71f89f;--eco-3:#16f969;--eco-d:#1b9946;--eco-glow:rgba(113, 251, 159, .45);--eco-tint:rgba(29, 225, 94, .10)}
-body.theme-violet{--eco-1:#7c26dc;--eco-2:#b171f8;--eco-3:#8716f9;--eco-d:#571b99;--eco-glow:rgba(178, 113, 251, .45);--eco-tint:rgba(120, 29, 225, .10)}
-body.theme-amber{--eco-1:#dc9a26;--eco-2:#f8c871;--eco-3:#f9ad16;--eco-d:#996c1b;--eco-glow:rgba(251, 201, 113, .45);--eco-tint:rgba(225, 152, 29, .10)}
-body.theme-teal{--eco-1:#26dcd4;--eco-2:#71f8f2;--eco-3:#16f9f5;--eco-d:#1b9994;--eco-glow:rgba(113, 251, 245, .45);--eco-tint:rgba(29, 225, 215, .10)}
+body.theme-red{--eco-1:#a94d57;--eco-2:#d58a92;--eco-3:#bf434e;--eco-d:#73363c;--eco-glow:rgba(215, 138, 147, .45);--eco-tint:rgba(169, 72, 84, .10)}
+body.theme-ocean{--eco-1:#4f72a3;--eco-2:#8ba8d1;--eco-3:#4673ba;--eco-d:#374e6f;--eco-glow:rgba(140, 169, 212, .45);--eco-tint:rgba(75, 112, 164, .10)}
+body.theme-forest{--eco-1:#59a17b;--eco-2:#94cdaf;--eco-3:#54b283;--eco-d:#3e6e55;--eco-glow:rgba(149, 207, 176, .45);--eco-tint:rgba(85, 160, 120, .10)}
+body.theme-violet{--eco-1:#745c9c;--eco-2:#aa97ca;--eco-3:#7a58ad;--eco-d:#50406b;--eco-glow:rgba(171, 152, 204, .45);--eco-tint:rgba(113, 88, 156, .10)}
+body.theme-amber{--eco-1:#a37b52;--eco-2:#d0b08e;--eco-3:#b8854a;--eco-d:#6f5539;--eco-glow:rgba(211, 177, 143, .45);--eco-tint:rgba(163, 120, 78, .10)}
+body.theme-teal{--eco-1:#56a197;--eco-2:#92cec6;--eco-3:#51b4a8;--eco-d:#3c6e67;--eco-glow:rgba(147, 208, 200, .45);--eco-tint:rgba(82, 161, 149, .10)}
 body.theme-pink{--eco-1:#db2738;--eco-2:#f48c72;--eco-3:#fa9a8b;--eco-d:#831822;--eco-glow:rgba(244, 140, 114, .48);--eco-tint:rgba(219, 39, 56, .11)}
 body.ui-modern.ui-fresh{--eco-1:var(--fr-m);--eco-2:var(--fr-l);--eco-3:var(--fr-m);--eco-d:var(--fr-d);--eco-ink:var(--fr-ink)}
 @supports (color:color-mix(in srgb,red,blue)){body.ui-modern.ui-fresh{--eco-glow:color-mix(in srgb,var(--fr-m) 32%,transparent);--eco-tint:color-mix(in srgb,var(--fr-m) 9%,transparent)}}
@@ -17518,12 +17302,12 @@ body.ui-modern.ui-fresh #mh-marul-search .marul-bar>span{animation:none}
 body{--eco-1:var(--kc-cf736a,#cf736a);--eco-2:var(--kc-ecbbb6,#ecbbb6);--eco-3:var(--kc-e8beb9,#e8beb9);--eco-d:var(--kc-91473f,#91473f);--eco-glow:rgba(var(--kr-207-115-106,207,115,106),.24);--eco-tint:rgba(var(--kr-207-115-106,207,115,106),.08)}
 body.theme-green{--eco-1:#b9736f;--eco-2:#dcb6b4;--eco-3:#d6a8a5;--eco-d:#7a423f;--eco-glow:rgba(185, 115, 111, .24);--eco-tint:rgba(185, 115, 111, .08)}
 body.theme-orange{--eco-1:#e4686f;--eco-2:#f4a4a8;--eco-3:#eea6ab;--eco-d:#9c383e;--eco-glow:rgba(228, 104, 111, .24);--eco-tint:rgba(228, 104, 111, .08)}
-body.theme-red{--eco-1:#d9777f;--eco-2:#efb6bb;--eco-3:#ee9ca1;--eco-d:#98434a;--eco-glow:rgba(217, 119, 127, .24);--eco-tint:rgba(217, 119, 127, .08)}
-body.theme-ocean{--eco-1:#77a0d9;--eco-2:#b6ceef;--eco-3:#9cbcee;--eco-d:#436698;--eco-glow:rgba(119, 160, 217, .24);--eco-tint:rgba(119, 160, 217, .08)}
-body.theme-forest{--eco-1:#77d998;--eco-2:#b6efc9;--eco-3:#9ceeb9;--eco-d:#43985f;--eco-glow:rgba(119, 217, 152, .24);--eco-tint:rgba(119, 217, 152, .08)}
-body.theme-violet{--eco-1:#a577d9;--eco-2:#d0b6ef;--eco-3:#c49cee;--eco-d:#6b4398;--eco-glow:rgba(165, 119, 217, .24);--eco-tint:rgba(165, 119, 217, .08)}
-body.theme-amber{--eco-1:#d9b577;--eco-2:#efdab6;--eco-3:#eed29c;--eco-d:#987943;--eco-glow:rgba(217, 181, 119, .24);--eco-tint:rgba(217, 181, 119, .08)}
-body.theme-teal{--eco-1:#77d9d4;--eco-2:#b6efec;--eco-3:#9ceeec;--eco-d:#439894;--eco-glow:rgba(119, 217, 212, .24);--eco-tint:rgba(119, 217, 212, .08)}
+body.theme-red{--eco-1:#bd878d;--eco-2:#dfbfc3;--eco-3:#d7aaae;--eco-d:#7c5257;--eco-glow:rgba(189, 135, 141, .24);--eco-tint:rgba(189, 135, 141, .08)}
+body.theme-ocean{--eco-1:#889dbb;--eco-2:#bfccdd;--eco-3:#aabbd5;--eco-d:#536379;--eco-glow:rgba(136, 157, 187, .24);--eco-tint:rgba(136, 157, 187, .08)}
+body.theme-forest{--eco-1:#8fb8a3;--eco-2:#c4dccf;--eco-3:#b1d3c1;--eco-d:#597968;--eco-glow:rgba(143, 184, 163, .24);--eco-tint:rgba(143, 184, 163, .08)}
+body.theme-violet{--eco-1:#9f91b6;--eco-2:#ccc5da;--eco-3:#beb2d1;--eco-d:#655a77;--eco-glow:rgba(159, 145, 182, .24);--eco-tint:rgba(159, 145, 182, .08)}
+body.theme-amber{--eco-1:#baa28a;--eco-2:#ddcfc1;--eco-3:#d5c2ac;--eco-d:#7a6755;--eco-glow:rgba(186, 162, 138, .24);--eco-tint:rgba(186, 162, 138, .08)}
+body.theme-teal{--eco-1:#8eb9b3;--eco-2:#c3dcd8;--eco-3:#afd4cf;--eco-d:#577a75;--eco-glow:rgba(142, 185, 179, .24);--eco-tint:rgba(142, 185, 179, .08)}
 body.theme-pink{--eco-1:#d99a8a;--eco-2:#efcdc4;--eco-3:#e8bdb6;--eco-d:#935849;--eco-glow:rgba(217, 154, 138, .26);--eco-tint:rgba(217, 154, 138, .08)}
 @supports (color:color-mix(in srgb,red,blue)){body.ui-modern.ui-fresh{--eco-1:color-mix(in srgb,var(--fr-m) 76%,#fff);--eco-d:color-mix(in srgb,var(--fr-d) 82%,#fff);--eco-glow:color-mix(in srgb,var(--fr-m) 22%,transparent);--eco-tint:color-mix(in srgb,var(--fr-m) 7%,transparent)}}
 body .mp-head,body .mh-head{background:linear-gradient(120deg,var(--eco-d),var(--eco-1));background-size:170% 100%}
@@ -20137,11 +19921,11 @@ window.marulApplyImgGen();
 #tab-tohum .ur-filter>.sd-tb-btn{flex:0 0 auto;padding:9px 14px;font-size:12.5px;white-space:nowrap}
 
 /* 🎨 Ek renk temaları: satır içi kırmızı tonların yeniden boyanması */
-body.theme-ocean{--kc-fee4e1:#e1e8fe;--kc-fa8c81:#819efa;--kc-f63c29:#295af6;--kc-d11502:#0234d1;--kc-9b1001:#01259b;--kc-a04643:#435fa0;--kc-860e01:#012086;--kc-bd1402:#022ebd;--kc-fcbab3:#b3c4fc;--kc-3b211e:#1e253b;--kc-ff2830:#2878ff;--kc-ff000c:#0061ff;--kc-7d302e:#2e467d;--kc-f5e8e8:#e8ecf5;--kc-c62834:#2869c6;--kc-e6000d:#005ae6;--kc-b20008:#0043b2;--kc-ffe1e2:#e1ecff;--kc-ffb2b5:#b2cfff;--kc-872c1c:#1c3087;--kc-ffdbd5:#d5ddff;--kc-f76d55:#5573f7;--kc-b71c28:#1c5cb7;--kc-ffebed:#ebf4ff;--kc-ffcdd1:#cde2ff;--kc-ef505c:#5091ef;--kc-f75e4f:#4f78f7;--kc-e6c9c8:#c8d1e6;--kc-d6a6a5:#a5b4d6;--kc-bb6866:#6680bb;--kc-5e1d1b:#1b2f5e;--kc-c78381:#8196c7;--kc-ef9aa0:#9abcef;--kc-e5737c:#73a2e5;--kc-ffc4c6:#c4daff;--kc-ff9da0:#9dc1ff;--kc-ff585d:#5895ff;--kc-fb2d35:#2d7afb;--kc-f51722:#176cf5;--kc-ff8086:#80b0ff;--kc-ff2630:#2678ff;--kc-ef000d:#005def;--kc-ffebe8:#e8edff;--kc-febfb4:#b4c2fe;--kc-fc9684:#849afc;--kc-ea4f33:#3354ea;--kc-641507:#071864;--kc-fce4e6:#e4eefc;--kc-f8bbc1:#bbd5f8;--kc-f0626f:#629ef0;--kc-d81b2d:#1b6cd8;--kc-88260e:#0e1f88;--kc-feecea:#eaeffe;--kc-a5443a:#3a54a5;--kc-f7b9b3:#b3c4f7;--kc-fef2f2:#f2f6fe;--kc-b91c28:#1c5cb9;--kc-fecace:#cadffe;--kc-fdf1f0:#f0f3fd;--kc-801a15:#153480;--kc-f7bebb:#bbccf7;--kc-b40912:#094bb4;--kc-a31c16:#163fa3;--kc-de504a:#4a75de;--kc-f43644:#3683f4;--kc-e53542:#357de5;--kc-fb000c:#0060fb;--kc-ffe0e1:#e0ebff;--kc-d81521:#1562d8;--kc-ce3c22:#2241ce;--kc-a83621:#2139a8;--kc-f55342:#426df5;--kc-fee3e0:#e0e7fe;--kc-fc897d:#7d9bfc;--kc-c71402:#0232c7;--kc-a11203:#0329a1;--kc-6e150c:#0c246e;--kc-960e05:#052c96;--kc-d90610:#0656d9;--kc-ed543a:#3a5ced;--kc-78413b:#3b4978;--kc-690700:#001c69;--kc-ff4d55:#4d90ff;--kc-fbc1bb:#bbcafb;--kc-d22b19:#1945d2;--kc-e82f1a:#1a4ae8;--kc-ef8b86:#86a4ef;--kc-c52922:#2251c5;--kc-4e0a06:#061a4e;--kc-ef4451:#448aef;--kc-fee2e4:#e2edfe;--kc-fcdddc:#dce6fc;--kc-651916:#162d65;--kc-5a0e06:#061a5a;--kc-3d100b:#0b173d;--kc-f0d8d6:#d6ddf0;--kc-fb3c46:#3c86fb;--kc-ea0c19:#0c63ea;--kc-fc4d53:#4d8dfc;--kc-f50b15:#0b63f5;--kc-420609:#061d42;--kc-fa9a8b:#8ba1fa;--kc-f48c72:#7283f4;--kc-db2738:#2774db;--kc-dc2626:#2663dc;--kc-991b1b:#1b4599;--kc-fdc0ba:#bacafd;--kc-5f0b06:#061f5f;--kc-e7756e:#6e8fe7;--kc-b91c1c:#1c50b9;--kc-c02615:#153dc0;--kc-d32f3b:#2f72d3;--kc-f44336:#3668f4;--kc-e9220e:#0e43e9;--kc-f84938:#3867f8;--kc-f88f81:#819bf8;--kc-851307:#072585;--kc-cf736a:#6a83cf;--kc-ecbbb6:#b6c3ec;--kc-e8beb9:#b9c4e8;--kc-91473f:#3f5291;--kc-fecaca:#cadbfe;--kc-ffe4e0:#e0e6ff;--kc-3d1210:#101d3d;--kc-fff1f0:#f0f4ff;--kc-f7b4ad:#adbff7;--kc-ffe0dc:#dce4ff;--kc-8a0e0e:#0e378a;--kc-fff8f7:#f7f9ff;--kc-e3c9c6:#c6cde3;--kc-f1dcda:#dae0f1;--kc-2a1514:#141a2a;--kc-f0c9c5:#c5cff0;--kc-f3d6d3:#d3dbf3;--kc-8a3b34:#344a8a;--kc-ffe9e6:#e6ebff;--kr-155-16-1:1,37,155;--kr-209-21-2:2,52,209;--kr-255-0-12:0,97,255;--kr-245-232-232:232,236,245;--kr-214-166-165:165,180,214;--kr-125-48-46:46,70,125;--kr-255-235-237:235,244,255;--kr-239-154-160:154,188,239;--kr-255-225-226:225,236,255;--kr-255-130-135:130,177,255;--kr-198-40-52:40,105,198;--kr-255-178-181:178,207,255;--kr-255-77-85:77,144,255;--kr-255-235-232:232,237,255;--kr-254-191-180:180,194,254;--kr-252-150-132:132,154,252;--kr-255-205-209:205,226,255;--kr-247-109-85:85,115,247;--kr-163-28-22:22,63,163;--kr-222-80-74:74,117,222;--kr-254-228-225:225,232,254;--kr-250-140-129:129,158,250;--kr-255-0-19:0,104,255;--kr-244-25-3:3,61,244;--kr-252-186-179:179,196,252;--kr-216-21-33:21,98,216;--kr-230-201-200:200,209,230;--kr-245-23-34:23,108,245;--kr-206-60-34:34,65,206;--kr-244-54-68:54,131,244;--kr-239-80-92:80,145,239;--kr-199-20-2:2,50,199;--kr-248-73-56:56,103,248;--kr-110-13-2:2,27,110;--kr-185-26-16:16,62,185;--kr-245-11-21:11,99,245;--kr-237-84-58:58,92,237;--kr-43-6-2:2,12,43;--kr-239-0-13:0,93,239;--kr-150-11-0:0,39,150;--kr-232-47-26:26,74,232;--kr-197-41-34:34,81,197;--kr-252-221-220:220,230,252;--kr-247-190-187:187,204,247;--kr-61-16-11:11,23,61;--kr-239-68-81:68,138,239;--kr-225-29-46:29,111,225;--kr-234-12-25:12,99,234;--kr-219-39-56:39,116,219;--kr-211-47-59:47,114,211;--kr-250-211-209:209,221,250;--kr-150-14-5:5,44,150;--kr-175-79-76:76,106,175;--kr-60-8-2:2,15,60;--kr-233-34-14:14,67,233;--kr-207-115-106:106,131,207;--kr-189-20-2:2,46,189}
-body.theme-forest{--kc-fee4e1:#e1fef0;--kc-fa8c81:#81fabe;--kc-f63c29:#29f691;--kc-d11502:#02d16b;--kc-9b1001:#019b50;--kc-a04643:#43a06d;--kc-860e01:#018645;--kc-bd1402:#02bd62;--kc-fcbab3:#b3fcd8;--kc-3b211e:#1e3b2d;--kc-ff2830:#28ff7a;--kc-ff000c:#00ff5e;--kc-7d302e:#2e7d51;--kc-f5e8e8:#e8f5ed;--kc-c62834:#28c65e;--kc-e6000d:#00e653;--kc-b20008:#00b242;--kc-ffe1e2:#e1ffec;--kc-ffb2b5:#b2ffcf;--kc-872c1c:#1c8759;--kc-ffdbd5:#d5ffec;--kc-f76d55:#55f7b1;--kc-b71c28:#1cb751;--kc-ffebed:#ebfff1;--kc-ffcdd1:#cdffde;--kc-ef505c:#50ef86;--kc-f75e4f:#4ff7a4;--kc-e6c9c8:#c8e6d6;--kc-d6a6a5:#a5d6ba;--kc-bb6866:#66bb8b;--kc-5e1d1b:#1b5e39;--kc-c78381:#81c7a0;--kc-ef9aa0:#9aefb7;--kc-e5737c:#73e59a;--kc-ffc4c6:#c4ffdb;--kc-ff9da0:#9dffc3;--kc-ff585d:#58ff99;--kc-fb2d35:#2dfb7b;--kc-f51722:#17f569;--kc-ff8086:#80ffaf;--kc-ff2630:#26ff76;--kc-ef000d:#00ef57;--kc-ffebe8:#e8fff5;--kc-febfb4:#b4fede;--kc-fc9684:#84fcc8;--kc-ea4f33:#33ea9b;--kc-641507:#07643c;--kc-fce4e6:#e4fcec;--kc-f8bbc1:#bbf8ce;--kc-f0626f:#62f090;--kc-d81b2d:#1bd858;--kc-88260e:#0e8859;--kc-feecea:#eafef4;--kc-a5443a:#3aa571;--kc-f7b9b3:#b3f7d5;--kc-fef2f2:#f2fef7;--kc-b91c28:#1cb951;--kc-fecace:#cafedc;--kc-fdf1f0:#f0fdf6;--kc-801a15:#158047;--kc-f7bebb:#bbf7d7;--kc-b40912:#09b447;--kc-a31c16:#16a357;--kc-de504a:#4ade8e;--kc-f43644:#36f477;--kc-e53542:#35e571;--kc-fb000c:#00fb5d;--kc-ffe0e1:#e0ffec;--kc-d81521:#15d85a;--kc-ce3c22:#22ce84;--kc-a83621:#21a86e;--kc-f55342:#42f59e;--kc-fee3e0:#e0fef0;--kc-fc897d:#7dfcbe;--kc-c71402:#02c766;--kc-a11203:#03a154;--kc-6e150c:#0c6e3e;--kc-960e05:#05964a;--kc-d90610:#06d954;--kc-ed543a:#3aed9f;--kc-78413b:#3b785a;--kc-690700:#006933;--kc-ff4d55:#4dff8f;--kc-fbc1bb:#bbfbdc;--kc-d22b19:#19d278;--kc-e82f1a:#1ae885;--kc-ef8b86:#86efb7;--kc-c52922:#22c56d;--kc-4e0a06:#064e28;--kc-ef4451:#44ef7e;--kc-fee2e4:#e2feec;--kc-fcdddc:#dcfcea;--kc-651916:#16653a;--kc-5a0e06:#065a31;--kc-3d100b:#0b3d25;--kc-f0d8d6:#d6f0e3;--kc-fb3c46:#3cfb82;--kc-ea0c19:#0cea5c;--kc-fc4d53:#4dfc90;--kc-f50b15:#0bf562;--kc-420609:#06421c;--kc-fa9a8b:#8bfac8;--kc-f48c72:#72f4c2;--kc-db2738:#27db61;--kc-dc2626:#26dc72;--kc-991b1b:#1b9950;--kc-fdc0ba:#bafddc;--kc-5f0b06:#065f30;--kc-e7756e:#6ee7a7;--kc-b91c1c:#1cb95d;--kc-c02615:#15c06d;--kc-d32f3b:#2fd367;--kc-f44336:#36f492;--kc-e9220e:#0ee97d;--kc-f84938:#38f899;--kc-f88f81:#81f8c1;--kc-851307:#078548;--kc-cf736a:#6acf9d;--kc-ecbbb6:#b6ecd2;--kc-e8beb9:#b9e8d2;--kc-91473f:#3f9169;--kc-fecaca:#cafee0;--kc-ffe4e0:#e0fff1;--kc-3d1210:#103d25;--kc-fff1f0:#f0fff7;--kc-f7b4ad:#adf7d3;--kc-ffe0dc:#dcffef;--kc-8a0e0e:#0e8a42;--kc-fff8f7:#f7fffb;--kc-e3c9c6:#c6e3d5;--kc-f1dcda:#daf1e6;--kc-2a1514:#142a1e;--kc-f0c9c5:#c5f0db;--kc-f3d6d3:#d3f3e3;--kc-8a3b34:#348a5f;--kc-ffe9e6:#e6fff3;--kr-155-16-1:1,155,80;--kr-209-21-2:2,209,107;--kr-255-0-12:0,255,94;--kr-245-232-232:232,245,237;--kr-214-166-165:165,214,186;--kr-125-48-46:46,125,81;--kr-255-235-237:235,255,241;--kr-239-154-160:154,239,183;--kr-255-225-226:225,255,236;--kr-255-130-135:130,255,177;--kr-198-40-52:40,198,94;--kr-255-178-181:178,255,207;--kr-255-77-85:77,255,143;--kr-255-235-232:232,255,245;--kr-254-191-180:180,254,222;--kr-252-150-132:132,252,200;--kr-255-205-209:205,255,222;--kr-247-109-85:85,247,177;--kr-163-28-22:22,163,87;--kr-222-80-74:74,222,142;--kr-254-228-225:225,254,240;--kr-250-140-129:129,250,190;--kr-255-0-19:0,255,87;--kr-244-25-3:3,244,125;--kr-252-186-179:179,252,216;--kr-216-21-33:21,216,90;--kr-230-201-200:200,230,214;--kr-245-23-34:23,245,105;--kr-206-60-34:34,206,132;--kr-244-54-68:54,244,119;--kr-239-80-92:80,239,134;--kr-199-20-2:2,199,102;--kr-248-73-56:56,248,153;--kr-110-13-2:2,110,58;--kr-185-26-16:16,185,96;--kr-245-11-21:11,245,98;--kr-237-84-58:58,237,159;--kr-43-6-2:2,43,23;--kr-239-0-13:0,239,87;--kr-150-11-0:0,150,74;--kr-232-47-26:26,232,133;--kr-197-41-34:34,197,109;--kr-252-221-220:220,252,234;--kr-247-190-187:187,247,215;--kr-61-16-11:11,61,37;--kr-239-68-81:68,239,126;--kr-225-29-46:29,225,94;--kr-234-12-25:12,234,92;--kr-219-39-56:39,219,97;--kr-211-47-59:47,211,103;--kr-250-211-209:209,250,228;--kr-150-14-5:5,150,74;--kr-175-79-76:76,175,120;--kr-60-8-2:2,60,32;--kr-233-34-14:14,233,125;--kr-207-115-106:106,207,157;--kr-189-20-2:2,189,98}
-body.theme-violet{--kc-fee4e1:#f4e1fe;--kc-fa8c81:#cf81fa;--kc-f63c29:#ad29f6;--kc-d11502:#8702d1;--kc-9b1001:#65019b;--kc-a04643:#7943a0;--kc-860e01:#570186;--kc-bd1402:#7b02bd;--kc-fcbab3:#e2b3fc;--kc-3b211e:#311e3b;--kc-ff2830:#9628ff;--kc-ff000c:#8000ff;--kc-7d302e:#5b2e7d;--kc-f5e8e8:#efe8f5;--kc-c62834:#7328c6;--kc-e6000d:#7100e6;--kc-b20008:#5a00b2;--kc-ffe1e2:#f0e1ff;--kc-ffb2b5:#d9b2ff;--kc-872c1c:#671c87;--kc-ffdbd5:#f2d5ff;--kc-f76d55:#c655f7;--kc-b71c28:#651cb7;--kc-ffebed:#f4ebff;--kc-ffcdd1:#e4cdff;--kc-ef505c:#9b50ef;--kc-f75e4f:#ba4ff7;--kc-e6c9c8:#d9c8e6;--kc-d6a6a5:#c1a5d6;--kc-bb6866:#9766bb;--kc-5e1d1b:#421b5e;--kc-c78381:#aa81c7;--kc-ef9aa0:#c39aef;--kc-e5737c:#a973e5;--kc-ffc4c6:#e2c4ff;--kc-ff9da0:#d09dff;--kc-ff585d:#af58ff;--kc-fb2d35:#962dfb;--kc-f51722:#8617f5;--kc-ff8086:#c080ff;--kc-ff2630:#9326ff;--kc-ef000d:#7600ef;--kc-ffebe8:#f8e8ff;--kc-febfb4:#e8b4fe;--kc-fc9684:#d884fc;--kc-ea4f33:#b433ea;--kc-641507:#480764;--kc-fce4e6:#efe4fc;--kc-f8bbc1:#d7bbf8;--kc-f0626f:#a362f0;--kc-d81b2d:#711bd8;--kc-88260e:#690e88;--kc-feecea:#f7eafe;--kc-a5443a:#7f3aa5;--kc-f7b9b3:#deb3f7;--kc-fef2f2:#f9f2fe;--kc-b91c28:#661cb9;--kc-fecace:#e3cafe;--kc-fdf1f0:#f8f0fd;--kc-801a15:#551580;--kc-f7bebb:#dfbbf7;--kc-b40912:#5e09b4;--kc-a31c16:#6a16a3;--kc-de504a:#a14ade;--kc-f43644:#9036f4;--kc-e53542:#8935e5;--kc-fb000c:#7e00fb;--kc-ffe0e1:#f0e0ff;--kc-d81521:#7415d8;--kc-ce3c22:#9b22ce;--kc-a83621:#8021a8;--kc-f55342:#b542f5;--kc-fee3e0:#f4e0fe;--kc-fc897d:#cf7dfc;--kc-c71402:#8002c7;--kc-a11203:#6903a1;--kc-6e150c:#4b0c6e;--kc-960e05:#5e0596;--kc-d90610:#7006d9;--kc-ed543a:#b63aed;--kc-78413b:#633b78;--kc-690700:#410069;--kc-ff4d55:#a74dff;--kc-fbc1bb:#e4bbfb;--kc-d22b19:#9119d2;--kc-e82f1a:#a01ae8;--kc-ef8b86:#c586ef;--kc-c52922:#8322c5;--kc-4e0a06:#32064e;--kc-ef4451:#9544ef;--kc-fee2e4:#efe2fe;--kc-fcdddc:#efdcfc;--kc-651916:#441665;--kc-5a0e06:#3c065a;--kc-3d100b:#2c0b3d;--kc-f0d8d6:#e6d6f0;--kc-fb3c46:#9b3cfb;--kc-ea0c19:#790cea;--kc-fc4d53:#a74dfc;--kc-f50b15:#820bf5;--kc-420609:#240642;--kc-fa9a8b:#d78bfa;--kc-f48c72:#d372f4;--kc-db2738:#7927db;--kc-dc2626:#8a26dc;--kc-991b1b:#601b99;--kc-fdc0ba:#e5bafd;--kc-5f0b06:#3c065f;--kc-e7756e:#b86ee7;--kc-b91c1c:#721cb9;--kc-c02615:#8415c0;--kc-d32f3b:#7d2fd3;--kc-f44336:#ac36f4;--kc-e9220e:#9a0ee9;--kc-f84938:#b338f8;--kc-f88f81:#d081f8;--kc-851307:#580785;--kc-cf736a:#ab6acf;--kc-ecbbb6:#d9b6ec;--kc-e8beb9:#d8b9e8;--kc-91473f:#743f91;--kc-fecaca:#e7cafe;--kc-ffe4e0:#f5e0ff;--kc-3d1210:#2b103d;--kc-fff1f0:#f9f0ff;--kc-f7b4ad:#ddadf7;--kc-ffe0dc:#f3dcff;--kc-8a0e0e:#520e8a;--kc-fff8f7:#fcf7ff;--kc-e3c9c6:#d9c6e3;--kc-f1dcda:#e9daf1;--kc-2a1514:#21142a;--kc-f0c9c5:#e1c5f0;--kc-f3d6d3:#e8d3f3;--kc-8a3b34:#6a348a;--kc-ffe9e6:#f7e6ff;--kr-155-16-1:101,1,155;--kr-209-21-2:135,2,209;--kr-255-0-12:128,0,255;--kr-245-232-232:239,232,245;--kr-214-166-165:193,165,214;--kr-125-48-46:91,46,125;--kr-255-235-237:244,235,255;--kr-239-154-160:195,154,239;--kr-255-225-226:240,225,255;--kr-255-130-135:194,130,255;--kr-198-40-52:115,40,198;--kr-255-178-181:217,178,255;--kr-255-77-85:167,77,255;--kr-255-235-232:248,232,255;--kr-254-191-180:232,180,254;--kr-252-150-132:216,132,252;--kr-255-205-209:228,205,255;--kr-247-109-85:198,85,247;--kr-163-28-22:106,22,163;--kr-222-80-74:161,74,222;--kr-254-228-225:244,225,254;--kr-250-140-129:207,129,250;--kr-255-0-19:121,0,255;--kr-244-25-3:158,3,244;--kr-252-186-179:226,179,252;--kr-216-21-33:116,21,216;--kr-230-201-200:217,200,230;--kr-245-23-34:134,23,245;--kr-206-60-34:155,34,206;--kr-244-54-68:144,54,244;--kr-239-80-92:155,80,239;--kr-199-20-2:128,2,199;--kr-248-73-56:179,56,248;--kr-110-13-2:72,2,110;--kr-185-26-16:119,16,185;--kr-245-11-21:130,11,245;--kr-237-84-58:182,58,237;--kr-43-6-2:29,2,43;--kr-239-0-13:118,0,239;--kr-150-11-0:93,0,150;--kr-232-47-26:160,26,232;--kr-197-41-34:131,34,197;--kr-252-221-220:239,220,252;--kr-247-190-187:223,187,247;--kr-61-16-11:44,11,61;--kr-239-68-81:149,68,239;--kr-225-29-46:120,29,225;--kr-234-12-25:121,12,234;--kr-219-39-56:121,39,219;--kr-211-47-59:125,47,211;--kr-250-211-209:234,209,250;--kr-150-14-5:94,5,150;--kr-175-79-76:133,76,175;--kr-60-8-2:40,2,60;--kr-233-34-14:154,14,233;--kr-207-115-106:171,106,207;--kr-189-20-2:123,2,189}
-body.theme-amber{--kc-fee4e1:#fef9e1;--kc-fa8c81:#fae381;--kc-f63c29:#f6cf29;--kc-d11502:#d1a902;--kc-9b1001:#9b7e01;--kc-a04643:#a08943;--kc-860e01:#866d01;--kc-bd1402:#bd9a02;--kc-fcbab3:#fceeb3;--kc-3b211e:#3b361e;--kc-ff2830:#ffba28;--kc-ff000c:#ffab00;--kc-7d302e:#7d692e;--kc-f5e8e8:#f5f1e8;--kc-c62834:#c68d28;--kc-e6000d:#e69800;--kc-b20008:#b27800;--kc-ffe1e2:#fff6e1;--kc-ffb2b5:#ffe6b2;--kc-872c1c:#87791c;--kc-ffdbd5:#fff9d5;--kc-f76d55:#f7e155;--kc-b71c28:#b77f1c;--kc-ffebed:#fff7eb;--kc-ffcdd1:#ffedcd;--kc-ef505c:#efb650;--kc-f75e4f:#f7d64f;--kc-e6c9c8:#e6dec8;--kc-d6a6a5:#d6c9a5;--kc-bb6866:#bba566;--kc-5e1d1b:#5e4d1b;--kc-c78381:#c7b581;--kc-ef9aa0:#efd19a;--kc-e5737c:#e5bc73;--kc-ffc4c6:#ffecc4;--kc-ff9da0:#ffe09d;--kc-ff585d:#ffcb58;--kc-fb2d35:#fbb92d;--kc-f51722:#f5ab17;--kc-ff8086:#ffd580;--kc-ff2630:#ffb826;--kc-ef000d:#ef9e00;--kc-ffebe8:#fffbe8;--kc-febfb4:#fef4b4;--kc-fc9684:#fcec84;--kc-ea4f33:#ead233;--kc-641507:#645807;--kc-fce4e6:#fcf3e4;--kc-f8bbc1:#f8e1bb;--kc-f0626f:#f0bb62;--kc-d81b2d:#d8901b;--kc-88260e:#887d0e;--kc-feecea:#fefaea;--kc-a5443a:#a5913a;--kc-f7b9b3:#f7eab3;--kc-fef2f2:#fefbf2;--kc-b91c28:#b9811c;--kc-fecace:#feebca;--kc-fdf1f0:#fdfaf0;--kc-801a15:#806715;--kc-f7bebb:#f7e9bb;--kc-b40912:#b47b09;--kc-a31c16:#a38116;--kc-de504a:#deba4a;--kc-f43644:#f4b036;--kc-e53542:#e5a635;--kc-fb000c:#fba800;--kc-ffe0e1:#fff5e0;--kc-d81521:#d89515;--kc-ce3c22:#ceb722;--kc-a83621:#a89721;--kc-f55342:#f5d342;--kc-fee3e0:#fef8e0;--kc-fc897d:#fce47d;--kc-c71402:#c7a102;--kc-a11203:#a18303;--kc-6e150c:#6e5b0c;--kc-960e05:#967605;--kc-d90610:#d99306;--kc-ed543a:#edd43a;--kc-78413b:#786d3b;--kc-690700:#695200;--kc-ff4d55:#ffc54d;--kc-fbc1bb:#fbefbb;--kc-d22b19:#d2b019;--kc-e82f1a:#e8c31a;--kc-ef8b86:#efd686;--kc-c52922:#c59e22;--kc-4e0a06:#4e3e06;--kc-ef4451:#efb244;--kc-fee2e4:#fef4e2;--kc-fcdddc:#fcf4dc;--kc-651916:#655216;--kc-5a0e06:#5a4a06;--kc-3d100b:#3d340b;--kc-f0d8d6:#f0ebd6;--kc-fb3c46:#fbbb3c;--kc-ea0c19:#ea9e0c;--kc-fc4d53:#fcc44d;--kc-f50b15:#f5a90b;--kc-420609:#422e06;--kc-fa9a8b:#faea8b;--kc-f48c72:#f4e972;--kc-db2738:#db9727;--kc-dc2626:#dca826;--kc-991b1b:#99751b;--kc-fdc0ba:#fdf0ba;--kc-5f0b06:#5f4b06;--kc-e7756e:#e7cc6e;--kc-b91c1c:#b98d1c;--kc-c02615:#c0a115;--kc-d32f3b:#d3992f;--kc-f44336:#f4cb36;--kc-e9220e:#e9bf0e;--kc-f84938:#f8d338;--kc-f88f81:#f8e481;--kc-851307:#856d07;--kc-cf736a:#cfbb6a;--kc-ecbbb6:#ece2b6;--kc-e8beb9:#e8e0b9;--kc-91473f:#91823f;--kc-fecaca:#feefca;--kc-ffe4e0:#fffae0;--kc-3d1210:#3d3210;--kc-fff1f0:#fffcf0;--kc-f7b4ad:#f7e9ad;--kc-ffe0dc:#fff9dc;--kc-8a0e0e:#8a670e;--kc-fff8f7:#fffef7;--kc-e3c9c6:#e3dec6;--kc-f1dcda:#f1ecda;--kc-2a1514:#2a2514;--kc-f0c9c5:#f0e8c5;--kc-f3d6d3:#f3edd3;--kc-8a3b34:#8a7934;--kc-ffe9e6:#fffbe6;--kr-155-16-1:155,126,1;--kr-209-21-2:209,169,2;--kr-255-0-12:255,171,0;--kr-245-232-232:245,241,232;--kr-214-166-165:214,201,165;--kr-125-48-46:125,105,46;--kr-255-235-237:255,247,235;--kr-239-154-160:239,209,154;--kr-255-225-226:255,246,225;--kr-255-130-135:255,215,130;--kr-198-40-52:198,141,40;--kr-255-178-181:255,230,178;--kr-255-77-85:255,197,77;--kr-255-235-232:255,251,232;--kr-254-191-180:254,244,180;--kr-252-150-132:252,236,132;--kr-255-205-209:255,237,205;--kr-247-109-85:247,225,85;--kr-163-28-22:163,129,22;--kr-222-80-74:222,186,74;--kr-254-228-225:254,249,225;--kr-250-140-129:250,227,129;--kr-255-0-19:255,164,0;--kr-244-25-3:244,198,3;--kr-252-186-179:252,238,179;--kr-216-21-33:216,149,21;--kr-230-201-200:230,222,200;--kr-245-23-34:245,171,23;--kr-206-60-34:206,183,34;--kr-244-54-68:244,176,54;--kr-239-80-92:239,182,80;--kr-199-20-2:199,161,2;--kr-248-73-56:248,211,56;--kr-110-13-2:110,90,2;--kr-185-26-16:185,147,16;--kr-245-11-21:245,169,11;--kr-237-84-58:237,212,58;--kr-43-6-2:43,35,2;--kr-239-0-13:239,158,0;--kr-150-11-0:150,118,0;--kr-232-47-26:232,195,26;--kr-197-41-34:197,158,34;--kr-252-221-220:252,244,220;--kr-247-190-187:247,233,187;--kr-61-16-11:61,52,11;--kr-239-68-81:239,178,68;--kr-225-29-46:225,152,29;--kr-234-12-25:234,158,12;--kr-219-39-56:219,151,39;--kr-211-47-59:211,153,47;--kr-250-211-209:250,240,209;--kr-150-14-5:150,118,5;--kr-175-79-76:175,150,76;--kr-60-8-2:60,50,2;--kr-233-34-14:233,191,14;--kr-207-115-106:207,187,106;--kr-189-20-2:189,154,2}
-body.theme-teal{--kc-fee4e1:#e1fafe;--kc-fa8c81:#81ebfa;--kc-f63c29:#29dcf6;--kc-d11502:#02b7d1;--kc-9b1001:#01879b;--kc-a04643:#439aa0;--kc-860e01:#017586;--kc-bd1402:#02a5bd;--kc-fcbab3:#b3f3fc;--kc-3b211e:#1e373b;--kc-ff2830:#28fffe;--kc-ff000c:#00fffc;--kc-7d302e:#2e787d;--kc-f5e8e8:#e8f5f5;--kc-c62834:#28c6bf;--kc-e6000d:#00e6e1;--kc-b20008:#00b2b0;--kc-ffe1e2:#e1ffff;--kc-ffb2b5:#b2ffff;--kc-872c1c:#1c7387;--kc-ffdbd5:#d5f8ff;--kc-f76d55:#55daf7;--kc-b71c28:#1cb7b0;--kc-ffebed:#ebfffe;--kc-ffcdd1:#cdfffd;--kc-ef505c:#50efe8;--kc-f75e4f:#4fe2f7;--kc-e6c9c8:#c8e4e6;--kc-d6a6a5:#a5d3d6;--kc-bb6866:#66b6bb;--kc-5e1d1b:#1b5a5e;--kc-c78381:#81c3c7;--kc-ef9aa0:#9aefec;--kc-e5737c:#73e5e0;--kc-ffc4c6:#c4ffff;--kc-ff9da0:#9dffff;--kc-ff585d:#58feff;--kc-fb2d35:#2dfbfa;--kc-f51722:#17f5f1;--kc-ff8086:#80fffd;--kc-ff2630:#26fffc;--kc-ef000d:#00efea;--kc-ffebe8:#e8fbff;--kc-febfb4:#b4f1fe;--kc-fc9684:#84e6fc;--kc-ea4f33:#33c8ea;--kc-641507:#075364;--kc-fce4e6:#e4fcfb;--kc-f8bbc1:#bbf8f4;--kc-f0626f:#62f0e8;--kc-d81b2d:#1bd8cc;--kc-88260e:#0e6c88;--kc-feecea:#eafbfe;--kc-a5443a:#3a97a5;--kc-f7b9b3:#b3eff7;--kc-fef2f2:#f2fefe;--kc-b91c28:#1cb9b2;--kc-fecace:#cafefc;--kc-fdf1f0:#f0fcfd;--kc-801a15:#157780;--kc-f7bebb:#bbf2f7;--kc-b40912:#09b4b1;--kc-a31c16:#1698a3;--kc-de504a:#4ad3de;--kc-f43644:#36f4ec;--kc-e53542:#35e5de;--kc-fb000c:#00fbf7;--kc-ffe0e1:#e0ffff;--kc-d81521:#15d8d3;--kc-ce3c22:#22aece;--kc-a83621:#218ea8;--kc-f55342:#42def5;--kc-fee3e0:#e0fafe;--kc-fc897d:#7decfc;--kc-c71402:#02aec7;--kc-a11203:#038da1;--kc-6e150c:#0c626e;--kc-960e05:#058896;--kc-d90610:#06d9d6;--kc-ed543a:#3acded;--kc-78413b:#3b7078;--kc-690700:#005e69;--kc-ff4d55:#4dfffd;--kc-fbc1bb:#bbf3fb;--kc-d22b19:#19bad2;--kc-e82f1a:#1acce8;--kc-ef8b86:#86e6ef;--kc-c52922:#22b9c5;--kc-4e0a06:#06484e;--kc-ef4451:#44efe8;--kc-fee2e4:#e2fefd;--kc-fcdddc:#dcfafc;--kc-651916:#165f65;--kc-5a0e06:#064f5a;--kc-3d100b:#0b363d;--kc-f0d8d6:#d6edf0;--kc-fb3c46:#3cfbf7;--kc-ea0c19:#0ceae4;--kc-fc4d53:#4dfcfc;--kc-f50b15:#0bf5f3;--kc-420609:#064241;--kc-fa9a8b:#8be7fa;--kc-f48c72:#72d6f4;--kc-db2738:#27dbd0;--kc-dc2626:#26d6dc;--kc-991b1b:#1b9599;--kc-fdc0ba:#baf5fd;--kc-5f0b06:#06575f;--kc-e7756e:#6edce7;--kc-b91c1c:#1cb4b9;--kc-c02615:#15a9c0;--kc-d32f3b:#2fd3cc;--kc-f44336:#36e1f4;--kc-e9220e:#0ecee9;--kc-f84938:#38e1f8;--kc-f88f81:#81e6f8;--kc-851307:#077585;--kc-cf736a:#6ac3cf;--kc-ecbbb6:#b6e5ec;--kc-e8beb9:#b9e1e8;--kc-91473f:#3f8691;--kc-fecaca:#cafcfe;--kc-ffe4e0:#e0faff;--kc-3d1210:#103a3d;--kc-fff1f0:#f0feff;--kc-f7b4ad:#adeef7;--kc-ffe0dc:#dcfaff;--kc-8a0e0e:#0e868a;--kc-fff8f7:#f7feff;--kc-e3c9c6:#c6dfe3;--kc-f1dcda:#daeef1;--kc-2a1514:#14282a;--kc-f0c9c5:#c5ebf0;--kc-f3d6d3:#d3eff3;--kc-8a3b34:#34808a;--kc-ffe9e6:#e6fbff;--kr-155-16-1:1,135,155;--kr-209-21-2:2,183,209;--kr-255-0-12:0,255,252;--kr-245-232-232:232,245,245;--kr-214-166-165:165,211,214;--kr-125-48-46:46,120,125;--kr-255-235-237:235,255,254;--kr-239-154-160:154,239,236;--kr-255-225-226:225,255,255;--kr-255-130-135:130,255,254;--kr-198-40-52:40,198,191;--kr-255-178-181:178,255,255;--kr-255-77-85:77,255,253;--kr-255-235-232:232,251,255;--kr-254-191-180:180,241,254;--kr-252-150-132:132,230,252;--kr-255-205-209:205,255,253;--kr-247-109-85:85,218,247;--kr-163-28-22:22,152,163;--kr-222-80-74:74,211,222;--kr-254-228-225:225,250,254;--kr-250-140-129:129,235,250;--kr-255-0-19:0,255,245;--kr-244-25-3:3,214,244;--kr-252-186-179:179,243,252;--kr-216-21-33:21,216,211;--kr-230-201-200:200,228,230;--kr-245-23-34:23,245,241;--kr-206-60-34:34,174,206;--kr-244-54-68:54,244,236;--kr-239-80-92:80,239,232;--kr-199-20-2:2,174,199;--kr-248-73-56:56,225,248;--kr-110-13-2:2,95,110;--kr-185-26-16:16,169,185;--kr-245-11-21:11,245,243;--kr-237-84-58:58,205,237;--kr-43-6-2:2,38,43;--kr-239-0-13:0,239,234;--kr-150-11-0:0,134,150;--kr-232-47-26:26,204,232;--kr-197-41-34:34,185,197;--kr-252-221-220:220,250,252;--kr-247-190-187:187,242,247;--kr-61-16-11:11,54,61;--kr-239-68-81:68,239,232;--kr-225-29-46:29,225,215;--kr-234-12-25:12,234,228;--kr-219-39-56:39,219,208;--kr-211-47-59:47,211,204;--kr-250-211-209:209,247,250;--kr-150-14-5:5,136,150;--kr-175-79-76:76,169,175;--kr-60-8-2:2,52,60;--kr-233-34-14:14,206,233;--kr-207-115-106:106,195,207;--kr-189-20-2:2,165,189}
+body.theme-ocean{--kc-fee4e1:#e6eaf5;--kc-fa8c81:#98a7d7;--kc-f63c29:#536dbc;--kc-d11502:#344a90;--kc-9b1001:#263569;--kc-a04643:#55627f;--kc-860e01:#202e5b;--kc-bd1402:#2f4282;--kc-fcbab3:#c0c9e7;--kc-3b211e:#22252e;--kc-ff2830:#557ec3;--kc-ff000c:#3e6ab1;--kc-7d302e:#3d4860;--kc-f5e8e8:#e9ebf0;--kc-c62834:#4c6993;--kc-e6000d:#38609f;--kc-b20008:#2b4879;--kc-ffe1e2:#e6ecf6;--kc-ffb2b5:#c0d0e9;--kc-872c1c:#333c62;--kc-ffdbd5:#dce1f3;--kc-f76d55:#7585c9;--kc-b71c28:#3f5c85;--kc-ffebed:#eef3f9;--kc-ffcdd1:#d6e1f1;--kc-ef505c:#6f91c1;--kc-f75e4f:#7186c7;--kc-e6c9c8:#cbd0db;--kc-d6a6a5:#abb3c4;--kc-bb6866:#73819f;--kc-5e1d1b:#283146;--kc-c78381:#8b96af;--kc-ef9aa0:#a9bbd5;--kc-e5737c:#88a0c3;--kc-ffc4c6:#cfdaee;--kc-ff9da0:#afc2e3;--kc-ff585d:#7999d0;--kc-fb2d35:#587fc1;--kc-f51722:#4771b6;--kc-ff8086:#99b2db;--kc-ff2630:#537dc3;--kc-ef000d:#3a64a6;--kc-ffebe8:#eceff8;--kc-febfb4:#c2c9e9;--kc-fc9684:#9ba6da;--kc-ea4f33:#5869b6;--kc-641507:#1c2445;--kc-fce4e6:#e8edf5;--kc-f8bbc1:#c6d3e6;--kc-f0626f:#7d9cc7;--kc-d81b2d:#476c9c;--kc-88260e:#2a315f;--kc-feecea:#edf0f8;--kc-a5443a:#505c80;--kc-f7b9b3:#bfc8e3;--kc-fef2f2:#f4f6fa;--kc-b91c28:#405d86;--kc-fecace:#d3deef;--kc-fdf1f0:#f2f4f9;--kc-801a15:#2d3a5c;--kc-f7bebb:#c5cee5;--kc-b40912:#314f7d;--kc-a31c16:#364875;--kc-de504a:#677db3;--kc-f43644:#5d84be;--kc-e53542:#587db2;--kc-fb000c:#3d69ae;--kc-ffe0e1:#e5ebf6;--kc-d81521:#43669b;--kc-ce3c22:#4a5897;--kc-a83621:#3f4a7b;--kc-f55342:#667cc2;--kc-fee3e0:#e5e9f5;--kc-fc897d:#95a5d8;--kc-c71402:#314789;--kc-a11203:#28396e;--kc-6e150c:#222d4d;--kc-960e05:#273867;--kc-d90610:#395d97;--kc-ed543a:#5e70ba;--kc-78413b:#454b60;--kc-690700:#192546;--kc-ff4d55:#7194cd;--kc-fbc1bb:#c6cee8;--kc-d22b19:#445897;--kc-e82f1a:#4a60a9;--kc-ef8b86:#99a9d0;--kc-c52922:#475c90;--kc-4e0a06:#161f35;--kc-ef4451:#668abe;--kc-fee2e4:#e7edf6;--kc-fcdddc:#e1e7f2;--kc-651916:#273149;--kc-5a0e06:#19223e;--kc-3d100b:#161b2b;--kc-f0d8d6:#d9dde7;--kc-fb3c46:#6389c5;--kc-ea0c19:#4169a5;--kc-fc4d53:#7091cb;--kc-f50b15:#436bae;--kc-420609:#131d2d;--kc-fa9a8b:#a0abda;--kc-f48c72:#8b94ce;--kc-db2738:#5073a3;--kc-dc2626:#4f6ba3;--kc-991b1b:#374a6f;--kc-fdc0ba:#c6cfea;--kc-5f0b06:#1a2541;--kc-e7756e:#8495c3;--kc-b91c1c:#405786;--kc-c02615:#3d4f89;--kc-d32f3b:#53729f;--kc-f44336:#5d76be;--kc-e9220e:#435aa5;--kc-f84938:#5f77c2;--kc-f88f81:#98a5d6;--kc-851307:#24315c;--kc-cf736a:#7b88af;--kc-ecbbb6:#bec5db;--kc-e8beb9:#c0c5d8;--kc-91473f:#4e5773;--kc-fecaca:#d3dcef;--kc-ffe4e0:#e5e9f6;--kc-3d1210:#191e2c;--kc-fff1f0:#f3f5fb;--kc-f7b4ad:#bac4e1;--kc-ffe0dc:#e2e6f5;--kc-8a0e0e:#2a3c61;--kc-fff8f7:#f8f9fd;--kc-e3c9c6:#c9ccd8;--kc-f1dcda:#dde0e9;--kc-2a1514:#171a20;--kc-f0c9c5:#cbd1e2;--kc-f3d6d3:#d8dce9;--kc-8a3b34:#454f6b;--kc-ffe9e6:#eaedf8;--kr-155-16-1:1,37,155;--kr-209-21-2:2,52,209;--kr-255-0-12:0,97,255;--kr-245-232-232:232,236,245;--kr-214-166-165:165,180,214;--kr-125-48-46:46,70,125;--kr-255-235-237:235,244,255;--kr-239-154-160:154,188,239;--kr-255-225-226:225,236,255;--kr-255-130-135:130,177,255;--kr-198-40-52:40,105,198;--kr-255-178-181:178,207,255;--kr-255-77-85:77,144,255;--kr-255-235-232:232,237,255;--kr-254-191-180:180,194,254;--kr-252-150-132:132,154,252;--kr-255-205-209:205,226,255;--kr-247-109-85:85,115,247;--kr-163-28-22:22,63,163;--kr-222-80-74:74,117,222;--kr-254-228-225:225,232,254;--kr-250-140-129:129,158,250;--kr-255-0-19:0,104,255;--kr-244-25-3:3,61,244;--kr-252-186-179:179,196,252;--kr-216-21-33:21,98,216;--kr-230-201-200:200,209,230;--kr-245-23-34:23,108,245;--kr-206-60-34:34,65,206;--kr-244-54-68:54,131,244;--kr-239-80-92:80,145,239;--kr-199-20-2:2,50,199;--kr-248-73-56:56,103,248;--kr-110-13-2:2,27,110;--kr-185-26-16:16,62,185;--kr-245-11-21:11,99,245;--kr-237-84-58:58,92,237;--kr-43-6-2:2,12,43;--kr-239-0-13:0,93,239;--kr-150-11-0:0,39,150;--kr-232-47-26:26,74,232;--kr-197-41-34:34,81,197;--kr-252-221-220:220,230,252;--kr-247-190-187:187,204,247;--kr-61-16-11:11,23,61;--kr-239-68-81:68,138,239;--kr-225-29-46:29,111,225;--kr-234-12-25:12,99,234;--kr-219-39-56:39,116,219;--kr-211-47-59:47,114,211;--kr-250-211-209:209,221,250;--kr-150-14-5:5,44,150;--kr-175-79-76:76,106,175;--kr-60-8-2:2,15,60;--kr-233-34-14:14,67,233;--kr-207-115-106:106,131,207;--kr-189-20-2:2,46,189}
+body.theme-forest{--kc-fee4e1:#e8f5f0;--kc-fa8c81:#a1d4c1;--kc-f63c29:#60b697;--kc-d11502:#3d8d70;--kc-9b1001:#2d6853;--kc-a04643:#5b7f70;--kc-860e01:#275947;--kc-bd1402:#387f66;--kc-fcbab3:#c6e5d9;--kc-3b211e:#242f2c;--kc-ff2830:#62bc90;--kc-ff000c:#4aac7b;--kc-7d302e:#426154;--kc-f5e8e8:#ebf0ee;--kc-c62834:#549171;--kc-e6000d:#429b6e;--kc-b20008:#337755;--kc-ffe1e2:#e9f5ef;--kc-ffb2b5:#c6e7d7;--kc-872c1c:#396256;--kc-ffdbd5:#e0f2ec;--kc-f76d55:#80c4b0;--kc-b71c28:#478364;--kc-ffebed:#f0f9f4;--kc-ffcdd1:#daefe4;--kc-ef505c:#7abd9a;--kc-f75e4f:#7cc2a9;--kc-e6c9c8:#cedbd6;--kc-d6a6a5:#b0c4bb;--kc-bb6866:#7a9e8f;--kc-5e1d1b:#2d463b;--kc-c78381:#91afa2;--kc-ef9aa0:#afd3c0;--kc-e5737c:#90c0a7;--kc-ffc4c6:#d3ece0;--kc-ff9da0:#b7e0cc;--kc-ff585d:#85cba9;--kc-fb2d35:#65bb91;--kc-f51722:#54b082;--kc-ff8086:#a1d7bc;--kc-ff2630:#61bb8e;--kc-ef000d:#45a173;--kc-ffebe8:#eef8f5;--kc-febfb4:#c7e6dd;--kc-fc9684:#a3d6c7;--kc-ea4f33:#64b099;--kc-641507:#21443a;--kc-fce4e6:#eaf4ef;--kc-f8bbc1:#cae4d6;--kc-f0626f:#87c3a2;--kc-d81b2d:#519972;--kc-88260e:#305e53;--kc-feecea:#eff8f4;--kc-a5443a:#578071;--kc-f7b9b3:#c4e1d6;--kc-fef2f2:#f5faf8;--kc-b91c28:#488464;--kc-fecace:#d7ede2;--kc-fdf1f0:#f3f9f6;--kc-801a15:#325b4b;--kc-f7bebb:#cae3d9;--kc-b40912:#3a7b5a;--kc-a31c16:#3d735d;--kc-de504a:#71ae95;--kc-f43644:#69b88f;--kc-e53542:#64ad87;--kc-fb000c:#49a979;--kc-ffe0e1:#e8f5ef;--kc-d81521:#4d9871;--kc-ce3c22:#529581;--kc-a83621:#467a6b;--kc-f55342:#72bda2;--kc-fee3e0:#e8f4f0;--kc-fc897d:#9ed4c1;--kc-c71402:#3b866b;--kc-a11203:#306c57;--kc-6e150c:#274c3f;--kc-960e05:#2e6550;--kc-d90610:#43946b;--kc-ed543a:#6ab49e;--kc-78413b:#4a6159;--kc-690700:#1e4536;--kc-ff4d55:#7dc7a2;--kc-fbc1bb:#cbe6dd;--kc-d22b19:#4d957c;--kc-e82f1a:#54a589;--kc-ef8b86:#a1cdbb;--kc-c52922:#508e75;--kc-4e0a06:#1a352a;--kc-ef4451:#72b993;--kc-fee2e4:#e9f5ef;--kc-fcdddc:#e4f2ec;--kc-651916:#2b493d;--kc-5a0e06:#1d3d32;--kc-3d100b:#182b25;--kc-f0d8d6:#dce7e3;--kc-fb3c46:#6fbf97;--kc-ea0c19:#4ca176;--kc-fc4d53:#7cc5a2;--kc-f50b15:#4ea97c;--kc-420609:#172d22;--kc-fa9a8b:#a8d7c8;--kc-f48c72:#94cbbd;--kc-db2738:#59a079;--kc-dc2626:#59a180;--kc-991b1b:#3e6e59;--kc-fdc0ba:#cbe8dd;--kc-5f0b06:#1f4033;--kc-e7756e:#8dc0ac;--kc-b91c1c:#488469;--kc-c02615:#458770;--kc-d32f3b:#5c9d7b;--kc-f44336:#69b89a;--kc-e9220e:#4da183;--kc-f84938:#6cbc9f;--kc-f88f81:#a0d2c2;--kc-851307:#2b5a4a;--kc-cf736a:#83ad9e;--kc-ecbbb6:#c3dad2;--kc-e8beb9:#c4d8d1;--kc-91473f:#547368;--kc-fecaca:#d7ede4;--kc-ffe4e0:#e8f5f1;--kc-3d1210:#1c2d26;--kc-fff1f0:#f4faf8;--kc-f7b4ad:#c0dfd4;--kc-ffe0dc:#e5f4ef;--kc-8a0e0e:#31604b;--kc-fff8f7:#f9fcfb;--kc-e3c9c6:#ccd8d4;--kc-f1dcda:#dfe9e5;--kc-2a1514:#19211e;--kc-f0c9c5:#cfe1db;--kc-f3d6d3:#dae8e3;--kc-8a3b34:#4a6b5f;--kc-ffe9e6:#ecf7f3;--kr-155-16-1:1,155,80;--kr-209-21-2:2,209,107;--kr-255-0-12:0,255,94;--kr-245-232-232:232,245,237;--kr-214-166-165:165,214,186;--kr-125-48-46:46,125,81;--kr-255-235-237:235,255,241;--kr-239-154-160:154,239,183;--kr-255-225-226:225,255,236;--kr-255-130-135:130,255,177;--kr-198-40-52:40,198,94;--kr-255-178-181:178,255,207;--kr-255-77-85:77,255,143;--kr-255-235-232:232,255,245;--kr-254-191-180:180,254,222;--kr-252-150-132:132,252,200;--kr-255-205-209:205,255,222;--kr-247-109-85:85,247,177;--kr-163-28-22:22,163,87;--kr-222-80-74:74,222,142;--kr-254-228-225:225,254,240;--kr-250-140-129:129,250,190;--kr-255-0-19:0,255,87;--kr-244-25-3:3,244,125;--kr-252-186-179:179,252,216;--kr-216-21-33:21,216,90;--kr-230-201-200:200,230,214;--kr-245-23-34:23,245,105;--kr-206-60-34:34,206,132;--kr-244-54-68:54,244,119;--kr-239-80-92:80,239,134;--kr-199-20-2:2,199,102;--kr-248-73-56:56,248,153;--kr-110-13-2:2,110,58;--kr-185-26-16:16,185,96;--kr-245-11-21:11,245,98;--kr-237-84-58:58,237,159;--kr-43-6-2:2,43,23;--kr-239-0-13:0,239,87;--kr-150-11-0:0,150,74;--kr-232-47-26:26,232,133;--kr-197-41-34:34,197,109;--kr-252-221-220:220,252,234;--kr-247-190-187:187,247,215;--kr-61-16-11:11,61,37;--kr-239-68-81:68,239,126;--kr-225-29-46:29,225,94;--kr-234-12-25:12,234,92;--kr-219-39-56:39,219,97;--kr-211-47-59:47,211,103;--kr-250-211-209:209,250,228;--kr-150-14-5:5,150,74;--kr-175-79-76:76,175,120;--kr-60-8-2:2,60,32;--kr-233-34-14:14,233,125;--kr-207-115-106:106,207,157;--kr-189-20-2:2,189,98}
+body.theme-violet{--kc-fee4e1:#efe9f4;--kc-fa8c81:#bca3d1;--kc-f63c29:#8e64b1;--kc-d11502:#684188;--kc-9b1001:#4c2f64;--kc-a04643:#6c5c7c;--kc-860e01:#422956;--kc-bd1402:#5e3b7b;--kc-fcbab3:#d6c7e3;--kc-3b211e:#2a252e;--kc-ff2830:#8766b7;--kc-ff000c:#724ea6;--kc-7d302e:#50435e;--kc-f5e8e8:#edebf0;--kc-c62834:#6b578d;--kc-e6000d:#654696;--kc-b20008:#4f3673;--kc-ffe1e2:#eee9f5;--kc-ffb2b5:#d3c7e5;--kc-872c1c:#513b5f;--kc-ffdbd5:#eae0f1;--kc-f76d55:#a783c0;--kc-b71c28:#5e4a7f;--kc-ffebed:#f3f0f8;--kc-ffcdd1:#e1dbee;--kc-ef505c:#937db9;--kc-f75e4f:#a17fbe;--kc-e6c9c8:#d4cfda;--kc-d6a6a5:#b9b0c3;--kc-bb6866:#8b7b9b;--kc-5e1d1b:#382d44;--kc-c78381:#9f92ad;--kc-ef9aa0:#bdb1d1;--kc-e5737c:#a292bd;--kc-ffc4c6:#ddd4eb;--kc-ff9da0:#c8b8de;--kc-ff585d:#a287c7;--kc-fb2d35:#8868b6;--kc-f51722:#7957ab;--kc-ff8086:#b7a3d4;--kc-ff2630:#8665b6;--kc-ef000d:#6a499c;--kc-ffebe8:#f3eef7;--kc-febfb4:#d9c8e5;--kc-fc9684:#c1a5d3;--kc-ea4f33:#9167ac;--kc-641507:#352242;--kc-fce4e6:#eeeaf4;--kc-f8bbc1:#d4cbe3;--kc-f0626f:#9d8abf;--kc-d81b2d:#6b5495;--kc-88260e:#4d325b;--kc-feecea:#f4eff7;--kc-a5443a:#6c587d;--kc-f7b9b3:#d3c5df;--kc-fef2f2:#f7f5fa;--kc-b91c28:#5f4b80;--kc-fecace:#e0d8ec;--kc-fdf1f0:#f6f3f8;--kc-801a15:#463458;--kc-f7bebb:#d6cbe2;--kc-b40912:#543d77;--kc-a31c16:#584070;--kc-de504a:#8e73ab;--kc-f43644:#876cb4;--kc-e53542:#8067a9;--kc-fb000c:#704da4;--kc-ffe0e1:#ede8f4;--kc-d81521:#6a5093;--kc-ce3c22:#795591;--kc-a83621:#644977;--kc-f55342:#9a75b8;--kc-fee3e0:#efe8f4;--kc-fc897d:#bba0d1;--kc-c71402:#623e81;--kc-a11203:#503368;--kc-6e150c:#3b294a;--kc-960e05:#4a3162;--kc-d90610:#63468f;--kc-ed543a:#956db0;--kc-78413b:#564a5f;--kc-690700:#321f43;--kc-ff4d55:#9b80c3;--kc-fbc1bb:#dacce5;--kc-d22b19:#745190;--kc-e82f1a:#8057a0;--kc-ef8b86:#b6a2ca;--kc-c52922:#6e528b;--kc-4e0a06:#271b33;--kc-ef4451:#8c74b5;--kc-fee2e4:#ede9f4;--kc-fcdddc:#ebe4f1;--kc-651916:#392c47;--kc-5a0e06:#2e1f3b;--kc-3d100b:#23192a;--kc-f0d8d6:#e1dce6;--kc-fb3c46:#8f73bb;--kc-ea0c19:#6e509c;--kc-fc4d53:#9a7fc1;--kc-f50b15:#7352a4;--kc-420609:#20172c;--kc-fa9a8b:#c2aad4;--kc-f48c72:#b696c7;--kc-db2738:#735c9c;--kc-dc2626:#795c9c;--kc-991b1b:#53406b;--kc-fdc0ba:#dacce6;--kc-5f0b06:#2f203e;--kc-e7756e:#a78fbd;--kc-b91c1c:#634b80;--kc-c02615:#684883;--kc-d32f3b:#755f99;--kc-f44336:#926cb4;--kc-e9220e:#79519c;--kc-f84938:#966fb7;--kc-f88f81:#bba2cf;--kc-851307:#442d57;--kc-cf736a:#9985ab;--kc-ecbbb6:#cfc4d8;--kc-e8beb9:#cfc4d6;--kc-91473f:#645571;--kc-fecaca:#e1d8ec;--kc-ffe4e0:#efe8f4;--kc-3d1210:#241c2b;--kc-fff1f0:#f7f4fa;--kc-f7b4ad:#d0c1dd;--kc-ffe0dc:#ede5f3;--kc-8a0e0e:#46335d;--kc-fff8f7:#fbf9fc;--kc-e3c9c6:#d2ccd7;--kc-f1dcda:#e4dfe8;--kc-2a1514:#1d1921;--kc-f0c9c5:#d9d0e0;--kc-f3d6d3:#e2dbe7;--kc-8a3b34:#5b4c69;--kc-ffe9e6:#f2edf6;--kr-155-16-1:101,1,155;--kr-209-21-2:135,2,209;--kr-255-0-12:128,0,255;--kr-245-232-232:239,232,245;--kr-214-166-165:193,165,214;--kr-125-48-46:91,46,125;--kr-255-235-237:244,235,255;--kr-239-154-160:195,154,239;--kr-255-225-226:240,225,255;--kr-255-130-135:194,130,255;--kr-198-40-52:115,40,198;--kr-255-178-181:217,178,255;--kr-255-77-85:167,77,255;--kr-255-235-232:248,232,255;--kr-254-191-180:232,180,254;--kr-252-150-132:216,132,252;--kr-255-205-209:228,205,255;--kr-247-109-85:198,85,247;--kr-163-28-22:106,22,163;--kr-222-80-74:161,74,222;--kr-254-228-225:244,225,254;--kr-250-140-129:207,129,250;--kr-255-0-19:121,0,255;--kr-244-25-3:158,3,244;--kr-252-186-179:226,179,252;--kr-216-21-33:116,21,216;--kr-230-201-200:217,200,230;--kr-245-23-34:134,23,245;--kr-206-60-34:155,34,206;--kr-244-54-68:144,54,244;--kr-239-80-92:155,80,239;--kr-199-20-2:128,2,199;--kr-248-73-56:179,56,248;--kr-110-13-2:72,2,110;--kr-185-26-16:119,16,185;--kr-245-11-21:130,11,245;--kr-237-84-58:182,58,237;--kr-43-6-2:29,2,43;--kr-239-0-13:118,0,239;--kr-150-11-0:93,0,150;--kr-232-47-26:160,26,232;--kr-197-41-34:131,34,197;--kr-252-221-220:239,220,252;--kr-247-190-187:223,187,247;--kr-61-16-11:44,11,61;--kr-239-68-81:149,68,239;--kr-225-29-46:120,29,225;--kr-234-12-25:121,12,234;--kr-219-39-56:121,39,219;--kr-211-47-59:125,47,211;--kr-250-211-209:234,209,250;--kr-150-14-5:94,5,150;--kr-175-79-76:133,76,175;--kr-60-8-2:40,2,60;--kr-233-34-14:154,14,233;--kr-207-115-106:171,106,207;--kr-189-20-2:123,2,189}
+body.theme-amber{--kc-fee4e1:#f5f1e7;--kc-fa8c81:#d7c39b;--kc-f63c29:#bb9b57;--kc-d11502:#907336;--kc-9b1001:#6a5428;--kc-a04643:#7f7057;--kc-860e01:#5b4922;--kc-bd1402:#826831;--kc-fcbab3:#e6dbc2;--kc-3b211e:#2f2b23;--kc-ff2830:#c29259;--kc-ff000c:#b17d41;--kc-7d302e:#61543f;--kc-f5e8e8:#f0edea;--kc-c62834:#93714e;--kc-e6000d:#9f6f3b;--kc-b20008:#79562d;--kc-ffe1e2:#f6f0e7;--kc-ffb2b5:#e8d7c2;--kc-872c1c:#635735;--kc-ffdbd5:#f3edde;--kc-f76d55:#c8b379;--kc-b71c28:#856442;--kc-ffebed:#f9f4ef;--kc-ffcdd1:#f0e4d7;--kc-ef505c:#c09a73;--kc-f75e4f:#c6ab74;--kc-e6c9c8:#dbd5cc;--kc-d6a6a5:#c5bbad;--kc-bb6866:#9f8f76;--kc-5e1d1b:#463b2a;--kc-c78381:#afa28d;--kc-ef9aa0:#d5c1ab;--kc-e5737c:#c2a78a;--kc-ffc4c6:#eee0d0;--kc-ff9da0:#e2ccb2;--kc-ff585d:#cfaa7d;--kc-fb2d35:#c0925c;--kc-f51722:#b5834a;--kc-ff8086:#dabd9b;--kc-ff2630:#c19057;--kc-ef000d:#a5743d;--kc-ffebe8:#f8f5ed;--kc-febfb4:#e8dec3;--kc-fc9684:#d9c99e;--kc-ea4f33:#b59d5c;--kc-641507:#453b1e;--kc-fce4e6:#f5eee9;--kc-f8bbc1:#e6d6c7;--kc-f0626f:#c6a380;--kc-d81b2d:#9c724a;--kc-88260e:#60542c;--kc-feecea:#f8f5ee;--kc-a5443a:#807252;--kc-f7b9b3:#e2d7c1;--kc-fef2f2:#faf8f4;--kc-b91c28:#866542;--kc-fecace:#efe2d5;--kc-fdf1f0:#f9f7f2;--kc-801a15:#5c4b2e;--kc-f7bebb:#e5dac7;--kc-b40912:#7d5b34;--kc-a31c16:#755e38;--kc-de504a:#b2976a;--kc-f43644:#bd9061;--kc-e53542:#b1875c;--kc-fb000c:#ae7b40;--kc-ffe0e1:#f6efe6;--kc-d81521:#9b7246;--kc-ce3c22:#97834c;--kc-a83621:#7c6c41;--kc-f55342:#c1a56a;--kc-fee3e0:#f5f0e6;--kc-fc897d:#d7c398;--kc-c71402:#896d34;--kc-a11203:#6e582b;--kc-6e150c:#4d4024;--kc-960e05:#675129;--kc-d90610:#976c3b;--kc-ed543a:#b9a162;--kc-78413b:#615947;--kc-690700:#47371a;--kc-ff4d55:#cca475;--kc-fbc1bb:#e8dec8;--kc-d22b19:#977e47;--kc-e82f1a:#a98c4d;--kc-ef8b86:#cfbc9c;--kc-c52922:#91764a;--kc-4e0a06:#362b17;--kc-ef4451:#bd946a;--kc-fee2e4:#f6efe8;--kc-fcdddc:#f2ece2;--kc-651916:#4a3d28;--kc-5a0e06:#3e321a;--kc-3d100b:#2b2516;--kc-f0d8d6:#e7e3da;--kc-fb3c46:#c49867;--kc-ea0c19:#a57744;--kc-fc4d53:#caa374;--kc-f50b15:#ad7e46;--kc-420609:#2e2214;--kc-fa9a8b:#d9caa2;--kc-f48c72:#cec08e;--kc-db2738:#a37a52;--kc-dc2626:#a38152;--kc-991b1b:#6f5939;--kc-fdc0ba:#e9dec8;--kc-5f0b06:#41341c;--kc-e7756e:#c3ad87;--kc-b91c1c:#866a42;--kc-c02615:#89723f;--kc-d32f3b:#9f7c56;--kc-f44336:#bd9d61;--kc-e9220e:#a58645;--kc-f84938:#c1a263;--kc-f88f81:#d5c39a;--kc-851307:#5c4a26;--kc-cf736a:#af9f7e;--kc-ecbbb6:#dbd2c0;--kc-e8beb9:#d8d1c1;--kc-91473f:#746850;--kc-fecaca:#efe4d5;--kc-ffe4e0:#f6f1e6;--kc-3d1210:#2d261a;--kc-fff1f0:#fbf8f3;--kc-f7b4ad:#e1d5bc;--kc-ffe0dc:#f5efe3;--kc-8a0e0e:#614b2c;--kc-fff8f7:#fdfcf9;--kc-e3c9c6:#d8d4ca;--kc-f1dcda:#e9e5dd;--kc-2a1514:#211e18;--kc-f0c9c5:#e2dbcd;--kc-f3d6d3:#e9e3d8;--kc-8a3b34:#6c5f47;--kc-ffe9e6:#f8f4eb;--kr-155-16-1:155,126,1;--kr-209-21-2:209,169,2;--kr-255-0-12:255,171,0;--kr-245-232-232:245,241,232;--kr-214-166-165:214,201,165;--kr-125-48-46:125,105,46;--kr-255-235-237:255,247,235;--kr-239-154-160:239,209,154;--kr-255-225-226:255,246,225;--kr-255-130-135:255,215,130;--kr-198-40-52:198,141,40;--kr-255-178-181:255,230,178;--kr-255-77-85:255,197,77;--kr-255-235-232:255,251,232;--kr-254-191-180:254,244,180;--kr-252-150-132:252,236,132;--kr-255-205-209:255,237,205;--kr-247-109-85:247,225,85;--kr-163-28-22:163,129,22;--kr-222-80-74:222,186,74;--kr-254-228-225:254,249,225;--kr-250-140-129:250,227,129;--kr-255-0-19:255,164,0;--kr-244-25-3:244,198,3;--kr-252-186-179:252,238,179;--kr-216-21-33:216,149,21;--kr-230-201-200:230,222,200;--kr-245-23-34:245,171,23;--kr-206-60-34:206,183,34;--kr-244-54-68:244,176,54;--kr-239-80-92:239,182,80;--kr-199-20-2:199,161,2;--kr-248-73-56:248,211,56;--kr-110-13-2:110,90,2;--kr-185-26-16:185,147,16;--kr-245-11-21:245,169,11;--kr-237-84-58:237,212,58;--kr-43-6-2:43,35,2;--kr-239-0-13:239,158,0;--kr-150-11-0:150,118,0;--kr-232-47-26:232,195,26;--kr-197-41-34:197,158,34;--kr-252-221-220:252,244,220;--kr-247-190-187:247,233,187;--kr-61-16-11:61,52,11;--kr-239-68-81:239,178,68;--kr-225-29-46:225,152,29;--kr-234-12-25:234,158,12;--kr-219-39-56:219,151,39;--kr-211-47-59:211,153,47;--kr-250-211-209:250,240,209;--kr-150-14-5:150,118,5;--kr-175-79-76:175,150,76;--kr-60-8-2:60,50,2;--kr-233-34-14:233,191,14;--kr-207-115-106:207,187,106;--kr-189-20-2:189,154,2}
+body.theme-teal{--kc-fee4e1:#e8f4f5;--kc-fa8c81:#9fd3d5;--kc-f63c29:#5db5b7;--kc-d11502:#3b8c8e;--kc-9b1001:#2b6668;--kc-a04643:#5a7f7e;--kc-860e01:#25585a;--kc-bd1402:#357e80;--kc-fcbab3:#c4e4e5;--kc-3b211e:#242f2f;--kc-ff2830:#5fbeb4;--kc-ff000c:#47aea2;--kc-7d302e:#416160;--kc-f5e8e8:#eaf0f0;--kc-c62834:#529289;--kc-e6000d:#409c91;--kc-b20008:#317870;--kc-ffe1e2:#e8f6f4;--kc-ffb2b5:#c5e7e4;--kc-872c1c:#385f62;--kc-ffdbd5:#dff1f2;--kc-f76d55:#7ec0c5;--kc-b71c28:#46847b;--kc-ffebed:#f0f9f7;--kc-ffcdd1:#d9efec;--kc-ef505c:#78beb4;--kc-f75e4f:#79c2c3;--kc-e6c9c8:#cedbdb;--kc-d6a6a5:#afc5c4;--kc-bb6866:#799e9d;--kc-5e1d1b:#2c4645;--kc-c78381:#90afad;--kc-ef9aa0:#aed4cf;--kc-e5737c:#8ec1b9;--kc-ffc4c6:#d2edea;--kc-ff9da0:#b5e1dc;--kc-ff585d:#82ccc5;--kc-fb2d35:#62bcb3;--kc-f51722:#50b1a6;--kc-ff8086:#9fd8d1;--kc-ff2630:#5ebdb2;--kc-ef000d:#42a297;--kc-ffebe8:#edf7f8;--kc-febfb4:#c6e4e7;--kc-fc9684:#a1d2d7;--kc-ea4f33:#61abb2;--kc-641507:#204144;--kc-fce4e6:#e9f4f3;--kc-f8bbc1:#c9e5e0;--kc-f0626f:#85c4ba;--kc-d81b2d:#4e9a8e;--kc-88260e:#2f595f;--kc-feecea:#eff7f8;--kc-a5443a:#557f80;--kc-f7b9b3:#c3e1e1;--kc-fef2f2:#f5fafa;--kc-b91c28:#46857c;--kc-fecace:#d6eeeb;--kc-fdf1f0:#f3f9f9;--kc-801a15:#315b5b;--kc-f7bebb:#c9e4e3;--kc-b40912:#387c74;--kc-a31c16:#3c7473;--kc-de504a:#6fb0ae;--kc-f43644:#66baae;--kc-e53542:#61afa4;--kc-fb000c:#46ab9f;--kc-ffe0e1:#e7f5f4;--kc-d81521:#4a998f;--kc-ce3c22:#509096;--kc-a83621:#45767b;--kc-f55342:#6fbcbe;--kc-fee3e0:#e7f4f5;--kc-fc897d:#9cd3d5;--kc-c71402:#388587;--kc-a11203:#2e6b6d;--kc-6e150c:#264c4d;--kc-960e05:#2c6666;--kc-d90610:#40958b;--kc-ed543a:#67b0b6;--kc-78413b:#496061;--kc-690700:#1d4646;--kc-ff4d55:#7ac9c0;--kc-fbc1bb:#cae6e7;--kc-d22b19:#4b9396;--kc-e82f1a:#51a3a6;--kc-ef8b86:#9fcecd;--kc-c52922:#4e8f8d;--kc-4e0a06:#193535;--kc-ef4451:#6fbab0;--kc-fee2e4:#e9f5f3;--kc-fcdddc:#e3f2f1;--kc-651916:#2a4949;--kc-5a0e06:#1c3c3d;--kc-3d100b:#182b2b;--kc-f0d8d6:#dbe7e7;--kc-fb3c46:#6dc1b7;--kc-ea0c19:#49a397;--kc-fc4d53:#79c6bf;--kc-f50b15:#4baaa0;--kc-420609:#162d2b;--kc-fa9a8b:#a6d4d8;--kc-f48c72:#92c4cc;--kc-db2738:#57a195;--kc-dc2626:#56a19c;--kc-991b1b:#3c6e6b;--kc-fdc0ba:#cae8e8;--kc-5f0b06:#1e4140;--kc-e7756e:#8bc1c0;--kc-b91c1c:#468581;--kc-c02615:#438588;--kc-d32f3b:#5a9e94;--kc-f44336:#66baba;--kc-e9220e:#4aa0a2;--kc-f84938:#69bcbd;--kc-f88f81:#9ed0d3;--kc-851307:#295a5b;--kc-cf736a:#81adae;--kc-ecbbb6:#c2d9da;--kc-e8beb9:#c3d7d8;--kc-91473f:#537273;--kc-fecaca:#d6eeec;--kc-ffe4e0:#e7f4f5;--kc-3d1210:#1b2d2c;--kc-fff1f0:#f4fafa;--kc-f7b4ad:#bedfe0;--kc-ffe0dc:#e4f3f4;--kc-8a0e0e:#2f605d;--kc-fff8f7:#f9fcfc;--kc-e3c9c6:#cbd8d8;--kc-f1dcda:#dee9e9;--kc-2a1514:#192121;--kc-f0c9c5:#cee1e2;--kc-f3d6d3:#dae8e8;--kc-8a3b34:#496b6b;--kc-ffe9e6:#ecf7f7;--kr-155-16-1:1,135,155;--kr-209-21-2:2,183,209;--kr-255-0-12:0,255,252;--kr-245-232-232:232,245,245;--kr-214-166-165:165,211,214;--kr-125-48-46:46,120,125;--kr-255-235-237:235,255,254;--kr-239-154-160:154,239,236;--kr-255-225-226:225,255,255;--kr-255-130-135:130,255,254;--kr-198-40-52:40,198,191;--kr-255-178-181:178,255,255;--kr-255-77-85:77,255,253;--kr-255-235-232:232,251,255;--kr-254-191-180:180,241,254;--kr-252-150-132:132,230,252;--kr-255-205-209:205,255,253;--kr-247-109-85:85,218,247;--kr-163-28-22:22,152,163;--kr-222-80-74:74,211,222;--kr-254-228-225:225,250,254;--kr-250-140-129:129,235,250;--kr-255-0-19:0,255,245;--kr-244-25-3:3,214,244;--kr-252-186-179:179,243,252;--kr-216-21-33:21,216,211;--kr-230-201-200:200,228,230;--kr-245-23-34:23,245,241;--kr-206-60-34:34,174,206;--kr-244-54-68:54,244,236;--kr-239-80-92:80,239,232;--kr-199-20-2:2,174,199;--kr-248-73-56:56,225,248;--kr-110-13-2:2,95,110;--kr-185-26-16:16,169,185;--kr-245-11-21:11,245,243;--kr-237-84-58:58,205,237;--kr-43-6-2:2,38,43;--kr-239-0-13:0,239,234;--kr-150-11-0:0,134,150;--kr-232-47-26:26,204,232;--kr-197-41-34:34,185,197;--kr-252-221-220:220,250,252;--kr-247-190-187:187,242,247;--kr-61-16-11:11,54,61;--kr-239-68-81:68,239,232;--kr-225-29-46:29,225,215;--kr-234-12-25:12,234,228;--kr-219-39-56:39,219,208;--kr-211-47-59:47,211,204;--kr-250-211-209:209,247,250;--kr-150-14-5:5,136,150;--kr-175-79-76:76,169,175;--kr-60-8-2:2,52,60;--kr-233-34-14:14,206,233;--kr-207-115-106:106,195,207;--kr-189-20-2:2,165,189}
 
 .lig-card{padding:16px}.lig-h{margin:0 0 12px;font-size:17px}
 .lig-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px}
@@ -20469,5 +20253,6 @@ body.theme-teal{--kc-fee4e1:#e1fafe;--kc-fa8c81:#81ebfa;--kc-f63c29:#29dcf6;--kc
 })();
 </script>
 
+<script src="kelimelik.js"></script>
 </body>
 </html>

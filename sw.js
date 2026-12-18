@@ -1,12 +1,14 @@
 // BKV Scrabble Kulübü - PWA Service Worker (v2.0)
 // index.html './sw.js' olarak kaydeder. Push (FCM) için ayrı firebase-messaging-sw.js kullanılır (scope: ./fcm-push/).
-const CACHE_NAME = 'bkv-scrabble-cache-v3';
+const CACHE_NAME = 'bkv-scrabble-cache-v4';
 // index.html'in kullandığı yerel varlıklar. Biri yoksa (örn. config.js) diğerleri yine önbelleğe alınır.
 const STATIC_ASSETS = [
     './',
     'Logo.jpg',
     'manifest.json',
-    'config.js'
+    'config.js',
+    'kelimelik.js',
+    'kelimeler.txt.gz'
 ];
 
 self.addEventListener('install', (event) => {
