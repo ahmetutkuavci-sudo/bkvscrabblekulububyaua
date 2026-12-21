@@ -5201,12 +5201,12 @@ body.ui-modern.ui-fresh #main-sidebar {
 
                 <!-- 📊 KPI SUMMARY CARDS ROW (Aero 2.0 Komuta Merkezi) -->
                 <div id="dash-kpi-row" class="dash-kpi-row">
-                    <div class="kpi-card kpi-blue" onclick="document.getElementById('task-list-container')?.scrollIntoView({behavior:'smooth'})">
-                        <div class="kpi-icon">📋</div>
+                    <div class="kpi-card kpi-blue" onclick="document.getElementById('weekly-leaders-card')?.scrollIntoView({behavior:'smooth'})">
+                        <div class="kpi-icon">🥇</div>
                         <div class="kpi-body">
-                            <p class="kpi-label">Aktif Görevler</p>
-                            <h3 class="kpi-value" id="dash-kpi-tasks">0 / 0</h3>
-                            <span class="kpi-chip">Bugünlük Takip</span>
+                            <p class="kpi-label">Haftanın Lideri</p>
+                            <h3 class="kpi-value" id="dash-kpi-tasks">—</h3>
+                            <span class="kpi-chip" id="dash-kpi-leader-chip">Henüz maç yok</span>
                         </div>
                     </div>
 
@@ -5240,37 +5240,35 @@ body.ui-modern.ui-fresh #main-sidebar {
 
                 <div class="dashboard-layout" style="display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px;">
                     <div style="display:flex;flex-direction:column;gap:20px;">
-                    <div class="card glass" style="height: fit-content;">
+                    <div class="card glass" id="weekly-leaders-card" style="height: fit-content;">
                         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid rgba(255,255,255,0.7); padding-bottom: 10px; margin-bottom: 12px; flex-wrap: wrap; gap: 10px;">
-                            <div style="display: flex; align-items: center; gap: 10px;">
-                                <h2 style="margin: 0; border: none; padding: 0;">📌 Günlük Görev Tablosu</h2>
-                                <span id="task-day-badge" style="background: var(--kc-7d302e,#7d302e); color: white; padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: bold; box-shadow: 0 1px 3px rgba(0,0,0,0.15);">🟢 Bugün</span>
+                            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                                <h2 style="margin: 0; border: none; padding: 0;">🥇 Haftanın Liderleri</h2>
+                                <span id="wl-range-badge" style="background: var(--kc-7d302e,#7d302e); color: white; padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: bold; box-shadow: 0 1px 3px rgba(0,0,0,0.15);">Bu Hafta</span>
                             </div>
                             <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;" class="hide-on-print">
-                                <button class="aero-btn" style="padding: 4px 10px; font-size: 12px;" onclick="changeTaskDate(-1)" title="Önceki Gün">◀</button>
-                                <input type="date" id="task-selected-date" class="aero-input" style="padding: 3px 8px; font-size: 12px; font-weight: bold; border-radius: 6px; cursor: pointer;" onchange="onTaskDateChanged(this.value)">
-                                <button class="aero-btn" style="padding: 4px 10px; font-size: 12px;" onclick="changeTaskDate(1)" title="Sonraki Gün">▶</button>
-                                <button class="aero-btn" style="padding: 4px 10px; font-size: 12px;" onclick="resetTaskDateToToday()" title="Bugüne Dön">Bugün</button>
-                                <button class="aero-btn btn-green" onclick="exportTasksToExcel()" title="Seçili Günün Görevlerini Excel'e Aktar">📊 Excel</button>
+                                <button type="button" class="aero-btn" id="wl-btn-week" style="padding: 4px 10px; font-size: 12px;" onclick="setWeeklyLeadersMode('week')">Bu Hafta</button>
+                                <button type="button" class="aero-btn" id="wl-btn-all" style="padding: 4px 10px; font-size: 12px; opacity: 0.72;" onclick="setWeeklyLeadersMode('all')">Sezon</button>
+                                <button type="button" class="aero-btn btn-green" style="padding: 4px 10px; font-size: 12px;" onclick="openTab('tab-lig'); if(window.subTabSet) window.subTabSet('lig','mac');" title="Sıralama sekmesinden yeni maç ekle">➕ Maç Ekle</button>
                             </div>
                         </div>
 
-                        <!-- Günlük İlerleme ve Tarih Çubuğu -->
-                        <div style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.6); padding: 7px 14px; border-radius: 10px; margin-bottom: 15px; font-size: 12.5px; font-weight: bold; border: 1px solid rgba(255,255,255,0.9); box-shadow: 0 1px 4px rgba(0,0,0,0.04);">
-                            <span id="task-date-display-text" style="color: var(--kc-bd1402,#bd1402);">📅 Tarih yükleniyor...</span>
-                            <span id="task-progress-text" style="color: var(--kc-7d302e,#7d302e); background: rgba(var(--kr-125-48-46,125,48,46),0.1); padding: 3px 8px; border-radius: 6px;">0 / 0 Tamamlandı (%0)</span>
-                        </div>
-                        
-                        <div id="task-add-container" style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;" class="hide-on-print">
-                            <input type="text" id="new-task-input" class="aero-input" style="flex: 2; min-width: 200px;" placeholder="Yeni görev ekle..." onkeypress="if(event.key === 'Enter') addTask()">
-                            <select id="new-task-assignee" class="aero-input" style="flex: 1; min-width: 150px;">
-                                <option value="">Sorumlu Ekle (birden fazla seçilebilir)</option>
-                            </select>
-                            <button class="aero-btn" onclick="addTask()">Ekle ➕</button>
-                            <div id="new-task-assignee-chips" class="assignee-chips"></div>
+                        <div id="wl-summary-bar" style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.6); padding: 7px 14px; border-radius: 10px; margin-bottom: 14px; font-size: 12.5px; font-weight: bold; border: 1px solid rgba(255,255,255,0.9); box-shadow: 0 1px 4px rgba(0,0,0,0.04); flex-wrap: wrap; gap: 6px;">
+                            <span id="wl-period-text" style="color: var(--kc-bd1402,#bd1402);">📅 Haftalık sıralama yükleniyor...</span>
+                            <span id="wl-stats-text" style="color: var(--kc-7d302e,#7d302e); background: rgba(var(--kr-125-48-46,125,48,46),0.1); padding: 3px 8px; border-radius: 6px;">0 Maç • 0 Oyuncu</span>
                         </div>
 
-                        <ul class="task-list" id="task-list-container" style="max-height: 600px;"></ul>
+                        <div id="wl-fallback-note" style="display: none; background: rgba(255,200,0,0.16); border: 1px solid rgba(200,145,0,0.28); color: #6e4e00; padding: 7px 12px; border-radius: 10px; font-size: 12px; font-weight: 600; margin-bottom: 12px;"></div>
+
+                        <div class="lig-wrap" id="wl-list-container"></div>
+
+                        <div id="wl-recent-wrap" style="margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(0,0,0,0.08); display: none;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                                <span style="font-size: 12px; font-weight: 800; color: #6b5b59; text-transform: uppercase; letter-spacing: 0.03em;">📜 Son Maçlar</span>
+                                <button type="button" class="aero-btn" style="padding: 2px 8px; font-size: 11px;" onclick="openTab('tab-lig'); if(window.subTabSet) window.subTabSet('lig','tablo');">Tüm Tablo →</button>
+                            </div>
+                            <div id="wl-recent-list" class="lig-list"></div>
+                        </div>
                     </div>
                     <div class="card glass marul-dash hide-on-print">
                         <div class="marul-box">
@@ -7266,14 +7264,15 @@ body.ui-modern.ui-fresh #main-sidebar {
 
         function updateDashKPIs() {
             try {
-                // 1. Tasks KPI
-                const taskList = JSON.parse(localStorage.getItem('bkvTasks') || '[]');
-                const todayStr = (typeof getLocalDateStr === 'function') ? getLocalDateStr(new Date()) : new Date().toISOString().split('T')[0];
-                let todayTasks = taskList.filter(t => t.date === todayStr);
-                if (todayTasks.length === 0) todayTasks = taskList;
-                const completed = todayTasks.filter(t => t.completed).length;
-                const taskEl = document.getElementById('dash-kpi-tasks');
-                if (taskEl) taskEl.innerText = `${completed} / ${todayTasks.length}`;
+                // 1. Haftanın Lideri KPI & Kartı
+                if (typeof window.renderWeeklyLeaders === 'function') {
+                    window.renderWeeklyLeaders();
+                } else {
+                    const taskEl = document.getElementById('dash-kpi-tasks');
+                    const chipEl = document.getElementById('dash-kpi-leader-chip');
+                    if (taskEl) taskEl.innerText = '—';
+                    if (chipEl) chipEl.innerText = 'Henüz maç yok';
+                }
 
                 // 2. Bokashi total waste KPI
                 // 2. Bokashi total waste KPI (using bkvBokashi)
@@ -20184,9 +20183,88 @@ body.theme-teal{--kc-fee4e1:#e8f4f5;--kc-fa8c81:#9fd3d5;--kc-f63c29:#5db5b7;--kc
   function note(m,t){if(typeof window.showNotification==='function')window.showNotification(m,t||'info');}
   function admin(){try{return sessionStorage.getItem('currentRole')==='admin';}catch(e){return false;}}
   function maclar(){return ls(KEY,[]);}
-  function save(a){localStorage.setItem(KEY,JSON.stringify(a));}
+  function save(a){localStorage.setItem(KEY,JSON.stringify(a));try{if(typeof window.renderWeeklyLeaders==='function')window.renderWeeklyLeaders();}catch(e){}}
   function key(n){return String(n||'').trim().toLocaleLowerCase('tr-TR').replace(/\s+/g,' ');}
   function trDate(d){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||'');return m?m[3]+'.'+m[2]+'.'+m[1]:(d||'');}
+  var wlMode='week';
+  var wlMonths=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+  function isoDate(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+  function shortTr(d){return d.getDate()+' '+wlMonths[d.getMonth()];}
+  function weekBounds(now){
+    var ref=now?new Date(now):new Date();
+    var day=(ref.getDay()+6)%7;
+    var start=new Date(ref.getFullYear(),ref.getMonth(),ref.getDate()-day);
+    var end=new Date(start.getFullYear(),start.getMonth(),start.getDate()+6);
+    return {start:start,end:end,startStr:isoDate(start),endStr:isoDate(end),label:shortTr(start)+' – '+shortTr(end)};
+  }
+  window.setWeeklyLeadersMode=function(mode){
+    wlMode=(mode==='all')?'all':'week';
+    window.renderWeeklyLeaders();
+  };
+  window.renderWeeklyLeaders=function(){
+    var all=maclar();
+    var wb=weekBounds();
+    var weekly=all.filter(function(m){var d=String(m.date||'');return d>=wb.startStr&&d<=wb.endStr;});
+    var usingFallback=false;
+    var activeList=all;
+    if(wlMode==='week'){
+      if(weekly.length>0){activeList=weekly;}
+      else if(all.length>0){activeList=all;usingFallback=true;}
+      else{activeList=[];}
+    }
+    var rows=window.ligHesapla(activeList);
+    var leader=rows[0]||null;
+    var kpiVal=$('dash-kpi-tasks'),kpiChip=$('dash-kpi-leader-chip');
+    if(kpiVal){
+      if(leader){
+        kpiVal.innerText=leader.name;
+        if(kpiChip)kpiChip.innerText=leader.puan+' puan · '+leader.g+'G '+leader.b+'B '+leader.m+'M'+(wlMode==='week'&&!usingFallback?' (Bu hafta)':'');
+      }else{
+        kpiVal.innerText='—';
+        if(kpiChip)kpiChip.innerText='Henüz maç yok';
+      }
+    }
+    var box=$('wl-list-container'); if(!box)return;
+    var btnW=$('wl-btn-week'),btnA=$('wl-btn-all');
+    if(btnW){btnW.style.opacity=wlMode==='week'?'1':'0.68';btnW.style.fontWeight=wlMode==='week'?'800':'600';}
+    if(btnA){btnA.style.opacity=wlMode==='all'?'1':'0.68';btnA.style.fontWeight=wlMode==='all'?'800':'600';}
+    var badge=$('wl-range-badge'),period=$('wl-period-text'),stats=$('wl-stats-text'),fb=$('wl-fallback-note');
+    if(badge)badge.textContent=wlMode==='all'?'Sezon Geneli':(usingFallback?'Sezon Özeti':wb.label);
+    if(period)period.textContent=wlMode==='all'?'📅 Tüm Sezon Sıralaması':'📅 Hafta: '+wb.label+' '+wb.end.getFullYear();
+    if(stats)stats.textContent=activeList.length+' Maç • '+rows.length+' Oyuncu';
+    if(fb){
+      if(usingFallback){fb.style.display='';fb.textContent='ℹ️ Bu hafta henüz maç girilmediği için sezon genelindeki liderler gösteriliyor.';}
+      else{fb.style.display='none';fb.textContent='';}
+    }
+    var top=rows.slice(0,5);
+    if(top.length){
+      box.innerHTML='<table class="lig-table" style="min-width:0;font-size:13px;"><thead><tr><th>#</th><th>Oyuncu</th><th class="n">G-B-M</th><th class="n">Ort.</th><th class="n">En Yük.</th><th class="n">Seri</th><th class="n">Puan</th></tr></thead><tbody>'+top.map(function(o,i){
+        var medal=i===0?'🥇':i===1?'🥈':i===2?'🥉':(i+1);
+        return '<tr'+(i===0?' class="top1"':'')+'><td>'+medal+'</td><td>'+esc(o.name)+'</td><td class="n">'+o.g+'-'+o.b+'-'+o.m+'</td><td class="n">'+Math.round(o.ort)+'</td><td class="n">'+o.max+'</td><td class="n">'+esc(o.seri)+'</td><td class="n"><b>'+o.puan+'</b></td></tr>';
+      }).join('')+'</tbody></table>';
+    }else{
+      box.innerHTML='<div class="lig-empty" style="padding:20px 12px;">Henüz maç kaydı yok.<br><small>İlk maçı ekleyerek Haftanın Liderleri tablosunu başlatabilirsiniz.</small></div>';
+    }
+    var rw=$('wl-recent-wrap'),rl=$('wl-recent-list');
+    if(rw&&rl){
+      var recent=all.slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date))||(b.id>a.id?1:-1);}).slice(0,3);
+      if(recent.length){
+        rw.style.display='';
+        rl.innerHTML=recent.map(function(m){
+          var w1=m.s1>m.s2,w2=m.s2>m.s1;
+          return '<div class="lig-mac" style="grid-template-columns:82px 1fr;"><div class="d">'+esc(trDate(m.date))+'</div><div class="m"><span class="'+(w1?'w':'')+'">'+esc(m.p1)+' '+m.s1+'</span> – <span class="'+(w2?'w':'')+'">'+m.s2+' '+esc(m.p2)+'</span>'+(m.name?'<small>'+esc(m.name)+'</small>':'')+'</div></div>';
+        }).join('');
+      }else{
+        rw.style.display='none';
+        rl.innerHTML='';
+      }
+    }
+  };
+  try{
+    window.addEventListener('storage',function(e){if(e.key===KEY)window.renderWeeklyLeaders();});
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){window.renderWeeklyLeaders();});
+    else setTimeout(function(){window.renderWeeklyLeaders();},0);
+  }catch(e){}
   window.ligHesapla=function(list){
     var P={};
     list.slice().sort(function(a,b){return String(a.date).localeCompare(String(b.date))||(a.id>b.id?1:-1);}).forEach(function(m){
